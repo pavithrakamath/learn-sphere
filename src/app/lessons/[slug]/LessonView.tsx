@@ -23,7 +23,7 @@ export function LessonView({ lesson }: LessonViewProps) {
   const [userAnswer, setUserAnswer] = useState('');
   const [answerStatus, setAnswerStatus] = useState<AnswerStatus>('unanswered');
   const [hasMadeMistake, setHasMadeMistake] = useState(false);
-  const [showHint, setShowHint] = useState(false);
+  const [showExplanation, setShowExplanation] = useState(false);
 
   const { addMistake, updateScore, markAsCompleted } = useProgress();
 
@@ -54,15 +54,14 @@ export function LessonView({ lesson }: LessonViewProps) {
       : userAnswer.trim().toLowerCase() === currentQuestion.answer.toString().toLowerCase();
 
 
+    setShowExplanation(true);
     if (isCorrect) {
       setAnswerStatus('correct');
-      setShowHint(false);
       if (!hasMadeMistake) {
         updateScore(lesson.slug, 10);
       }
     } else {
       setAnswerStatus('incorrect');
-      setShowHint(true);
       if (!hasMadeMistake) {
         addMistake(lesson.slug, currentQuestion.text, currentQuestion.errorDescription);
         setHasMadeMistake(true);
@@ -79,13 +78,13 @@ export function LessonView({ lesson }: LessonViewProps) {
     setUserAnswer('');
     setAnswerStatus('unanswered');
     setHasMadeMistake(false);
-    setShowHint(false);
+    setShowExplanation(false);
   };
 
   const handleTryAgain = () => {
     setUserAnswer('');
     setAnswerStatus('unanswered');
-    setShowHint(false);
+    setShowExplanation(false);
   }
   
   if (isLessonFinished) {
@@ -105,7 +104,7 @@ export function LessonView({ lesson }: LessonViewProps) {
               setCurrentQuestionIndex(0);
               setAnswerStatus('unanswered');
               setHasMadeMistake(false);
-              setShowHint(false);
+              setShowExplanation(false);
             }}>Try Again</Button>
           <Button asChild variant="outline">
             <Link href="/">Choose Another Lesson</Link>
@@ -115,7 +114,7 @@ export function LessonView({ lesson }: LessonViewProps) {
     );
   }
 
-  const renderHint = () => {
+  const renderExplanation = () => {
     if (currentQuestion.interactiveHint) {
       switch(currentQuestion.interactiveHint.type) {
         case 'factor-checker':
@@ -127,12 +126,14 @@ export function LessonView({ lesson }: LessonViewProps) {
       }
     }
 
+    const title = answerStatus === 'correct' ? "Here's how we got that!" : "Let's think about this...";
+
     return (
       <Card className="mt-6 bg-primary/10">
           <CardHeader>
               <CardTitle className="flex items-center text-primary-foreground">
                   <Lightbulb className="mr-2 h-5 w-5 text-primary" />
-                  Let's think about this...
+                  {title}
               </CardTitle>
           </CardHeader>
           <CardContent>
@@ -182,7 +183,7 @@ export function LessonView({ lesson }: LessonViewProps) {
              </Alert>
         )}
 
-        {showHint && renderHint()}
+        {showExplanation && renderExplanation()}
 
       </CardContent>
       <CardFooter>
