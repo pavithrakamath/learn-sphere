@@ -19,7 +19,7 @@ interface FactorCheckerProps {
 }
 
 export function FactorChecker({ numberToCheck }: FactorCheckerProps) {
-  const numbers = Array.from({ length: numberToCheck - 2 }, (_, i) => i + 2);
+  const numbers = Array.from({ length: Math.floor(numberToCheck / 2) - 1 }, (_, i) => i + 2);
   const [results, setResults] = useState<Record<number, boolean | null>>({});
   const [userAnswers, setUserAnswers] = useState<Record<number, string>>({});
 
@@ -57,8 +57,9 @@ export function FactorChecker({ numberToCheck }: FactorCheckerProps) {
     <div className="mt-4">
       <p className="text-muted-foreground mb-4">
         A prime number can only be divided by 1 and itself. Let's see if{' '}
-        {numberToCheck} has any other factors. For each number in the table,
-        decide if it divides {numberToCheck} evenly and select "yes" or "no".
+        {numberToCheck} has any other factors.
+        <br />
+        <strong className='text-foreground'>Pro Tip:</strong> We only need to check for factors up to half of the number. Any number bigger than {numberToCheck / 2} can't divide {numberToCheck} evenly!
       </p>
       <Table>
         <TableHeader>
