@@ -45,6 +45,7 @@ export type Question =
       errorDescription: string;
       hint: string;
       interactiveHint?: never;
+      data?: { name: string; value: number }[]; // For reference charts
     }
   | {
       type: 'chart';
@@ -334,9 +335,8 @@ const lessonDetails: Record<string, Question[]> = {
       hint: "The bar chart is a picture of the data. To find the fruit that was sold the most, we need to look for the tallest bar. Which fruit has the bar that reaches the highest number on the side of the chart?",
     },
     {
-      type: 'chart',
-      component: 'BarChart',
-      text: 'The bar chart below shows the number of fruits sold at a local shop in one day.',
+      type: 'number',
+      text: 'The bar chart shows the number of fruits sold. How many more Bananas were sold than Apples?',
       data: [
         { name: 'Apple', value: 45 },
         { name: 'Banana', value: 60 },
@@ -344,7 +344,6 @@ const lessonDetails: Record<string, Question[]> = {
         { name: 'Grapes', value: 50 },
         { name: 'Mango', value: 25 },
       ],
-      question: 'How many more Bananas were sold than Apples?',
       answer: '15',
       errorDescription:
         'The student needs help with interpreting the data to find a difference. They need to find the values for both fruits and then subtract.',
