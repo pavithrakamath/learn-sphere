@@ -21,6 +21,7 @@ export function LessonView({ lesson }: LessonViewProps) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [userAnswer, setUserAnswer] = useState('');
   const [answerStatus, setAnswerStatus] = useState<AnswerStatus>('unanswered');
+  const [hasMadeMistake, setHasMadeMistake] = useState(false);
 
   const { addMistake, updateScore, markAsCompleted } = useProgress();
 
@@ -53,10 +54,15 @@ export function LessonView({ lesson }: LessonViewProps) {
 
     if (isCorrect) {
       setAnswerStatus('correct');
-      updateScore(lesson.slug, 10);
+      if (!hasMadeMistake) {
+        updateScore(lesson.slug, 10);
+      }
     } else {
       setAnswerStatus('incorrect');
-      addMistake(lesson.slug, currentQuestion.text, currentQuestion.errorDescription);
+      if (!hasMadeMistake) {
+        addMistake(lesson.slug, currentQuestion.text, currentQuestion.errorDescription);
+        setHasMadeMistake(true);
+      }
     }
   };
 
@@ -68,7 +74,13 @@ export function LessonView({ lesson }: LessonViewProps) {
     setCurrentQuestionIndex(nextIndex);
     setUserAnswer('');
     setAnswerStatus('unanswered');
+    setHasMadeMistake(false);
   };
+
+  const handleTryAgain = () => {
+    setUserAnswer('');
+    setAnswerStatus('unanswered');
+  }
   
   if (isLessonFinished) {
     return (
@@ -83,7 +95,11 @@ export function LessonView({ lesson }: LessonViewProps) {
           <p>Great job! You've finished the {lesson.title} lesson.</p>
         </CardContent>
         <CardFooter className="flex-col gap-4">
-          <Button onClick={() => setCurrentQuestionIndex(0)}>Try Again</Button>
+          <Button onClick={() => {
+              setCurrentQuestionIndex(0);
+              setAnswerStatus('unanswered');
+              setHasMadeMistake(false);
+            }}>Try Again</Button>
           <Button asChild variant="outline">
             <Link href="/">Choose Another Lesson</Link>
           </Button>
@@ -122,11 +138,14 @@ export function LessonView({ lesson }: LessonViewProps) {
             value={userAnswer}
             onChange={(e) => setUserAnswer(e.target.value)}
             placeholder="Type your answer here"
-            disabled={answerStatus !== 'unanswered'}
-            onKeyDown={(e) => e.key === 'Enter' && answerStatus === 'unanswered' && handleCheckAnswer()}
+            disabled={answerStatus === 'correct'}
+            onKeyDown={(e) => e.key === 'Enter' && answerStatus !== 'correct' && handleCheckAnswer()}
           />
           {answerStatus === 'unanswered' && (
             <Button onClick={handleCheckAnswer}>Check</Button>
+          )}
+          {answerStatus === 'incorrect' && (
+             <Button onClick={handleTryAgain} variant="outline">Try Again</Button>
           )}
         </div>
         
@@ -161,7 +180,7 @@ export function LessonView({ lesson }: LessonViewProps) {
         )}
       </CardContent>
       <CardFooter>
-        {answerStatus !== 'unanswered' && (
+        {answerStatus === 'correct' && (
           <Button onClick={handleNextQuestion} className="ml-auto bg-accent hover:bg-accent/90">Next Question</Button>
         )}
       </CardFooter>
