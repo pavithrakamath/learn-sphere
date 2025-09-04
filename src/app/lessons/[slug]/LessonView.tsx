@@ -1,6 +1,6 @@
 'use client';
 
-import type { Lesson } from '@/lib/lessons';
+import type { Lesson, Question } from '@/lib/lessons';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -9,6 +9,7 @@ import { useProgress } from '@/hooks/use-progress';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import Link from 'next/link';
 import { CheckCircle2, XCircle, PartyPopper, Lightbulb } from 'lucide-react';
+import { LessonBarChart } from './LessonBarChart';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -91,16 +92,33 @@ export function LessonView({ lesson }: LessonViewProps) {
     );
   }
 
+  const renderQuestion = (question: Question) => {
+    switch (question.type) {
+      case 'chart':
+        return (
+          <>
+            <p className="font-code text-xl pt-2">{question.text}</p>
+            <div className="my-4 h-64">
+              <LessonBarChart data={question.data} />
+            </div>
+            <p className="font-code text-xl pt-2">{question.question}</p>
+          </>
+        )
+      default:
+        return <p className="font-code text-xl pt-2">{question.text}</p>
+    }
+  }
+
   return (
     <Card>
       <CardHeader>
         <CardTitle className="text-2xl font-semibold">Question {currentQuestionIndex + 1}</CardTitle>
-        <p className="font-code text-xl pt-2">{currentQuestion.text}</p>
+        {renderQuestion(currentQuestion)}
       </CardHeader>
       <CardContent>
         <div className="flex gap-2">
           <Input
-            type={currentQuestion.type}
+            type={currentQuestion.type === 'chart' ? 'text' : currentQuestion.type}
             value={userAnswer}
             onChange={(e) => setUserAnswer(e.target.value)}
             placeholder="Type your answer here"
