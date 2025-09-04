@@ -14,7 +14,7 @@ import {
   Square,
   Construction,
   FlipHorizontal,
-  PlusMinus,
+  Binary,
 } from 'lucide-react';
 
 export interface Lesson {
@@ -130,7 +130,7 @@ const icons: Record<string, LucideIcon> = {
   'perimeter-and-area': Square,
   'playing-with-constructions': Construction,
   symmetry: FlipHorizontal,
-  'the-other-side-of-zero': PlusMinus,
+  'the-other-side-of-zero': Binary,
 };
 
 export function getIconForLesson(slug: string): LucideIcon {
