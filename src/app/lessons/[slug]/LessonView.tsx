@@ -10,7 +10,6 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import Link from 'next/link';
 import { CheckCircle2, XCircle, PartyPopper, Lightbulb } from 'lucide-react';
 import { LessonBarChart } from './LessonBarChart';
-import { Skeleton } from '@/components/ui/skeleton';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -56,12 +55,13 @@ export function LessonView({ lesson }: LessonViewProps) {
 
     if (isCorrect) {
       setAnswerStatus('correct');
+      setShowHint(false);
       if (!hasMadeMistake) {
         updateScore(lesson.slug, 10);
       }
     } else {
       setAnswerStatus('incorrect');
-      setShowHint(false); // Reset hint visibility on new incorrect answer
+      setShowHint(true);
       if (!hasMadeMistake) {
         addMistake(lesson.slug, currentQuestion.text, currentQuestion.errorDescription);
         setHasMadeMistake(true);
@@ -167,19 +167,8 @@ export function LessonView({ lesson }: LessonViewProps) {
              <Alert variant="destructive" className="mt-4">
                  <XCircle className="h-4 w-4" />
                 <AlertTitle>Not quite!</AlertTitle>
-                <AlertDescription>That's okay, learning is about trying. Give it another shot, or view the hint.</AlertDescription>
+                <AlertDescription>That's okay, learning is about trying. Have a look at the hint below and give it another shot.</AlertDescription>
              </Alert>
-        )}
-
-        {answerStatus === 'incorrect' && (
-          <div className="mt-4 flex gap-2">
-            {currentQuestion.hint && (
-              <Button variant="secondary" onClick={() => setShowHint(!showHint)}>
-                <Lightbulb className="mr-2 h-4 w-4" />
-                {showHint ? 'Hide' : 'Show'} Hint
-              </Button>
-            )}
-          </div>
         )}
 
         {showHint && currentQuestion.hint && (
