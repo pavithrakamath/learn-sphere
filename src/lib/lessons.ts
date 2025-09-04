@@ -15,6 +15,9 @@ import {
   Construction,
   FlipHorizontal,
   Binary,
+  PenTool,
+  Puzzle,
+  Ruler,
 } from 'lucide-react';
 
 export type InteractiveHint =
@@ -103,79 +106,64 @@ interface LessonInfo {
 
 export const lessons: LessonInfo[] = [
   {
-    slug: 'patterns-in-mathematics',
-    title: 'Patterns in Mathematics',
-    description: 'Identify and create numeric and geometric patterns.',
-  },
-  {
-    slug: 'lines-and-angles',
-    title: 'Lines and Angles',
-    description: 'Understand types of lines and angles.',
-  },
-  {
-    slug: 'number-play',
-    title: 'Number Play',
+    slug: 'playing-with-numbers',
+    title: 'Playing with Numbers',
     description: 'Explore factors, multiples, and divisibility rules.',
   },
   {
-    slug: 'data-handling-presentation',
-    title: 'Data Handling',
-    description: 'Learn to organize and interpret data.',
+    slug: 'basic-geometrical-ideas',
+    title: 'Basic Geometrical Ideas',
+    description: 'Understand points, lines, curves, and angles.',
+  },
+   {
+    slug: 'understanding-elementary-shapes',
+    title: 'Understanding Elementary Shapes',
+    description: 'Learn about different angles and triangles.',
   },
   {
-    slug: 'prime-time',
-    title: 'Prime Time',
-    description: 'Understand prime and composite numbers.',
-  },
-  {
-    slug: 'perimeter-and-area',
-    title: 'Perimeter and Area',
-    description: 'Calculate the perimeter and area of shapes.',
+    slug: 'the-other-side-of-zero',
+    title: 'Integers',
+    description: 'Get to know integers and their operations.',
   },
   {
     slug: 'fractions',
     title: 'Fractions',
     description: 'Master adding, subtracting, and comparing fractions.',
   },
+    {
+    slug: 'decimals',
+    title: 'Decimals',
+    description: 'Understand decimal places and operations.',
+  },
   {
-    slug: 'playing-with-constructions',
-    title: 'Playing with Constructions',
-    description: 'Use tools to construct geometric shapes.',
+    slug: 'data-handling',
+    title: 'Data Handling',
+    description: 'Learn to organize and interpret data.',
+  },
+  {
+    slug: 'mensuration',
+    title: 'Mensuration',
+    description: 'Calculate the perimeter and area of shapes.',
+  },
+  {
+    slug: 'equations',
+    title: 'Algebra',
+    description: 'Learn to solve simple algebraic equations.',
+  },
+  {
+    slug: 'ratios',
+    title: 'Ratio and Proportion',
+    description: 'Explore the relationship between different quantities.',
   },
   {
     slug: 'symmetry',
     title: 'Symmetry',
     description: 'Identify lines of symmetry in different figures.',
   },
-  {
-    slug: 'the-other-side-of-zero',
-    title: 'The Other Side of Zero',
-    description: 'Get to know integers and their operations.',
-  },
-  {
-    slug: 'equations',
-    title: 'Equations',
-    description: 'Learn to solve simple algebraic equations.',
-  },
-  {
-    slug: 'decimals',
-    title: 'Decimals',
-    description: 'Understand decimal places and operations.',
-  },
-  {
-    slug: 'percentages',
-    title: 'Percentages',
-    description: 'Convert between fractions, decimals, and percentages.',
-  },
-  {
-    slug: 'ratios',
-    title: 'Ratios',
-    description: 'Explore the relationship between different quantities.',
-  },
-  {
-    slug: 'unit-conversions',
-    title: 'Unit Conversions',
-    description: 'Practice converting between different units of measurement.',
+   {
+    slug: 'playing-with-constructions',
+    title: 'Practical Geometry',
+    description: 'Use tools to construct geometric shapes.',
   },
 ];
 
@@ -188,13 +176,15 @@ const icons: Record<string, LucideIcon> = {
   'unit-conversions': GitCompareArrows,
   'patterns-in-mathematics': Shapes,
   'lines-and-angles': ScanLine,
-  'number-play': Play,
-  'data-handling-presentation': Presentation,
-  'prime-time': Gem,
-  'perimeter-and-area': Square,
+  'playing-with-numbers': Play,
+  'data-handling': Presentation,
+  'prime-and-composite-numbers': Gem,
+  mensuration: Ruler,
   'playing-with-constructions': Construction,
   symmetry: FlipHorizontal,
   'the-other-side-of-zero': Binary,
+  'basic-geometrical-ideas': PenTool,
+  'understanding-elementary-shapes': Puzzle,
 };
 
 export function getIconForLesson(slug: string): LucideIcon {

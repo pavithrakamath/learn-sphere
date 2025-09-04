@@ -1,0 +1,44 @@
+
+[
+    {
+      "text": "Is 15 a prime number?",
+      "type": "multiple-choice",
+      "options": ["Yes", "No"],
+      "answer": "No",
+      "errorDescription": "The student is confusing the definition of prime and composite numbers. Remind them that a prime number has only two factors: 1 and itself. (15 has factors 1, 3, 5, 15).",
+      "hint": "A prime number can only be divided by 1 and itself. Let's test 15. Can it be divided evenly by any number other than 1 and 15? Let's check together in the section below.",
+      "interactiveHint": {
+        "type": "factor-checker",
+        "number": 15
+      }
+    },
+    {
+      "text": "Which of these is a prime number?",
+      "type": "multiple-choice",
+      "options": ["9", "10", "11", "12"],
+      "answer": "11",
+      "errorDescription": "The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.",
+      "hint": "Let's be number detectives and check each option. Remember, a prime number has ONLY two factors: 1 and itself.\n\n- Check 9: Can you multiply any numbers other than 1 and 9 to get 9? (Hint: think about the 3 times table).\n- Check 10: Does it end in a 0? All numbers ending in 0 can be divided by...?\n- Check 12: It's an even number. All even numbers (except 2) can be divided by...?\n- Check 11: Can you think of ANY other numbers besides 1 and 11 that divide into it evenly?\n\nThe one that has no other factors is our prime number!"
+    },
+    {
+      "text": "Is 23 a prime number?",
+      "type": "multiple-choice",
+      "options": ["Yes", "No"],
+      "answer": "Yes",
+      "errorDescription": "The student needs to test a larger number for primality. This encourages them to check divisibility by numbers like 2, 3, 4, 5, etc.",
+      "hint": "Remember the definition: a prime number only has two factors, 1 and itself. Let's see if 23 has any other hidden factors. Let's use our tool to check it out.",
+      "interactiveHint": {
+        "type": "factor-checker",
+        "number": 23
+      }
+    },
+    {
+      "text": "The number 1 is...",
+      "type": "multiple-choice",
+      "options": ["Prime", "Composite", "Neither prime nor composite"],
+      "answer": "Neither prime nor composite",
+      "errorDescription": "The student needs to know the special status of the number 1.",
+      "hint": "This is a tricky one that catches everyone! Let's think about the rules.\n- A prime number must have exactly two different factors.\n- A composite number must have more than two factors.\n\nNow let's look at 1. How many factors does it have? What are they? Does it fit either of the definitions above?"
+    }
+  ]
+  

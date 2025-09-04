@@ -1,0 +1,19 @@
+
+[
+    {
+        "text": "What is the smallest, most basic unit in geometry, often represented by a dot?",
+        "type": "multiple-choice",
+        "options": ["Line", "Point", "Curve", "Angle"],
+        "answer": "Point",
+        "errorDescription": "The student needs to recall the fundamental definitions in geometry. A point has no size, only position.",
+        "hint": "Think about the very beginning of any drawing. What is the first mark you make? It marks a location, but it doesn't have any length or width itself. This is the starting 'point' for all other shapes."
+    },
+    {
+        "text": "A line that goes on forever in both directions is called a...",
+        "type": "multiple-choice",
+        "options": ["Line Segment", "Ray", "Line", "Curve"],
+        "answer": "Line",
+        "errorDescription": "The student is confusing lines, line segments, and rays.",
+        "hint": "In geometry, we have a few ways to talk about straight paths.\n- A 'Line Segment' has two endpoints; it stops.\n- A 'Ray' has one starting point and goes on forever in one direction.\n- What do we call the one that has no endpoints and goes on forever in both directions?"
+    }
+]

@@ -1,0 +1,19 @@
+
+[
+    {
+      "text": "An angle that is less than 90 degrees is called a ___ angle.",
+      "type": "multiple-choice",
+      "options": ["Acute", "Obtuse", "Right", "Straight"],
+      "answer": "Acute",
+      "errorDescription": "The student needs to memorize the basic terminology for angles (acute, obtuse, right).",
+      "hint": "Think of the word 'acute' in English. It can mean sharp. An acute angle looks like a sharp point, smaller than the corner of a square. Which option fits that description?"
+    },
+    {
+      "text": "A triangle with all three sides of equal length is called...",
+      "type": "multiple-choice",
+      "options": ["Isosceles", "Scalene", "Equilateral", "Right-angled"],
+      "answer": "Equilateral",
+      "errorDescription": "The student is confused about the classification of triangles by their side lengths.",
+      "hint": "Let's break down the names!\n- 'Iso' often means 'same' and 'sceles' relates to legs. (It has two same legs/sides).\n- 'Equi' means 'equal' and 'lateral' means 'side'. What do you think 'equilateral' means?"
+    }
+]
