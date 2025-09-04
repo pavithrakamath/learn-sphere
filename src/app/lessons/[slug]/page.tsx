@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { getLessonBySlug } from '@/lib/lessons';
+import { getLessonBySlug, getIconForLesson } from '@/lib/lessons';
 import { Header } from '@/components/Header';
 import { LessonView } from './LessonView';
 
@@ -16,7 +16,7 @@ export default function LessonPage({ params }: LessonPageProps) {
     notFound();
   }
 
-  const Icon = lesson.icon;
+  const Icon = getIconForLesson(lesson.slug);
 
   return (
     <div className="flex min-h-screen w-full flex-col">

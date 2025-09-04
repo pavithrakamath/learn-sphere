@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import type { LucideIcon } from 'lucide-react';
 import {
   Card,
   CardContent,
@@ -10,12 +9,12 @@ import {
 } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import { getIconForLesson } from '@/lib/lessons';
 
 interface Lesson {
   slug: string;
   title: string;
   description: string;
-  icon: LucideIcon;
 }
 
 interface LessonCardProps {
@@ -23,7 +22,7 @@ interface LessonCardProps {
 }
 
 export function LessonCard({ lesson }: LessonCardProps) {
-  const Icon = lesson.icon;
+  const Icon = getIconForLesson(lesson.slug);
   return (
     <Card className="flex transform flex-col transition-transform duration-300 hover:scale-105 hover:shadow-xl">
       <CardHeader className="flex-row items-center gap-4">

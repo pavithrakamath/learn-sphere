@@ -12,7 +12,6 @@ export interface Lesson {
   slug: string;
   title: string;
   description: string;
-  icon: LucideIcon;
   questions: Question[];
 }
 
@@ -23,44 +22,57 @@ export interface Question {
   errorDescription: string;
 }
 
-export const lessons: Omit<Lesson, 'questions'>[] = [
+interface LessonInfo {
+  slug: string;
+  title: string;
+  description: string;
+}
+
+export const lessons: LessonInfo[] = [
   {
     slug: 'equations',
     title: 'Equations',
     description: 'Learn to solve simple algebraic equations.',
-    icon: Calculator,
   },
   {
     slug: 'fractions',
     title: 'Fractions',
     description: 'Master adding, subtracting, and comparing fractions.',
-    icon: DivideCircle,
   },
   {
     slug: 'decimals',
     title: 'Decimals',
     description: 'Understand decimal places and operations.',
-    icon: Baseline,
   },
   {
     slug: 'percentages',
     title: 'Percentages',
     description: 'Convert between fractions, decimals, and percentages.',
-    icon: Percent,
   },
   {
     slug: 'ratios',
     title: 'Ratios',
     description: 'Explore the relationship between different quantities.',
-    icon: Scaling,
   },
   {
     slug: 'unit-conversions',
     title: 'Unit Conversions',
     description: 'Practice converting between different units of measurement.',
-    icon: GitCompareArrows,
   },
 ];
+
+const icons: Record<string, LucideIcon> = {
+  equations: Calculator,
+  fractions: DivideCircle,
+  decimals: Baseline,
+  percentages: Percent,
+  ratios: Scaling,
+  'unit-conversions': GitCompareArrows,
+};
+
+export function getIconForLesson(slug: string): LucideIcon {
+  return icons[slug] || Calculator;
+}
 
 const lessonDetails: Record<string, Question[]> = {
   fractions: [
