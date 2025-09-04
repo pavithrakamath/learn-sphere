@@ -271,8 +271,14 @@ const lessonDetails: Record<string, Question[]> = {
     },
     {
       text: 'What are the factors of 12?',
-      type: 'text',
-      answer: ['1, 2, 3, 4, 6, 12', '1,2,3,4,6,12'],
+      type: 'multiple-choice',
+      answer: '1, 2, 3, 4, 6, 12',
+      options: [
+        '1, 12',
+        '1, 2, 3, 4, 6',
+        '1, 2, 3, 4, 6, 12',
+        '12, 24, 36',
+      ],
       errorDescription:
         'The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.',
       hint: "Factors are numbers that multiply together to make another number. Let's find them in pairs. We know 1 x 12 = 12. What's another pair? Does 2 work? 2 x ? = 12. Keep going like that!",
@@ -291,7 +297,7 @@ const lessonDetails: Record<string, Question[]> = {
         { name: 'Mango', value: 25 },
       ],
       question: 'Which fruit was sold the most?',
-      answer: ['Banana'],
+      answer: 'Banana',
       errorDescription:
         'The student is having trouble reading the bar chart. They should look for the tallest bar.',
       hint: "To find the most popular fruit, you need to look for the highest bar on the chart. Which fruit's bar reaches the highest number?",
@@ -308,7 +314,7 @@ const lessonDetails: Record<string, Question[]> = {
         { name: 'Mango', value: 25 },
       ],
       question: 'How many more Bananas were sold than Apples?',
-      answer: ['15'],
+      answer: '15',
       errorDescription:
         'The student needs help with interpreting the data to find a difference. They need to find the values for both fruits and then subtract.',
       hint: 'First, let’s read the chart. How many Bananas were sold? Now, how many Apples were sold? To find out "how many more," what math operation should you use between those two numbers?',
@@ -316,7 +322,7 @@ const lessonDetails: Record<string, Question[]> = {
   ],
   'prime-time': [
     {
-      text: 'Is 15 a prime number? (yes/no)',
+      text: 'Is 15 a prime number?',
       type: 'multiple-choice',
       options: ['Yes', 'No'],
       answer: 'No',
@@ -342,7 +348,7 @@ const lessonDetails: Record<string, Question[]> = {
     {
       text: 'A rectangle is 5 cm long and 4 cm wide. What is its perimeter?',
       type: 'number',
-      answer: ['18'],
+      answer: '18',
       errorDescription:
         'The student may have calculated the area instead of the perimeter. Remind them that perimeter is the distance around the shape (2*length + 2*width).',
       hint: "Perimeter is the total distance all the way around the outside of a shape. A rectangle has four sides, right? Two sides are 5 cm and two sides are 4 cm. What do you get when you add all of those up?",
@@ -350,7 +356,7 @@ const lessonDetails: Record<string, Question[]> = {
     {
       text: 'A square has a side length of 6 cm. What is its area?',
       type: 'number',
-      answer: ['36'],
+      answer: '36',
       errorDescription:
         'The student may have calculated the perimeter. Remind them that area of a square is side * side.',
       hint: "Area is the space inside a shape. For a square or rectangle, you find it by multiplying the length times the width. What do you get when you multiply this square's sides together?",
@@ -387,7 +393,7 @@ const lessonDetails: Record<string, Question[]> = {
       hint: "Let's count them! You can fold a square in half from top to bottom (that's 1), and from side to side (that's 2). But there are more! How else can you fold a square so the two halves match up perfectly?",
     },
     {
-      text: 'Does the letter "R" have a line of symmetry? (yes/no)',
+      text: 'Does the letter "R" have a line of symmetry?',
       type: 'multiple-choice',
       options: ['Yes', 'No'],
       answer: 'No',
@@ -400,7 +406,7 @@ const lessonDetails: Record<string, Question[]> = {
     {
       text: 'What is -5 + 3?',
       type: 'number',
-      answer: ['-2'],
+      answer: '-2',
       errorDescription:
         'The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.',
       hint: 'Imagine a number line. You start at -5. When you add a positive number (like 3), you move to the right. If you move 3 steps to the right from -5, where do you land?',
@@ -408,7 +414,7 @@ const lessonDetails: Record<string, Question[]> = {
     {
       text: 'What is 4 - (-2)?',
       type: 'number',
-      answer: ['6'],
+      answer: '6',
       errorDescription:
         'The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.',
       hint: "This looks tricky! But there's a rule: subtracting a negative number is the same as adding its positive opposite. So, what is another way to write '4 - (-2)'?",
