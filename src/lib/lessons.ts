@@ -34,6 +34,10 @@ export type InteractiveHint =
       width: number;
       height: number;
       calculation: 'perimeter' | 'area';
+    }
+  | {
+      type: 'symmetry-visualizer';
+      shape: 'square' | 'letter-r';
     };
 
 
@@ -436,7 +440,11 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '4',
       errorDescription:
         'The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.',
-      hint: "A line of symmetry is an imaginary line where you can fold a shape and have both halves match up perfectly. Let's count them on a square:\n1. You can fold it horizontally (top edge to bottom edge).\n2. You can fold it vertically (left edge to right edge).\nBut there are two more tricky ones! Think about folding it corner-to-corner. How many ways can you do that?",
+      hint: "A line of symmetry is an imaginary line where you can fold a shape and have both halves match up perfectly. Let's look at a visual to be sure.",
+      interactiveHint: {
+        type: 'symmetry-visualizer',
+        shape: 'square',
+      },
     },
     {
       text: 'Does the letter "R" have a line of symmetry?',
@@ -445,7 +453,11 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'No',
       errorDescription:
         'The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.',
-      hint: 'Imagine the letter "R" is printed on a clear piece of plastic. If you fold it down the middle vertically, will the left half cover the right half exactly? No. What if you fold it horizontally? Still no. If you can\'t find any fold that makes the two halves match up perfectly, then it has no line of symmetry.',
+      hint: 'Let\'s visualize the letter "R" to check. Remember, for a line to be a line of symmetry, the shape has to be identical on both sides of the line.',
+      interactiveHint: {
+        type: 'symmetry-visualizer',
+        shape: 'letter-r',
+      },
     },
   ],
   'the-other-side-of-zero': [

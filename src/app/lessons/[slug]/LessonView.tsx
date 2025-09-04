@@ -12,6 +12,7 @@ import { FactorChecker } from './FactorChecker';
 import { QuestionRenderer } from './QuestionRenderer';
 import { PatternVisualizer } from './PatternVisualizer';
 import { ShapeVisualizer } from './ShapeVisualizer';
+import { SymmetryVisualizer } from './SymmetryVisualizer';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -124,6 +125,8 @@ export function LessonView({ lesson }: LessonViewProps) {
           return <PatternVisualizer {...currentQuestion.interactiveHint} />;
         case 'shape-visualizer':
             return <ShapeVisualizer {...currentQuestion.interactiveHint} />;
+        case 'symmetry-visualizer':
+            return <SymmetryVisualizer {...currentQuestion.interactiveHint} />;
         default:
           return null;
       }
