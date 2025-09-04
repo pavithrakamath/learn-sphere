@@ -28,5 +28,21 @@
       "answer": "15",
       "errorDescription": "The student needs help with interpreting the data to find a difference. They need to find the values for both fruits and then subtract.",
       "hint": "This is a two-step problem, but it's straightforward!\n\nStep 1: Find the value for each fruit. Look at the bar for \"Banana\" and see which number it lines up with on the side. Do the same for \"Apple\".\n\nStep 2: The question asks \"how many more,\" which is a clue that we need to find the difference between the two values. Which operation do we use to find the difference? (Addition, subtraction, multiplication, or division?)"
+    },
+    {
+      "type": "chart",
+      "component": "BarChart",
+      "text": "The bar chart shows the number of fruits sold.",
+      "data": [
+        { "name": "Apple", "value": 45 },
+        { "name": "Banana", "value": 60 },
+        { "name": "Orange", "value": 30 },
+        { "name": "Grapes", "value": 50 },
+        { "name": "Mango", "value": 25 }
+      ],
+      "question": "Which fruit was sold the least?",
+      "answer": "Mango",
+      "errorDescription": "The student is having trouble reading the bar chart for the lowest value. They should look for the shortest bar.",
+      "hint": "Just like the tallest bar shows the biggest number, the shortest bar shows the smallest number. Look for the fruit with the bar that is lowest on the chart."
     }
 ]

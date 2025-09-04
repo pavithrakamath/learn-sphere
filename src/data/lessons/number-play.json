@@ -19,6 +19,14 @@
       ],
       "errorDescription": "The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.",
       "hint": "Factors are all the numbers that can be multiplied to get another number. Let's find all the pairs for 12. It's best to be systematic:\n\n- Start with 1: 1 × 12 = 12. So, 1 and 12 are factors.\n- Try 2: Does 2 go into 12 evenly? Yes, 2 × 6 = 12. So, 2 and 6 are factors.\n- Try 3: Does 3 go into 12 evenly? Yes, 3 × 4 = 12. So, 3 and 4 are factors.\n- What about 5? No.\n\nNow, collect all the numbers we found into one list, from smallest to largest. Which option matches?"
+    },
+    {
+      "text": "A number that is divisible by 2 is called an ___ number.",
+      "type": "multiple-choice",
+      "options": ["Even", "Odd", "Prime", "Factor"],
+      "answer": "Even",
+      "errorDescription": "The student needs to recall the definition of an even number.",
+      "hint": "Think about how we count: 1, 2, 3, 4, 5, 6... We often talk about numbers that can be split into two equal groups without any leftovers. These are the numbers we use when we pair things up, like socks! What is the special name for these numbers?"
     }
   ]
   

@@ -22,6 +22,14 @@
         "type": "symmetry-visualizer",
         "shape": "letter-r"
       }
+    },
+    {
+      "text": "Which of these letters has a horizontal line of symmetry?",
+      "type": "multiple-choice",
+      "options": ["A", "B", "C", "D"],
+      "answer": ["B", "C", "D"],
+      "errorDescription": "The student needs to differentiate between vertical and horizontal symmetry.",
+      "hint": "A horizontal line of symmetry is a line that runs from left to right, cutting the shape into a top half and a bottom half that are mirror images of each other. Imagine drawing a line through the middle of each letter. Which ones can be folded top-to-bottom so the parts match perfectly? (There might be more than one answer!)"
     }
   ]
   

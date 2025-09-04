@@ -18,6 +18,18 @@
       "answer": "11",
       "errorDescription": "The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.",
       "hint": "Let's be number detectives and check each option. Remember, a prime number has ONLY two factors: 1 and itself.\n\n- Check 9: Can you multiply any numbers other than 1 and 9 to get 9? (Hint: think about the 3 times table).\n- Check 10: Does it end in a 0? All numbers ending in 0 can be divided by...?\n- Check 12: It's an even number. All even numbers (except 2) can be divided by...?\n- Check 11: Can you think of ANY other numbers besides 1 and 11 that divide into it evenly?\n\nThe one that has no other factors is our prime number!"
+    },
+    {
+      "text": "Is 23 a prime number?",
+      "type": "multiple-choice",
+      "options": ["Yes", "No"],
+      "answer": "Yes",
+      "errorDescription": "The student needs to test a larger number for primality. This encourages them to check divisibility by numbers like 2, 3, 4, 5, etc.",
+      "hint": "Remember the definition: a prime number only has two factors, 1 and itself. Let's see if 23 has any other hidden factors. Let's use our tool to check it out.",
+      "interactiveHint": {
+        "type": "factor-checker",
+        "number": 23
+      }
     }
   ]
   
