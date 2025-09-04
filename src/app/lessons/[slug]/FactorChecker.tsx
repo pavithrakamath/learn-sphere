@@ -21,25 +21,36 @@ export function FactorChecker({ numberToCheck }: FactorCheckerProps) {
   const numbers = Array.from({ length: numberToCheck - 2 }, (_, i) => i + 2);
   const [results, setResults] = useState<Record<number, boolean | null>>({});
   const [userAnswers, setUserAnswers] = useState<Record<number, string>>({});
-  const [showFeedback, setShowFeedback] = useState<Record<number, boolean>>({});
 
-  const handleCheck = (num: number) => {
-    const isDivisible = numberToCheck % num === 0;
-    const userAnswerIsCorrect = (userAnswers[num]?.toLowerCase() === 'yes' && isDivisible) || (userAnswers[num]?.toLowerCase() === 'no' && !isDivisible);
-    setResults((prev) => ({ ...prev, [num]: userAnswerIsCorrect }));
-    setShowFeedback((prev) => ({ ...prev, [num]: true }));
+  const handleCheckAll = () => {
+    const newResults: Record<number, boolean> = {};
+    numbers.forEach((num) => {
+      const isDivisible = numberToCheck % num === 0;
+      const userAnswerIsCorrect =
+        (userAnswers[num]?.toLowerCase() === 'yes' && isDivisible) ||
+        (userAnswers[num]?.toLowerCase() === 'no' && !isDivisible);
+      newResults[num] = userAnswerIsCorrect;
+    });
+    setResults(newResults);
+  };
+
+  const handleInputChange = (num: number, value: string) => {
+    setUserAnswers((prev) => ({ ...prev, [num]: value }));
+    // Reset results when user changes an answer
+    if (Object.keys(results).length > 0) {
+      setResults({});
+    }
   };
   
-  const handleInputChange = (num: number, value: string) => {
-    setUserAnswers(prev => ({...prev, [num]: value}));
-    setShowFeedback(prev => ({...prev, [num]: false}));
-  }
+  const allAnswersProvided = numbers.every(num => userAnswers[num] && (userAnswers[num].toLowerCase() === 'yes' || userAnswers[num].toLowerCase() === 'no'));
 
   const allCorrect = numbers.every(num => {
-      const isDivisible = numberToCheck % num === 0;
-      return (userAnswers[num]?.toLowerCase() === 'yes' && isDivisible) || (userAnswers[num]?.toLowerCase() === 'no' && !isDivisible);
+    const isDivisible = numberToCheck % num === 0;
+    const userAnswerIsCorrect = (userAnswers[num]?.toLowerCase() === 'yes' && isDivisible) || (userAnswers[num]?.toLowerCase() === 'no' && !isDivisible);
+    return userAnswerIsCorrect;
   });
-
+  
+  const isChecked = Object.keys(results).length > 0;
 
   return (
     <div className="mt-4">
@@ -53,7 +64,7 @@ export function FactorChecker({ numberToCheck }: FactorCheckerProps) {
           <TableRow>
             <TableHead>Number to Divide By</TableHead>
             <TableHead>Does it Divide {numberToCheck} Evenly? (yes/no)</TableHead>
-            <TableHead className="text-right">Check</TableHead>
+            <TableHead className="text-right">Result</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -61,33 +72,46 @@ export function FactorChecker({ numberToCheck }: FactorCheckerProps) {
             <TableRow key={num}>
               <TableCell className="font-medium">{num}</TableCell>
               <TableCell>
-                <div className="flex items-center gap-2">
-                 <Input
-                    type="text"
-                    placeholder="Type yes or no"
-                    value={userAnswers[num] || ''}
-                    onChange={(e) => handleInputChange(num, e.target.value)}
-                    className="w-36"
-                    disabled={results[num] === true}
-                  />
-                  {showFeedback[num] && results[num] === true && <Check className="h-5 w-5 text-green-500" />}
-                  {showFeedback[num] && results[num] === false && <X className="h-5 w-5 text-red-500" />}
-                </div>
+                <Input
+                  type="text"
+                  placeholder="Type yes or no"
+                  value={userAnswers[num] || ''}
+                  onChange={(e) => handleInputChange(num, e.target.value)}
+                  className="w-36"
+                  disabled={isChecked && results[num] === true}
+                />
               </TableCell>
               <TableCell className="text-right">
-                <Button size="sm" onClick={() => handleCheck(num)} disabled={results[num] === true}>
-                  Check Answer
-                </Button>
+                <div className="flex justify-end items-center h-full">
+                  {results[num] === true && (
+                    <Check className="h-5 w-5 text-green-500" />
+                  )}
+                  {results[num] === false && (
+                    <X className="h-5 w-5 text-red-500" />
+                  )}
+                </div>
               </TableCell>
             </TableRow>
           ))}
         </TableBody>
       </Table>
-       {allCorrect && (
-          <div className="mt-6 rounded-lg border border-green-500 bg-green-50 p-4 text-green-800">
-              <h4 className="font-bold flex items-center"><Check className="mr-2 h-5 w-5" /> All Done!</h4>
-              <p>Great work! You've found that {numberToCheck} can be divided by numbers other than 1 and itself. That means {numberToCheck} is **not** a prime number. Now, try answering the original question again!</p>
-          </div>
+      <div className="mt-4 flex justify-end">
+        {!isChecked && (
+          <Button onClick={handleCheckAll} disabled={!allAnswersProvided}>Check All Answers</Button>
+        )}
+        {isChecked && !allCorrect && (
+           <Button onClick={() => setResults({})}>Try Again</Button>
+        )}
+      </div>
+      {isChecked && allCorrect && (
+        <div className="mt-6 rounded-lg border border-green-500 bg-green-50 p-4 text-green-800">
+          <h4 className="font-bold flex items-center">
+            <Check className="mr-2 h-5 w-5" /> All Done!
+          </h4>
+          <p>
+            Great work! You've found that {numberToCheck} can be divided by numbers other than 1 and itself. That means {numberToCheck} is **not** a prime number. Now, try answering the original question again!
+          </p>
+        </div>
       )}
     </div>
   );
