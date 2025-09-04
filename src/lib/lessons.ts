@@ -200,7 +200,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '3/4',
       errorDescription:
         'The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.',
-      hint: "To add fractions with different bottom numbers (denominators), we need to make them match. Can you turn 1/2 into a fraction that has a 4 on the bottom? What would the top number be? Once you do that, you can just add the top numbers!",
+      hint: "To add fractions with different bottom numbers (denominators), we first need to make them match. Think about it like trying to add apples and oranges! \n\nWe have 1/2 and 1/4. Can we turn 1/2 into a fraction that has a 4 on the bottom? \n(Hint: what do you multiply 2 by to get 4? Do the same to the top number!) \n\nOnce both fractions have the same denominator, you can just add the top numbers (numerators) together!",
     },
     {
       text: 'Which fraction is larger: 2/3 or 3/5?',
@@ -209,7 +209,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '2/3',
       errorDescription:
         'The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.',
-      hint: "It's tough to compare fractions with different denominators! Let's find a 'common denominator'—a number that both 3 and 5 can multiply into. A good trick is to multiply them: 3 × 5 = 15. Now, can you convert both 2/3 and 3/5 into fractions with 15 at the bottom? Which one has the bigger top number?",
+      hint: "It's tough to compare fractions just by looking at them when their denominators (the bottom numbers) are different. The best way is to find a 'common denominator'.\n\nA simple trick is to multiply the two denominators together: 3 × 5 = 15.\n\nNow, convert both fractions so they have 15 as the denominator:\n- For 2/3, how many times does 3 go into 15? Multiply the top number (2) by that.\n- For 3/5, how many times does 5 go into 15? Multiply the top number (3) by that.\n\nOnce they both have 15 on the bottom, the fraction with the bigger top number is the larger one!",
     },
     {
       text: 'What is 5/6 - 1/3?',
@@ -218,7 +218,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['1/2', '3/6'],
       errorDescription:
         'The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.',
-      hint: "Just like with adding, we need a common denominator to subtract. We have 6 and 3. Can we turn the 1/3 into a fraction with 6 at the bottom? What would the new top number be? Now you can subtract easily!",
+      hint: "Just like with adding, we need a common denominator to subtract. We have 6 and 3.\n\nCan we turn the 1/3 into a fraction with a 6 at the bottom? (Hint: what do you multiply 3 by to get 6? Do the same to the top number, 1.)\n\nOnce you have the new fraction, the subtraction becomes easy: just subtract the top numbers!",
     },
   ],
   equations: [
@@ -229,7 +229,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '7',
       errorDescription:
         'The student needs help with isolating the variable in a simple one-step equation.',
-      hint: "Think of an equation as a balanced scale. To find 'x', we want to get it by itself on one side. Right now, it has '+ 5' next to it. What's the opposite of adding 5? If we do that to both sides of the equals sign, what do we get?",
+      hint: "Think of an equation as a perfectly balanced scale. If you do something to one side, you have to do the exact same thing to the other side to keep it balanced.\n\nOur goal is to get 'x' all by itself. Right now, it has '+ 5' with it. What's the opposite of adding 5? If we do that to both sides of the equals sign, what answer do we get for x?",
     },
     {
       text: 'Solve for y: 3y = 21',
@@ -238,7 +238,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '7',
       errorDescription:
         'The student seems to be having trouble with division to solve for a variable. They might be trying to subtract instead.',
-      hint: "The expression '3y' is a secret code for '3 multiplied by y'. To get 'y' by itself, we have to do the opposite of what's being done to it. What is the opposite of multiplying by 3? Let's do that to both sides!",
+      hint: "Let's decode '3y'. In algebra, when a number and a letter are right next to each other, it means they are multiplied. So, this equation is '3 times y equals 21'.\n\nTo find 'y', we need to get it by itself. What's the opposite operation of multiplying by 3? Let's do that to both sides of the equation to find our answer!",
     },
   ],
   'patterns-in-mathematics': [
@@ -268,7 +268,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Square Numbers',
       errorDescription:
         'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.',
-      hint: "This pattern is a bit trickier than just adding! Let's think about the position of each number. \nThe first number is 1. (1 × 1 = 1) \nThe second number is 4. (2 × 2 = 4) \nThe third number is 9. (3 × 3 = 9) \nWhat do you think the fourth number is? This special pattern has a name. Do you know what it is?",
+      hint: "This pattern is a bit trickier than just adding or multiplying by the same number each time. Let's look at the position of each number in the sequence:\n\nThe 1st number is 1. (Think: 1 × 1 = 1)\nThe 2nd number is 4. (Think: 2 × 2 = 4)\nThe 3rd number is 9. (Think: 3 × 3 = 9)\nThe 4th number is 16. (Think: 4 × 4 = 16)\n\nWhat do you notice? Each number is its position number multiplied by itself. This special pattern has a name. Do you know what it is?",
     },
   ],
   'lines-and-angles': [
@@ -279,7 +279,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Right',
       errorDescription:
         'The student needs to memorize the basic terminology for angles (acute, obtuse, right).',
-      hint: "Think about the corner of a perfect square or the corner of a book page. That special 'L' shape is a perfect example of this kind of angle. What is it called?",
+      hint: "Let's think about some real-world examples. Look at the corner of a book, a square tile on the floor, or where the wall meets the floor. They all form a perfect 'L' shape. This special 90-degree angle has a name that sounds like it's 'correct' or 'proper'. Which option fits that description?",
     },
     {
       text: 'Two lines that never intersect and are always the same distance apart are called ___ lines.',
@@ -288,7 +288,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Parallel',
       errorDescription:
         'The student is confused about the definition of parallel lines versus intersecting or perpendicular lines.',
-      hint: "Imagine the two rails of a train track. They run alongside each other for miles and miles but never touch. What's the mathematical word for lines that behave like that?",
+      hint: "Imagine the two steel rails of a train track. They run alongside each other for miles and miles. For the train to stay on the track, what must be true about those two lines? They can never get closer together or further apart, and they can never cross. What is the mathematical word for lines that do that?",
     },
   ],
   'number-play': [
@@ -299,7 +299,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'No',
       errorDescription:
         'The student does not know the divisibility rule for 3 (sum of digits). Encourage them to add the digits (7 + 9 = 16) and see if that sum is divisible by 3.',
-      hint: "There's a neat trick for checking divisibility by 3! You don't have to do the long division. Just add the digits of the number together. What is 7 + 9? Is that result a number that 3 can divide into evenly?",
+      hint: "There's a neat trick for checking divisibility by 3, so you don't have to do long division! It works for any number.\n\nStep 1: Add the digits of the number together. What is 7 + 9?\nStep 2: Look at the sum. Is that new number divisible by 3? (Hint: is it in the 3 times table? 3, 6, 9, 12, 15, 18...)\n\nIf the sum of the digits is divisible by 3, the original number is too. If not, then it isn't.",
     },
     {
       text: 'What are the factors of 12?',
@@ -313,7 +313,7 @@ const lessonDetails: Record<string, Question[]> = {
       ],
       errorDescription:
         'The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.',
-      hint: "Factors are numbers that you can multiply to get another number. Let's find them in pairs for 12. We know 1 × 12 = 12. So, 1 and 12 are factors. Can 2 be multiplied by something to make 12? How about 3? Let's list all the pairs we can find.",
+      hint: "Factors are all the numbers that can be multiplied to get another number. Let's find all the pairs for 12. It's best to be systematic:\n\n- Start with 1: 1 × 12 = 12. So, 1 and 12 are factors.\n- Try 2: Does 2 go into 12 evenly? Yes, 2 × 6 = 12. So, 2 and 6 are factors.\n- Try 3: Does 3 go into 12 evenly? Yes, 3 × 4 = 12. So, 3 and 4 are factors.\n- What about 5? No.\n\nNow, collect all the numbers we found into one list, from smallest to largest. Which option matches?",
     },
   ],
   'data-handling-presentation': [
@@ -332,7 +332,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Banana',
       errorDescription:
         'The student is having trouble reading the bar chart. They should look for the tallest bar.',
-      hint: "The bar chart is a picture of the data. To find the fruit that was sold the most, we need to look for the tallest bar. Which fruit has the bar that reaches the highest number on the side of the chart?",
+      hint: "The bar chart is a visual way to compare numbers. The 'taller' the bar, the larger the number it represents. To find the fruit that was sold the most, simply look for the bar that reaches the highest up the chart. Which fruit is that?",
     },
     {
       type: 'number',
@@ -347,7 +347,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '15',
       errorDescription:
         'The student needs help with interpreting the data to find a difference. They need to find the values for both fruits and then subtract.',
-      hint: 'This is a two-step problem. First, find the bar for "Banana" and see what number it lines up with on the side. Then, do the same for "Apple". The question asks "how many more," which is a clue that we need to find the difference. What operation finds the difference between two numbers?',
+      hint: 'This is a two-step problem, but it\'s straightforward!\n\nStep 1: Find the value for each fruit. Look at the bar for "Banana" and see which number it lines up with on the side. Do the same for "Apple".\n\nStep 2: The question asks "how many more," which is a clue that we need to find the difference between the two values. Which operation do we use to find the difference? (Addition, subtraction, multiplication, or division?)',
     },
   ],
   'prime-time': [
@@ -371,7 +371,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '11',
       errorDescription:
         'The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.',
-      hint: "Let's be detectives and check each number. A prime number has ONLY two factors: 1 and itself. \n- Can 9 be divided by anything else? (Hint: 3×3) \n- What about 10? (Hint: ends in a 0) \n- What about 11? Can you think of any numbers besides 1 and 11 that divide into it? \n- What about 12? (Hint: it's an even number).",
+      hint: "Let's be number detectives and check each option. Remember, a prime number has ONLY two factors: 1 and itself.\n\n- Check 9: Can you multiply any numbers other than 1 and 9 to get 9? (Hint: think about the 3 times table).\n- Check 10: Does it end in a 0? All numbers ending in 0 can be divided by...?\n- Check 12: It's an even number. All even numbers (except 2) can be divided by...?\n- Check 11: Can you think of ANY other numbers besides 1 and 11 that divide into it evenly?\n\nThe one that has no other factors is our prime number!",
     },
   ],
   'perimeter-and-area': [
@@ -416,7 +416,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Compass',
       errorDescription:
         'The student needs to learn the names and uses of basic geometric instruments.',
-      hint: 'This is a special tool for geometry. It has a sharp point on one end to anchor it, and a holder for a pencil on the other end. By keeping the pointed end still and swinging the pencil end, you can draw a perfect circle.',
+      hint: 'This is a special tool for geometry. It has a sharp point on one end to anchor it to the paper, and a holder for a pencil on the other end. By keeping the pointed end still and swinging the pencil end around, you can draw a perfect circle.',
     },
     {
       text: 'To bisect an angle means to divide it into two ___ angles.',
@@ -425,7 +425,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Equal',
       errorDescription:
         'The student does not understand the term "bisect". Explain that it means to cut something into two equal halves.',
-      hint: 'Let\'s break down the word. "Bi-" is a prefix that means "two" (like in "bicycle"). "Sect" means "to cut". So, "bisect" literally means to cut into two. When we do this in geometry, we always mean two perfectly... what kind of pieces?',
+      hint: 'Let\'s break down the word. "Bi-" is a prefix that means "two" (like in "bicycle"). "Sect" means "to cut" (like in "section"). So, "bisect" literally means to cut into two. When we do this in geometry, we always mean cutting it into two perfectly... what kind of pieces?',
     },
   ],
   symmetry: [
@@ -436,7 +436,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '4',
       errorDescription:
         'The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.',
-      hint: "A line of symmetry is a line where you can fold a shape and have both halves match perfectly. Let's count them on a square: \n1. You can fold it horizontally (top to bottom). \n2. You can fold it vertically (left to right). \nBut there are two more! How can you fold a square corner-to-corner?",
+      hint: "A line of symmetry is an imaginary line where you can fold a shape and have both halves match up perfectly. Let's count them on a square:\n1. You can fold it horizontally (top edge to bottom edge).\n2. You can fold it vertically (left edge to right edge).\nBut there are two more tricky ones! Think about folding it corner-to-corner. How many ways can you do that?",
     },
     {
       text: 'Does the letter "R" have a line of symmetry?',
@@ -445,7 +445,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'No',
       errorDescription:
         'The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.',
-      hint: 'Imagine the letter "R" is printed on a piece of paper. If you fold the paper down the middle vertically, will the left half match the right half? What if you fold it horizontally? If you can\'t find any fold that makes the two halves match up perfectly, then it has no line of symmetry.',
+      hint: 'Imagine the letter "R" is printed on a clear piece of plastic. If you fold it down the middle vertically, will the left half cover the right half exactly? No. What if you fold it horizontally? Still no. If you can\'t find any fold that makes the two halves match up perfectly, then it has no line of symmetry.',
     },
   ],
   'the-other-side-of-zero': [
@@ -456,7 +456,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '-2',
       errorDescription:
         'The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.',
-      hint: "Imagine a number line. Start at the first number, which is -5. The second number is a positive 3, so we need to move 3 steps in the positive direction (to the right). If you take 3 steps to the right from -5, which number do you land on?",
+      hint: "Imagine a number line like a thermometer. Start at the first number, which is -5 (5 degrees below zero). The second number is a positive 3, so we need to get warmer by 3 degrees. If you go up 3 steps from -5, which number do you land on?",
     },
     {
       text: 'What is 4 - (-2)?',
@@ -465,7 +465,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '6',
       errorDescription:
         'The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.',
-      hint: "This looks tricky, but there's a simple rule that makes it easy: subtracting a negative number is the same as adding its positive version. So, '4 - (-2)' is the exact same problem as '4 + 2'. What's the answer to that?",
+      hint: "This looks tricky, but there's a simple rule that makes it easy: subtracting a negative number is the same as adding its positive version. The two minus signs next to each other effectively turn into a plus sign. So, '4 - (-2)' is the exact same problem as '4 + 2'. What's the answer to that?",
     },
   ],
   decimals: [],
