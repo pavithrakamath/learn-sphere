@@ -1,4 +1,17 @@
 'use server';
 
-// This file is intentionally left blank as AI features have been removed.
-// You can add other server-side actions here in the future if needed.
+import { explainMistakeFlow } from '@/ai/flows/explain-mistake-flow';
+
+export async function getMistakeExplanation(
+  question: string,
+  userAnswer: string,
+  correctAnswer: string,
+  concept: string
+) {
+  return await explainMistakeFlow({
+    question,
+    userAnswer,
+    correctAnswer,
+    concept,
+  });
+}
