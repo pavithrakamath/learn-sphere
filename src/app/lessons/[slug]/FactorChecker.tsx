@@ -9,9 +9,10 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Check, X } from 'lucide-react';
+import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
+import { Label } from '@/components/ui/label';
 
 interface FactorCheckerProps {
   numberToCheck: number;
@@ -57,13 +58,13 @@ export function FactorChecker({ numberToCheck }: FactorCheckerProps) {
       <p className="text-muted-foreground mb-4">
         A prime number can only be divided by 1 and itself. Let's see if{' '}
         {numberToCheck} has any other factors. For each number in the table,
-        decide if it divides {numberToCheck} evenly and type "yes" or "no".
+        decide if it divides {numberToCheck} evenly and select "yes" or "no".
       </p>
       <Table>
         <TableHeader>
           <TableRow>
             <TableHead>Number to Divide By</TableHead>
-            <TableHead>Does it Divide {numberToCheck} Evenly? (yes/no)</TableHead>
+            <TableHead>Does it Divide {numberToCheck} Evenly?</TableHead>
             <TableHead className="text-right">Result</TableHead>
           </TableRow>
         </TableHeader>
@@ -72,14 +73,21 @@ export function FactorChecker({ numberToCheck }: FactorCheckerProps) {
             <TableRow key={num}>
               <TableCell className="font-medium">{num}</TableCell>
               <TableCell>
-                <Input
-                  type="text"
-                  placeholder="Type yes or no"
+                <RadioGroup
                   value={userAnswers[num] || ''}
-                  onChange={(e) => handleInputChange(num, e.target.value)}
-                  className="w-36"
+                  onValueChange={(value) => handleInputChange(num, value)}
+                  className="flex gap-4"
                   disabled={isChecked && results[num] === true}
-                />
+                >
+                  <div className="flex items-center space-x-2">
+                    <RadioGroupItem value="yes" id={`yes-${num}`} />
+                    <Label htmlFor={`yes-${num}`}>Yes</Label>
+                  </div>
+                  <div className="flex items-center space-x-2">
+                    <RadioGroupItem value="no" id={`no-${num}`} />
+                    <Label htmlFor={`no-${num}`}>No</Label>
+                  </div>
+                </RadioGroup>
               </TableCell>
               <TableCell className="text-right">
                 <div className="flex justify-end items-center h-full">
