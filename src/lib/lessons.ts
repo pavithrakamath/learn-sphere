@@ -157,7 +157,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['3/4', '0.75'],
       errorDescription:
         'The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.',
-      hint: 'To add fractions with different denominators, you first need to find a common denominator. In this case, the smallest number that both 2 and 4 go into is 4.',
+      hint: "Before you can add these fractions, they need to share a common bottom number (denominator). Can you think of the smallest number that both 2 and 4 can divide into evenly? Let's find that first.",
     },
     {
       text: 'Which fraction is larger: 2/3 or 3/5?',
@@ -165,7 +165,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['2/3'],
       errorDescription:
         'The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.',
-      hint: 'To compare fractions, find a common denominator. The least common multiple of 3 and 5 is 15. Convert both fractions to have a denominator of 15.',
+      hint: "It's tricky to compare fractions with different denominators! A good first step is to make their bottom numbers the same. What's a number that both 3 and 5 can multiply into? Once you figure that out, how would you rewrite each fraction?",
     },
     {
       text: 'What is 5/6 - 1/3?',
@@ -173,7 +173,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['3/6', '1/2', '0.5'],
       errorDescription:
         'The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.',
-      hint: 'Find a common denominator for 6 and 3. Then, subtract the numerators.',
+      hint: "Just like with adding fractions, we need a common denominator to subtract. What's a good common denominator for 6 and 3? Once you have that, what does 1/3 become? Now you can subtract!",
     },
   ],
   equations: [
@@ -183,7 +183,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['7'],
       errorDescription:
         'The student needs help with isolating the variable in a simple one-step equation.',
-      hint: 'To find x, you need to get it by itself on one side of the equation. What can you do to both sides to remove the "+ 5"?',
+      hint: "Think of it like a balancing scale. To find 'x', we need to get it all by itself on one side. What can you do to both sides of the '=' to make the '+ 5' disappear from the left side?",
     },
     {
       text: 'Solve for y: 3y = 21',
@@ -191,7 +191,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['7'],
       errorDescription:
         'The student seems to be having trouble with division to solve for a variable. They might be trying to subtract instead.',
-      hint: 'The expression "3y" means 3 times y. To solve for y, you need to do the opposite of multiplication.',
+      hint: "The expression '3y' means 3 is multiplied by y. To get 'y' by itself, we need to do the opposite of multiplication. What is the opposite of multiplying by 3?",
     },
   ],
   'patterns-in-mathematics': [
@@ -201,7 +201,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['10'],
       errorDescription:
         'The student is having trouble identifying the simple arithmetic progression (adding 2). They may not be looking for the relationship between consecutive numbers.',
-      hint: 'Look at the difference between each number in the sequence. Is it the same?',
+      hint: 'Let’s look at how the numbers change. How do you get from 2 to 4? How do you get from 4 to 6? Do you see a pattern? What will the next step be?',
     },
     {
       text: 'Describe the pattern: 1, 4, 9, 16, ...',
@@ -209,7 +209,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['square numbers', 'squares of consecutive integers'],
       errorDescription:
         'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.',
-      hint: 'Think about what happens when you multiply a number by itself. 1x1=?, 2x2=?, 3x3=?',
+      hint: "These numbers might look familiar if you think about multiplication. What is 1x1? What is 2x2? What is 3x3? What do you think the pattern is called?",
     },
   ],
   'lines-and-angles': [
@@ -219,7 +219,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['right'],
       errorDescription:
         'The student needs to memorize the basic terminology for angles (acute, obtuse, right).',
-      hint: 'This type of angle is often found in the corners of squares and rectangles.',
+      hint: "This is a special angle! Think about the corners of a square or a book. What do we call those sharp, L-shaped corners?",
     },
     {
       text: 'Two lines that never intersect are called ___ lines.',
@@ -227,7 +227,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['parallel'],
       errorDescription:
         'The student is confused about the definition of parallel lines versus intersecting or perpendicular lines.',
-      hint: 'Think of train tracks. They run alongside each other but never cross.',
+      hint: 'Imagine two train tracks running side-by-side. They go on forever without ever touching. What is the word for lines that do that?',
     },
   ],
   'number-play': [
@@ -237,7 +237,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['no'],
       errorDescription:
         'The student does not know the divisibility rule for 3 (sum of digits). Encourage them to add the digits (7 + 9 = 16) and see if that sum is divisible by 3.',
-      hint: 'A number is divisible by 3 if the sum of its digits is divisible by 3. What is 7 + 9?',
+      hint: "There's a cool trick for this! You don't have to divide. Just add the digits of the number together. What is 7 + 9? Is that sum divisible by 3?",
     },
     {
       text: 'What are the factors of 12?',
@@ -245,7 +245,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['1, 2, 3, 4, 6, 12', '1,2,3,4,6,12'],
       errorDescription:
         'The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.',
-      hint: 'Factors are numbers you can multiply together to get another number. For example, 2 and 6 are factors of 12 because 2 * 6 = 12. Can you find all the pairs?',
+      hint: "Factors are numbers that multiply together to make another number. Let's find them in pairs. We know 1 x 12 = 12. What's another pair? Does 2 work? 2 x ? = 12. Keep going like that!",
     },
   ],
   'data-handling-presentation': [
@@ -264,7 +264,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['Banana'],
       errorDescription:
         'The student is having trouble reading the bar chart. They should look for the tallest bar.',
-      hint: 'Look for the tallest bar on the chart. The name of the fruit under that bar is your answer.',
+      hint: "To find the most popular fruit, you need to look for the highest bar on the chart. Which fruit's bar reaches the highest number?",
     },
     {
       type: 'chart',
@@ -281,7 +281,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['15'],
       errorDescription:
         'The student needs help with interpreting the data to find a difference. They need to find the values for both fruits and then subtract.',
-      hint: 'First, find the number of Bananas sold. Then, find the number of Apples sold. Finally, subtract the smaller number from the larger number.',
+      hint: 'First, let’s read the chart. How many Bananas were sold? Now, how many Apples were sold? To find out "how many more," what math operation should you use between those two numbers?',
     },
   ],
   'prime-time': [
@@ -291,7 +291,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['no'],
       errorDescription:
         'The student is confusing the definition of prime and composite numbers. Remind them that a prime number has only two factors: 1 and itself. (15 has factors 1, 3, 5, 15).',
-      hint: 'A prime number can only be divided evenly by 1 and itself. Can 15 be divided evenly by any other numbers?',
+      hint: "A prime number has only two factors: 1 and itself. Let's test 15. Can it be divided evenly by any number other than 1 and 15? Try dividing it by 3 or 5.",
     },
     {
       text: 'Which of these is a prime number: 9, 10, 11, 12?',
@@ -299,7 +299,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['11'],
       errorDescription:
         'The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.',
-      hint: 'Check each number one by one. Can it be divided by any number other than 1 and itself?',
+      hint: "Let's check them one by one. Can 9 be divided by anything other than 1 and 9? What about 10? What about 11? Which one only has 1 and itself as factors?",
     },
   ],
   'perimeter-and-area': [
@@ -309,7 +309,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['18'],
       errorDescription:
         'The student may have calculated the area instead of the perimeter. Remind them that perimeter is the distance around the shape (2*length + 2*width).',
-      hint: 'Perimeter is the total length of all the sides added together. A rectangle has four sides.',
+      hint: "Perimeter is the total distance all the way around the outside of a shape. A rectangle has four sides, right? Two sides are 5 cm and two sides are 4 cm. What do you get when you add all of those up?",
     },
     {
       text: 'A square has a side length of 6 cm. What is its area?',
@@ -317,7 +317,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['36'],
       errorDescription:
         'The student may have calculated the perimeter. Remind them that area of a square is side * side.',
-      hint: 'Area is calculated by multiplying the length by the width. For a square, the length and width are the same.',
+      hint: "Area is the space inside a shape. For a square or rectangle, you find it by multiplying the length times the width. What do you get when you multiply this square's sides together?",
     },
   ],
   'playing-with-constructions': [
@@ -327,7 +327,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['compass'],
       errorDescription:
         'The student needs to learn the names and uses of basic geometric instruments (compass, ruler, protractor).',
-      hint: 'This tool has a sharp point on one end and a pencil on the other.',
+      hint: 'This tool isn’t a ruler or a protractor. It’s the one that has a sharp point on one end and a place to hold a pencil on the other, allowing it to swing around.',
     },
     {
       text: 'To bisect an angle means to divide it into two ___ angles.',
@@ -335,7 +335,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['equal', 'congruent'],
       errorDescription:
         'The student does not understand the term "bisect". Explain that it means to cut something into two equal halves.',
-      hint: 'The prefix "bi-" often means two. Think about what "sect" might mean in this context.',
+      hint: 'The "bi" in bisect means "two", just like in "bicycle". When you bisect something, you are cutting it into two perfectly matching pieces. What’s another word for matching or the same?',
     },
   ],
   symmetry: [
@@ -345,7 +345,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['4'],
       errorDescription:
         'The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.',
-      hint: 'You can fold a square in half horizontally, vertically, and also along both diagonals.',
+      hint: "Let's count them! You can fold a square in half from top to bottom (that's 1), and from side to side (that's 2). But there are more! How else can you fold a square so the two halves match up perfectly?",
     },
     {
       text: 'Does the letter "R" have a line of symmetry? (yes/no)',
@@ -353,7 +353,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['no'],
       errorDescription:
         'The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.',
-      hint: 'If you fold the letter in half, would both sides match up perfectly? Try folding it vertically and horizontally in your mind.',
+      hint: "Imagine you could fold the letter 'R' on a piece of paper. If you fold it down the middle, does the top half match the bottom? If you fold it side-to-side, do the two sides match? If not, it has no line of symmetry.",
     },
   ],
   'the-other-side-of-zero': [
@@ -363,7 +363,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['-2'],
       errorDescription:
         'The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.',
-      hint: 'Start at -5 on a number line. Adding a positive number means moving to the right. Move 3 spaces to the right.',
+      hint: 'Imagine a number line. You start at -5. When you add a positive number (like 3), you move to the right. If you move 3 steps to the right from -5, where do you land?',
     },
     {
       text: 'What is 4 - (-2)?',
@@ -371,7 +371,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['6'],
       errorDescription:
         'The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.',
-      hint: 'Subtracting a negative number is the same as adding the positive. So, 4 - (-2) is the same as 4 + 2.',
+      hint: "This looks tricky! But there's a rule: subtracting a negative number is the same as adding its positive opposite. So, what is another way to write '4 - (-2)'?",
     },
   ],
   decimals: [],
