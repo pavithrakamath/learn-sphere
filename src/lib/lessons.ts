@@ -17,6 +17,11 @@ import {
   Binary,
 } from 'lucide-react';
 
+export type InteractiveHint = {
+  type: 'factor-checker';
+  number: number;
+};
+
 export type Question =
   | {
       type: 'text' | 'number';
@@ -24,6 +29,7 @@ export type Question =
       answer: string | string[];
       errorDescription: string;
       hint: string;
+      interactiveHint?: never; // Ensure interactiveHint is not present
     }
   | {
       type: 'chart';
@@ -34,6 +40,15 @@ export type Question =
       answer: string | string[];
       errorDescription: string;
       hint: string;
+      interactiveHint?: never; // Ensure interactiveHint is not present
+    }
+  | {
+      type: 'text' | 'number';
+      text: string;
+      answer: string | string[];
+      errorDescription: string;
+      hint: string;
+      interactiveHint: InteractiveHint;
     };
 
 export interface Lesson {
@@ -157,7 +172,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['3/4', '0.75'],
       errorDescription:
         'The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.',
-      hint: "Before you can add these fractions, they need to share a common bottom number (denominator). Can you think of the smallest number that both 2 and 4 can divide into evenly? Let's find that first.",
+      hint: "Before you can add these fractions, they need to share a common bottom number (denominator). Let's find the smallest number that both 2 and 4 can divide into evenly. What do you think that is?",
     },
     {
       text: 'Which fraction is larger: 2/3 or 3/5?',
@@ -165,7 +180,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['2/3'],
       errorDescription:
         'The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.',
-      hint: "It's tricky to compare fractions with different denominators! A good first step is to make their bottom numbers the same. What's a number that both 3 and 5 can multiply into? Once you figure that out, how would you rewrite each fraction?",
+      hint: "It's tricky to compare fractions with different denominators! Let's make their bottom numbers the same. What's a number that both 3 and 5 can multiply into? Once you figure that out, how would you rewrite each fraction?",
     },
     {
       text: 'What is 5/6 - 1/3?',
@@ -291,7 +306,11 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['no'],
       errorDescription:
         'The student is confusing the definition of prime and composite numbers. Remind them that a prime number has only two factors: 1 and itself. (15 has factors 1, 3, 5, 15).',
-      hint: "A prime number has only two factors: 1 and itself. Let's test 15. Can it be divided evenly by any number other than 1 and 15? Try dividing it by 3 or 5.",
+      hint: "A prime number has only two factors: 1 and itself. Let's test 15. Can it be divided evenly by any number other than 1 and 15? Let's check together in the section below.",
+      interactiveHint: {
+        type: 'factor-checker',
+        number: 15,
+      },
     },
     {
       text: 'Which of these is a prime number: 9, 10, 11, 12?',

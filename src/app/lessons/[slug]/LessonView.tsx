@@ -10,6 +10,7 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import Link from 'next/link';
 import { CheckCircle2, XCircle, PartyPopper, Lightbulb } from 'lucide-react';
 import { LessonBarChart } from './LessonBarChart';
+import { FactorChecker } from './FactorChecker';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -131,6 +132,31 @@ export function LessonView({ lesson }: LessonViewProps) {
     }
   }
 
+  const renderHint = (question: Question) => {
+    if (question.interactiveHint) {
+      switch(question.interactiveHint.type) {
+        case 'factor-checker':
+          return <FactorChecker numberToCheck={question.interactiveHint.number} />;
+        default:
+          return null;
+      }
+    }
+
+    return (
+      <Card className="mt-6 bg-primary/10">
+          <CardHeader>
+              <CardTitle className="flex items-center text-primary-foreground">
+                  <Lightbulb className="mr-2 h-5 w-5 text-primary" />
+                  Let's think about this...
+              </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="text-muted-foreground whitespace-pre-wrap">{question.hint}</p>
+          </CardContent>
+      </Card>
+    );
+  }
+
   return (
     <Card>
       <CardHeader>
@@ -167,24 +193,11 @@ export function LessonView({ lesson }: LessonViewProps) {
              <Alert variant="destructive" className="mt-4">
                  <XCircle className="h-4 w-4" />
                 <AlertTitle>Not quite!</AlertTitle>
-                <AlertDescription>That's okay, learning is about trying. Have a look at the hint below and give it another shot.</AlertDescription>
+                <AlertDescription>That's okay, learning is about trying. Have a look at the section below and give it another shot.</AlertDescription>
              </Alert>
         )}
 
-        {showHint && currentQuestion.hint && (
-            <Card className="mt-6 bg-primary/10">
-                <CardHeader>
-                    <CardTitle className="flex items-center text-primary-foreground">
-                        <Lightbulb className="mr-2 h-5 w-5 text-primary" />
-                        Hint
-                    </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground whitespace-pre-wrap">{currentQuestion.hint}</p>
-                </CardContent>
-            </Card>
-        )}
-
+        {showHint && renderHint(currentQuestion)}
 
       </CardContent>
       <CardFooter>
