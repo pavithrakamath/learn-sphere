@@ -191,7 +191,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '3/4',
       errorDescription:
         'The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.',
-      hint: "Before you can add these fractions, they need to share a common bottom number (denominator). Let's find the smallest number that both 2 and 4 can divide into evenly. What do you think that is?",
+      hint: "To add fractions, they must have the same bottom number (denominator). We have 1/2 and 1/4. Can we turn 1/2 into a fraction with a 4 at the bottom? What would the top number be then? Now, can you add them together?",
     },
     {
       text: 'Which fraction is larger: 2/3 or 3/5?',
@@ -200,7 +200,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '2/3',
       errorDescription:
         'The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.',
-      hint: "It's tricky to compare fractions with different denominators! Let's make their bottom numbers the same. What's a number that both 3 and 5 can multiply into? Once you figure that out, how would you rewrite each fraction?",
+      hint: "It's tough to compare fractions with different denominators! Let's find a 'common denominator' - a number that both 3 and 5 can multiply into. A good trick is to multiply them: 3 x 5 = 15. Now, can you convert both 2/3 and 3/5 into fractions with 15 at the bottom? Which one is bigger?",
     },
     {
       text: 'What is 5/6 - 1/3?',
@@ -209,7 +209,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '1/2',
       errorDescription:
         'The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.',
-      hint: "Just like with adding fractions, we need a common denominator to subtract. What's a good common denominator for 6 and 3? Once you have that, what does 1/3 become? Now you can subtract!",
+      hint: "Just like with adding, we need a common denominator to subtract. We have 6 and 3. Can we turn the 1/3 into a fraction with 6 at the bottom? What would the new top number be? Now you can subtract easily!",
     },
   ],
   equations: [
@@ -220,7 +220,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '7',
       errorDescription:
         'The student needs help with isolating the variable in a simple one-step equation.',
-      hint: "Think of it like a balancing scale. To find 'x', we need to get it all by itself on one side. What can you do to both sides of the '=' to make the '+ 5' disappear from the left side?",
+      hint: "Think of an equation as a balanced scale. To find 'x', we want to get it by itself on one side. Right now, it has '+ 5' next to it. What's the opposite of adding 5? If we do that to both sides of the equals sign, what do we get?",
     },
     {
       text: 'Solve for y: 3y = 21',
@@ -229,7 +229,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '7',
       errorDescription:
         'The student seems to be having trouble with division to solve for a variable. They might be trying to subtract instead.',
-      hint: "The expression '3y' means 3 is multiplied by y. To get 'y' by itself, we need to do the opposite of multiplication. What is the opposite of multiplying by 3?",
+      hint: "The expression '3y' is a secret code for '3 multiplied by y'. To get 'y' by itself, we have to do the opposite of what's being done to it. What is the opposite of multiplying by 3? Let's do that to both sides!",
     },
   ],
   'patterns-in-mathematics': [
@@ -259,8 +259,9 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Square Numbers',
       errorDescription:
         'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.',
-      hint: "These numbers might look familiar if you think about multiplication. What is 1x1? What is 2x2? What is 3x3? What do you think the pattern is called?",
+      hint: "Let's investigate this pattern. It's not just adding the same number each time. Let's try multiplying a number by itself. What's 1x1? What's 2x2? What's 3x3? Do you see a connection to the numbers in the sequence?",
     },
+
   ],
   'lines-and-angles': [
     {
@@ -270,16 +271,16 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Right',
       errorDescription:
         'The student needs to memorize the basic terminology for angles (acute, obtuse, right).',
-      hint: "This is a special angle! Think about the corners of a square or a book. What do we call those sharp, L-shaped corners?",
+      hint: "Think about the corner of a perfect square or the corner of a book page. That special 'L' shape is a perfect example of this kind of angle. What is it called?",
     },
     {
-      text: 'Two lines that never intersect are called ___ lines.',
+      text: 'Two lines that never intersect and are always the same distance apart are called ___ lines.',
       type: 'multiple-choice',
       options: ['Parallel', 'Perpendicular', 'Intersecting', 'Curved'],
       answer: 'Parallel',
       errorDescription:
         'The student is confused about the definition of parallel lines versus intersecting or perpendicular lines.',
-      hint: 'Imagine two train tracks running side-by-side. They go on forever without ever touching. What is the word for lines that do that?',
+      hint: "Imagine the two rails of a train track. They run alongside each other for miles and miles but never touch. What's the mathematical word for lines that behave like that?",
     },
   ],
   'number-play': [
@@ -290,7 +291,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'No',
       errorDescription:
         'The student does not know the divisibility rule for 3 (sum of digits). Encourage them to add the digits (7 + 9 = 16) and see if that sum is divisible by 3.',
-      hint: "There's a cool trick for this! You don't have to divide. Just add the digits of the number together. What is 7 + 9? Is that sum divisible by 3?",
+      hint: "There's a neat trick for checking divisibility by 3! You don't have to do the long division. Just add the digits of the number together. What is 7 + 9? Is that result a number that 3 can divide into evenly?",
     },
     {
       text: 'What are the factors of 12?',
@@ -304,7 +305,7 @@ const lessonDetails: Record<string, Question[]> = {
       ],
       errorDescription:
         'The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.',
-      hint: "Factors are numbers that multiply together to make another number. Let's find them in pairs. We know 1 x 12 = 12. What's another pair? Does 2 work? 2 x ? = 12. Keep going like that!",
+      hint: "Factors are numbers that you can multiply to get another number. Let's find them in pairs for 12. We know 1 x 12 = 12. So, 1 and 12 are factors. Can 2 be multiplied by something to make 12? How about 3? Let's list all the pairs we can find.",
     },
   ],
   'data-handling-presentation': [
@@ -323,7 +324,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Banana',
       errorDescription:
         'The student is having trouble reading the bar chart. They should look for the tallest bar.',
-      hint: "To find the most popular fruit, you need to look for the highest bar on the chart. Which fruit's bar reaches the highest number?",
+      hint: "The bar chart is a picture of the data. To find the fruit that was sold the most, we need to look for the tallest bar. Which fruit has the bar that reaches the highest number on the side of the chart?",
     },
     {
       type: 'chart',
@@ -340,7 +341,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '15',
       errorDescription:
         'The student needs help with interpreting the data to find a difference. They need to find the values for both fruits and then subtract.',
-      hint: 'First, let’s read the chart. How many Bananas were sold? Now, how many Apples were sold? To find out "how many more," what math operation should you use between those two numbers?',
+      hint: 'This is a two-step problem. First, find the bar for "Banana" and see what number it lines up with on the side. Then, do the same for "Apple". The question asks "how many more," which is a clue that we need to find the difference. What operation finds the difference between two numbers?',
     },
   ],
   'prime-time': [
@@ -351,7 +352,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'No',
       errorDescription:
         'The student is confusing the definition of prime and composite numbers. Remind them that a prime number has only two factors: 1 and itself. (15 has factors 1, 3, 5, 15).',
-      hint: "A prime number has only two factors: 1 and itself. Let's test 15. Can it be divided evenly by any number other than 1 and 15? Let's check together in the section below.",
+      hint: "A prime number can only be divided by 1 and itself. Let's test 15. Can it be divided evenly by any number other than 1 and 15? Let's check together in the section below.",
       interactiveHint: {
         type: 'factor-checker',
         number: 15,
@@ -364,7 +365,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '11',
       errorDescription:
         'The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.',
-      hint: "Let's check them one by one. Can 9 be divided by anything other than 1 and 9? What about 10? What about 11? Which one only has 1 and itself as factors?",
+      hint: "Let's be detectives and check each number. A prime number has ONLY two factors: 1 and itself. \n- Can 9 be divided by anything else? (Hint: 3x3) \n- What about 10? (Hint: ends in a 0) \n- What about 11? Can you think of any numbers besides 1 and 11 that divide into it? \n- What about 12? (Hint: it's an even number).",
     },
   ],
   'perimeter-and-area': [
@@ -375,7 +376,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '18 cm',
       errorDescription:
         'The student may have calculated the area instead of the perimeter, or only added one length and one width. Remind them that perimeter is the distance around the entire shape.',
-      hint: "Perimeter is the total distance all the way around the outside of a shape. A rectangle has four sides, right? Two sides are 5 cm and two sides are 4 cm. What do you get when you add all of those up?",
+      hint: "Perimeter is the total length of the fence you would need to go all the way around the shape. A rectangle has four sides. Two of the sides are 5 cm long, and the other two are 4 cm long. What do you get when you add all four of those lengths together (5 + 5 + 4 + 4)?",
     },
     {
       text: 'A square has a side length of 6 cm. What is its area?',
@@ -384,18 +385,18 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '36 sq cm',
       errorDescription:
         'The student may have calculated the perimeter or is confused about the units. Remind them that area is side * side and the units are squared.',
-      hint: "Area is the space inside a shape. For a square or rectangle, you find it by multiplying the length times the width. What do you get when you multiply this square's sides together? Don't forget the units!",
+      hint: "Area tells us how much space is inside a shape. For a square or rectangle, the formula is Length × Width. Since it's a square, the length and width are the same! What is 6 cm × 6 cm? Don't forget that the units get multiplied too (cm × cm = sq cm)!",
     },
   ],
   'playing-with-constructions': [
     {
-      text: 'Which instrument is used to draw a circle?',
+      text: 'Which instrument is used to draw a perfect circle?',
       type: 'multiple-choice',
       options: ['Ruler', 'Protractor', 'Compass', 'Set Square'],
       answer: 'Compass',
       errorDescription:
         'The student needs to learn the names and uses of basic geometric instruments.',
-      hint: 'This tool isn’t a ruler or a protractor. It’s the one that has a sharp point on one end and a place to hold a pencil on the other, allowing it to swing around.',
+      hint: 'This is a special tool for geometry. It has a sharp point on one end to anchor it, and a holder for a pencil on the other end. By keeping the pointed end still and swinging the pencil end, you can draw a perfect circle.',
     },
     {
       text: 'To bisect an angle means to divide it into two ___ angles.',
@@ -404,7 +405,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Equal',
       errorDescription:
         'The student does not understand the term "bisect". Explain that it means to cut something into two equal halves.',
-      hint: 'The "bi" in bisect means "two", just like in "bicycle". When you bisect something, you are cutting it into two perfectly matching pieces. What’s another word for matching or the same?',
+      hint: 'Let\'s break down the word. "Bi-" is a prefix that means "two" (like in "bicycle"). "Sect" means "to cut". So, "bisect" literally means to cut into two. When we do this in geometry, we always mean two perfectly... what kind of pieces?',
     },
   ],
   symmetry: [
@@ -415,7 +416,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '4',
       errorDescription:
         'The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.',
-      hint: "Let's count them! You can fold a square in half from top to bottom (that's 1), and from side to side (that's 2). But there are more! How else can you fold a square so the two halves match up perfectly?",
+      hint: "A line of symmetry is a line where you can fold a shape and have both halves match perfectly. Let's count them on a square: \n1. You can fold it horizontally (top to bottom). \n2. You can fold it vertically (left to right). \nBut there are two more! How can you fold a square corner-to-corner?",
     },
     {
       text: 'Does the letter "R" have a line of symmetry?',
@@ -424,7 +425,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'No',
       errorDescription:
         'The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.',
-      hint: "Imagine you could fold the letter 'R' on a piece of paper. If you fold it down the middle, does the top half match the bottom? If you fold it side-to-side, do the two sides match? If not, it has no line of symmetry.",
+      hint: 'Imagine the letter "R" is printed on a piece of paper. If you fold the paper down the middle vertically, will the left half match the right half? What if you fold it horizontally? If you can\'t find any fold that makes the two halves match up perfectly, then it has no line of symmetry.',
     },
   ],
   'the-other-side-of-zero': [
@@ -435,7 +436,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '-2',
       errorDescription:
         'The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.',
-      hint: 'Imagine a number line. You start at -5. When you add a positive number (like 3), you move to the right. If you move 3 steps to the right from -5, where do you land?',
+      hint: "Imagine a number line. Start at the first number, which is -5. The second number is a positive 3, so we need to move 3 steps in the positive direction (to the right). If you take 3 steps to the right from -5, which number do you land on?",
     },
     {
       text: 'What is 4 - (-2)?',
@@ -444,7 +445,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '6',
       errorDescription:
         'The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.',
-      hint: "This looks tricky! But there's a rule: subtracting a negative number is the same as adding its positive opposite. So, what is another way to write '4 - (-2)'?",
+      hint: "This looks tricky, but there's a simple rule that makes it easy: subtracting a negative number is the same as adding its positive version. So, '4 - (-2)' is the exact same problem as '4 + 2'. What's the answer to that?",
     },
   ],
   decimals: [],
