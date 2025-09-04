@@ -71,7 +71,7 @@ export type Question =
       type: 'multiple-choice';
       text: string;
       options: string[];
-      answer: string;
+      answer: string | string[];
       errorDescription: string;
       hint: string;
       interactiveHint?: never;
@@ -200,7 +200,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '3/4',
       errorDescription:
         'The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.',
-      hint: "To add fractions, they must have the same bottom number (denominator). We have 1/2 and 1/4. Can we turn 1/2 into a fraction with a 4 at the bottom? What would the top number be then? Now, can you add them together?",
+      hint: "To add fractions with different bottom numbers (denominators), we need to make them match. Can you turn 1/2 into a fraction that has a 4 on the bottom? What would the top number be? Once you do that, you can just add the top numbers!",
     },
     {
       text: 'Which fraction is larger: 2/3 or 3/5?',
@@ -209,7 +209,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '2/3',
       errorDescription:
         'The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.',
-      hint: "It's tough to compare fractions with different denominators! Let's find a 'common denominator' - a number that both 3 and 5 can multiply into. A good trick is to multiply them: 3 x 5 = 15. Now, can you convert both 2/3 and 3/5 into fractions with 15 at the bottom? Which one is bigger?",
+      hint: "It's tough to compare fractions with different denominators! Let's find a 'common denominator'—a number that both 3 and 5 can multiply into. A good trick is to multiply them: 3 × 5 = 15. Now, can you convert both 2/3 and 3/5 into fractions with 15 at the bottom? Which one has the bigger top number?",
     },
     {
       text: 'What is 5/6 - 1/3?',
@@ -268,7 +268,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Square Numbers',
       errorDescription:
         'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.',
-      hint: "This pattern is a bit trickier than just adding! Let's try thinking about the position of each number. \nThe first number is 1. (1 * 1 = 1) \nThe second number is 4. (2 * 2 = 4) \nThe third number is 9. (3 * 3 = 9) \nWhat do you think the fourth number is? This special pattern has a name. Do you know what it is?",
+      hint: "This pattern is a bit trickier than just adding! Let's think about the position of each number. \nThe first number is 1. (1 × 1 = 1) \nThe second number is 4. (2 × 2 = 4) \nThe third number is 9. (3 × 3 = 9) \nWhat do you think the fourth number is? This special pattern has a name. Do you know what it is?",
     },
   ],
   'lines-and-angles': [
@@ -313,7 +313,7 @@ const lessonDetails: Record<string, Question[]> = {
       ],
       errorDescription:
         'The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.',
-      hint: "Factors are numbers that you can multiply to get another number. Let's find them in pairs for 12. We know 1 x 12 = 12. So, 1 and 12 are factors. Can 2 be multiplied by something to make 12? How about 3? Let's list all the pairs we can find.",
+      hint: "Factors are numbers that you can multiply to get another number. Let's find them in pairs for 12. We know 1 × 12 = 12. So, 1 and 12 are factors. Can 2 be multiplied by something to make 12? How about 3? Let's list all the pairs we can find.",
     },
   ],
   'data-handling-presentation': [
@@ -371,7 +371,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '11',
       errorDescription:
         'The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.',
-      hint: "Let's be detectives and check each number. A prime number has ONLY two factors: 1 and itself. \n- Can 9 be divided by anything else? (Hint: 3x3) \n- What about 10? (Hint: ends in a 0) \n- What about 11? Can you think of any numbers besides 1 and 11 that divide into it? \n- What about 12? (Hint: it's an even number).",
+      hint: "Let's be detectives and check each number. A prime number has ONLY two factors: 1 and itself. \n- Can 9 be divided by anything else? (Hint: 3×3) \n- What about 10? (Hint: ends in a 0) \n- What about 11? Can you think of any numbers besides 1 and 11 that divide into it? \n- What about 12? (Hint: it's an even number).",
     },
   ],
   'perimeter-and-area': [
@@ -392,13 +392,13 @@ const lessonDetails: Record<string, Question[]> = {
       },
     },
     {
-      text: 'A square has a side length of 6 cm. What is its area?',
+      text: 'A square has a side length of 6 cm. What is its area? Pay attention to the units!',
       type: 'multiple-choice',
       options: ['12 cm', '24 cm', '36 cm', '36 sq cm'],
       answer: '36 sq cm',
       errorDescription:
         'The student may have calculated the perimeter or is confused about the units. Remind them that area is side * side and the units are squared.',
-      hint: 'This question is about area. Let\'s use the visualizer to see what that means.',
+      hint: 'This question is about area, and the units are very important! Let\'s use the visualizer to see how it works.',
       interactiveHint: {
         type: 'shape-visualizer',
         shape: 'square',

@@ -46,7 +46,7 @@ export function ShapeVisualizer({
             We have to add up all the side lengths:
           </p>
           <p className="font-code my-2 rounded-md bg-background p-2">
-            {width} (top) + {width} (bottom) + {height} (left) + {height} (right) = <span className="font-bold">{perimeter}</span>
+            {width} cm (top) + {width} cm (bottom) + {height} cm (left) + {height} cm (right) = <span className="font-bold">{perimeter} cm</span>
           </p>
         </div>
       );
@@ -59,10 +59,10 @@ export function ShapeVisualizer({
             Area is the total space inside a shape. It's like covering the floor with tiles.
           </p>
            <p className="mt-2 text-muted-foreground">
-            We multiply the length by the width:
+            We multiply the length by the width, and the units get multiplied too!
           </p>
           <p className="font-code my-2 rounded-md bg-background p-2">
-            {width} (length) &times; {height} (width) = <span className="font-bold">{area}</span>
+            {width} cm (length) &times; {height} cm (width) = <span className="font-bold">{area} sq cm</span>
           </p>
         </div>
       );
