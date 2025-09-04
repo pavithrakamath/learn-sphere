@@ -8,9 +8,8 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/componen
 import { useProgress } from '@/hooks/use-progress';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import Link from 'next/link';
-import { CheckCircle2, XCircle, PartyPopper, Lightbulb, Bot } from 'lucide-react';
+import { CheckCircle2, XCircle, PartyPopper, Lightbulb } from 'lucide-react';
 import { LessonBarChart } from './LessonBarChart';
-import { getMistakeExplanation } from '@/app/actions';
 import { Skeleton } from '@/components/ui/skeleton';
 
 interface LessonViewProps {
@@ -24,9 +23,7 @@ export function LessonView({ lesson }: LessonViewProps) {
   const [userAnswer, setUserAnswer] = useState('');
   const [answerStatus, setAnswerStatus] = useState<AnswerStatus>('unanswered');
   const [hasMadeMistake, setHasMadeMistake] = useState(false);
-  const [explanation, setExplanation] = useState('');
-  const [isThinking, setIsThinking] = useState(false);
-
+  const [showHint, setShowHint] = useState(false);
 
   const { addMistake, updateScore, markAsCompleted } = useProgress();
 
@@ -64,6 +61,7 @@ export function LessonView({ lesson }: LessonViewProps) {
       }
     } else {
       setAnswerStatus('incorrect');
+      setShowHint(false); // Reset hint visibility on new incorrect answer
       if (!hasMadeMistake) {
         addMistake(lesson.slug, currentQuestion.text, currentQuestion.errorDescription);
         setHasMadeMistake(true);
@@ -80,26 +78,13 @@ export function LessonView({ lesson }: LessonViewProps) {
     setUserAnswer('');
     setAnswerStatus('unanswered');
     setHasMadeMistake(false);
-    setExplanation('');
+    setShowHint(false);
   };
 
   const handleTryAgain = () => {
     setUserAnswer('');
     setAnswerStatus('unanswered');
-    setExplanation('');
-  }
-
-  const handleExplain = async () => {
-    setIsThinking(true);
-    setExplanation('');
-    const result = await getMistakeExplanation(
-      currentQuestion.text,
-      userAnswer,
-      Array.isArray(currentQuestion.answer) ? currentQuestion.answer.join(' or ') : currentQuestion.answer,
-      currentQuestion.errorDescription
-    );
-    setExplanation(result.explanation);
-    setIsThinking(false);
+    setShowHint(false);
   }
   
   if (isLessonFinished) {
@@ -119,7 +104,7 @@ export function LessonView({ lesson }: LessonViewProps) {
               setCurrentQuestionIndex(0);
               setAnswerStatus('unanswered');
               setHasMadeMistake(false);
-              setExplanation('');
+              setShowHint(false);
             }}>Try Again</Button>
           <Button asChild variant="outline">
             <Link href="/">Choose Another Lesson</Link>
@@ -182,43 +167,31 @@ export function LessonView({ lesson }: LessonViewProps) {
              <Alert variant="destructive" className="mt-4">
                  <XCircle className="h-4 w-4" />
                 <AlertTitle>Not quite!</AlertTitle>
-                <AlertDescription>That's okay, learning is about trying. Give it another shot, or ask for a guide.</AlertDescription>
+                <AlertDescription>That's okay, learning is about trying. Give it another shot, or view the hint.</AlertDescription>
              </Alert>
         )}
 
         {answerStatus === 'incorrect' && (
           <div className="mt-4 flex gap-2">
-            <Button onClick={handleExplain} variant="secondary" disabled={isThinking}>
-              <Bot className="mr-2 h-4 w-4" />
-              Guide Me
-            </Button>
             {currentQuestion.hint && (
-              <Button variant="outline" onClick={() => setExplanation(currentQuestion.hint)}>
+              <Button variant="secondary" onClick={() => setShowHint(!showHint)}>
                 <Lightbulb className="mr-2 h-4 w-4" />
-                Show Hint
+                {showHint ? 'Hide' : 'Show'} Hint
               </Button>
             )}
           </div>
         )}
 
-        {(isThinking || explanation) && (
+        {showHint && currentQuestion.hint && (
             <Card className="mt-6 bg-primary/10">
                 <CardHeader>
                     <CardTitle className="flex items-center text-primary-foreground">
-                        <Bot className="mr-2 h-5 w-5 text-primary" />
-                        Step-by-step Guide
+                        <Lightbulb className="mr-2 h-5 w-5 text-primary" />
+                        Hint
                     </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  {isThinking ? (
-                    <div className="space-y-2">
-                      <Skeleton className="h-4 w-full" />
-                       <Skeleton className="h-4 w-full" />
-                      <Skeleton className="h-4 w-3/4" />
-                    </div>
-                  ) : (
-                    <p className="text-muted-foreground whitespace-pre-wrap">{explanation}</p>
-                  )}
+                  <p className="text-muted-foreground whitespace-pre-wrap">{currentQuestion.hint}</p>
                 </CardContent>
             </Card>
         )}
