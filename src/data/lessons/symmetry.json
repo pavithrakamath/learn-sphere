@@ -1,0 +1,27 @@
+[
+    {
+      "text": "How many lines of symmetry does a square have?",
+      "type": "multiple-choice",
+      "options": ["1", "2", "4", "8"],
+      "answer": "4",
+      "errorDescription": "The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.",
+      "hint": "A line of symmetry is an imaginary line where you can fold a shape and have both halves match up perfectly. Let's look at a visual to be sure.",
+      "interactiveHint": {
+        "type": "symmetry-visualizer",
+        "shape": "square"
+      }
+    },
+    {
+      "text": "Does the letter \"R\" have a line of symmetry?",
+      "type": "multiple-choice",
+      "options": ["Yes", "No"],
+      "answer": "No",
+      "errorDescription": "The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.",
+      "hint": "Let's visualize the letter \"R\" to check. Remember, for a line to be a line of symmetry, the shape has to be identical on both sides of the line.",
+      "interactiveHint": {
+        "type": "symmetry-visualizer",
+        "shape": "letter-r"
+      }
+    }
+  ]
+  

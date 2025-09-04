@@ -1,0 +1,19 @@
+[
+    {
+      "text": "If x + 5 = 12, what is x?",
+      "type": "multiple-choice",
+      "options": ["5", "7", "17", "12"],
+      "answer": "7",
+      "errorDescription": "The student needs help with isolating the variable in a simple one-step equation.",
+      "hint": "Think of an equation as a perfectly balanced scale. If you do something to one side, you have to do the exact same thing to the other side to keep it balanced.\n\nOur goal is to get 'x' all by itself. Right now, it has '+ 5' with it. What's the opposite of adding 5? If we do that to both sides of the equals sign, what answer do we get for x?"
+    },
+    {
+      "text": "Solve for y: 3y = 21",
+      "type": "multiple-choice",
+      "options": ["24", "18", "7", "3"],
+      "answer": "7",
+      "errorDescription": "The student seems to be having trouble with division to solve for a variable. They might be trying to subtract instead.",
+      "hint": "Let's decode '3y'. In algebra, when a number and a letter are right next to each other, it means they are multiplied. So, this equation is '3 times y equals 21'.\n\nTo find 'y', we need to get it by itself. What's the opposite operation of multiplying by 3? Let's do that to both sides of the equation to find our answer!"
+    }
+  ]
+  

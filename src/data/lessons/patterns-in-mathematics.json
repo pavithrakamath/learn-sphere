@@ -1,0 +1,30 @@
+[
+    {
+      "text": "What is the next number in the sequence: 2, 4, 6, 8, ...?",
+      "type": "multiple-choice",
+      "options": ["9", "10", "12", "14"],
+      "answer": "10",
+      "errorDescription": "The student is having trouble identifying the simple arithmetic progression (adding 2). They may not be looking for the relationship between consecutive numbers.",
+      "hint": "You noticed there is a pattern, that is a great start! Let’s look at it together below.",
+      "interactiveHint": {
+        "type": "pattern-visualizer",
+        "sequence": [2, 4, 6, 8],
+        "operation": "add",
+        "value": 2
+      }
+    },
+    {
+      "text": "Describe the pattern: 1, 4, 9, 16, ...",
+      "type": "multiple-choice",
+      "options": [
+        "Adding 3",
+        "Multiplying by 4",
+        "Square Numbers",
+        "Doubling the number"
+      ],
+      "answer": "Square Numbers",
+      "errorDescription": "The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.",
+      "hint": "This pattern is a bit trickier than just adding or multiplying by the same number each time. Let's look at the position of each number in the sequence:\n\nThe 1st number is 1. (Think: 1 × 1 = 1)\nThe 2nd number is 4. (Think: 2 × 2 = 4)\nThe 3rd number is 9. (Think: 3 × 3 = 9)\nThe 4th number is 16. (Think: 4 × 4 = 16)\n\nWhat do you notice? Each number is its position number multiplied by itself. This special pattern has a name. Do you know what it is?"
+    }
+  ]
+  

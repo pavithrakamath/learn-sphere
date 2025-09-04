@@ -1,0 +1,19 @@
+[
+    {
+      "text": "An angle that is exactly 90 degrees is called a ___ angle.",
+      "type": "multiple-choice",
+      "options": ["Acute", "Obtuse", "Right", "Straight"],
+      "answer": "Right",
+      "errorDescription": "The student needs to memorize the basic terminology for angles (acute, obtuse, right).",
+      "hint": "Let's think about some real-world examples. Look at the corner of a book, a square tile on the floor, or where the wall meets the floor. They all form a perfect 'L' shape. This special 90-degree angle has a name that sounds like it's 'correct' or 'proper'. Which option fits that description?"
+    },
+    {
+      "text": "Two lines that never intersect and are always the same distance apart are called ___ lines.",
+      "type": "multiple-choice",
+      "options": ["Parallel", "Perpendicular", "Intersecting", "Curved"],
+      "answer": "Parallel",
+      "errorDescription": "The student is confused about the definition of parallel lines versus intersecting or perpendicular lines.",
+      "hint": "Imagine the two steel rails of a train track. They run alongside each other for miles and miles. For the train to stay on the track, what must be true about those two lines? They can never get closer together or further apart, and they can never cross. What is the mathematical word for lines that do that?"
+    }
+  ]
+  

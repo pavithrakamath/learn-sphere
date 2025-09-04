@@ -1,0 +1,19 @@
+[
+    {
+      "text": "What is -5 + 3?",
+      "type": "multiple-choice",
+      "options": ["-8", "-2", "2", "8"],
+      "answer": "-2",
+      "errorDescription": "The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.",
+      "hint": "Imagine a number line like a thermometer. Start at the first number, which is -5 (5 degrees below zero). The second number is a positive 3, so we need to get warmer by 3 degrees. If you go up 3 steps from -5, which number do you land on?"
+    },
+    {
+      "text": "What is 4 - (-2)?",
+      "type": "multiple-choice",
+      "options": ["-2", "2", "6", "8"],
+      "answer": "6",
+      "errorDescription": "The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.",
+      "hint": "This looks tricky, but there's a simple rule that makes it easy: subtracting a negative number is the same as adding its positive version. The two minus signs next to each other effectively turn into a plus sign. So, '4 - (-2)' is the exact same problem as '4 + 2'. What's the answer to that?"
+    }
+  ]
+  

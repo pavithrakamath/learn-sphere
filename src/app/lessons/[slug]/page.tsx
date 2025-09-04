@@ -9,8 +9,8 @@ interface LessonPageProps {
   };
 }
 
-export default function LessonPage({ params }: LessonPageProps) {
-  const lesson = getLessonBySlug(params.slug);
+export default async function LessonPage({ params }: LessonPageProps) {
+  const lesson = await getLessonBySlug(params.slug);
 
   if (!lesson) {
     notFound();

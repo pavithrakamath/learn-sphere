@@ -1,0 +1,19 @@
+[
+    {
+      "text": "Which instrument is used to draw a perfect circle?",
+      "type": "multiple-choice",
+      "options": ["Ruler", "Protractor", "Compass", "Set Square"],
+      "answer": "Compass",
+      "errorDescription": "The student needs to learn the names and uses of basic geometric instruments.",
+      "hint": "This is a special tool for geometry. It has a sharp point on one end to anchor it to the paper, and a holder for a pencil on the other end. By keeping the pointed end still and swinging the pencil end around, you can draw a perfect circle."
+    },
+    {
+      "text": "To bisect an angle means to divide it into two ___ angles.",
+      "type": "multiple-choice",
+      "options": ["Equal", "Unequal", "Acute", "Obtuse"],
+      "answer": "Equal",
+      "errorDescription": "The student does not understand the term \"bisect\". Explain that it means to cut something into two equal halves.",
+      "hint": "Let's break down the word. \"Bi-\" is a prefix that means \"two\" (like in \"bicycle\"). \"Sect\" means \"to cut\" (like in \"section\"). So, \"bisect\" literally means to cut into two. When we do this in geometry, we always mean cutting it into two perfectly... what kind of pieces?"
+    }
+  ]
+  
