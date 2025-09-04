@@ -225,7 +225,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '2/3',
       errorDescription:
         'The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.',
-      hint: "It's tough to compare fractions just by looking at them when their denominators (the bottom numbers) are different. The best way is to find a 'common denominator'.\n\nA simple trick is to multiply the two denominators together: 3 × 5 = 15.\n\nNow, convert both fractions so they have 15 as the denominator:\n- For 2/3, how many times does 3 go into 15? Multiply the top number (2) by that.\n- For 3/5, how many times does 5 go into 15? Multiply the top number (3) by that.\n\nOnce they both have 15 on the bottom, the fraction with the bigger top number is the larger one!",
+      hint: "It's tough to compare fractions just by looking at them when their denominators (the bottom numbers) are different. To compare them, we need to make their denominators the same. This is called finding a 'common denominator'.\n\nHere's the cool part: a common denominator is just a 'common multiple' of the two bottom numbers. A common multiple is a number that both numbers can divide into evenly.\n\nLet's find a common multiple for 3 and 5. An easy way is to just multiply them: 3 × 5 = 15. So, 15 is a common denominator!\n\nNow, convert both fractions to have 15 on the bottom, and the bigger one will be easy to spot!",
     },
     {
       text: 'What is 5/6 - 1/3?',
