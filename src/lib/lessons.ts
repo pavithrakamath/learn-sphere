@@ -38,6 +38,12 @@ export type InteractiveHint =
   | {
       type: 'symmetry-visualizer';
       shape: 'square' | 'letter-r';
+    }
+  | {
+      type: 'fraction-visualizer';
+      fraction1: { numerator: number; denominator: number };
+      fraction2: { numerator: number; denominator: number };
+      operation: 'add' | 'subtract';
     };
 
 
@@ -204,7 +210,13 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '3/4',
       errorDescription:
         'The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.',
-      hint: "To add fractions with different bottom numbers (denominators), we first need to make them match. Think about it like trying to add apples and oranges! \n\nWe have 1/2 and 1/4. Can we turn 1/2 into a fraction that has a 4 on the bottom? \n(Hint: what do you multiply 2 by to get 4? Do the same to the top number!) \n\nOnce both fractions have the same denominator, you can just add the top numbers (numerators) together!",
+      hint: "Let's visualize this problem to understand it better.",
+      interactiveHint: {
+        type: 'fraction-visualizer',
+        fraction1: { numerator: 1, denominator: 2 },
+        fraction2: { numerator: 1, denominator: 4 },
+        operation: 'add',
+      },
     },
     {
       text: 'Which fraction is larger: 2/3 or 3/5?',
@@ -222,7 +234,13 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['1/2', '3/6'],
       errorDescription:
         'The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.',
-      hint: "Just like with adding, we need a common denominator to subtract. We have 6 and 3.\n\nCan we turn the 1/3 into a fraction with a 6 at the bottom? (Hint: what do you multiply 3 by to get 6? Do the same to the top number, 1.)\n\nOnce you have the new fraction, the subtraction becomes easy: just subtract the top numbers!",
+      hint: "Let's see what this looks like visually.",
+      interactiveHint: {
+        type: 'fraction-visualizer',
+        fraction1: { numerator: 5, denominator: 6 },
+        fraction2: { numerator: 1, denominator: 3 },
+        operation: 'subtract',
+      },
     },
   ],
   equations: [

@@ -13,6 +13,7 @@ import { QuestionRenderer } from './QuestionRenderer';
 import { PatternVisualizer } from './PatternVisualizer';
 import { ShapeVisualizer } from './ShapeVisualizer';
 import { SymmetryVisualizer } from './SymmetryVisualizer';
+import { FractionVisualizer } from './FractionVisualizer';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -127,6 +128,8 @@ export function LessonView({ lesson }: LessonViewProps) {
             return <ShapeVisualizer {...currentQuestion.interactiveHint} />;
         case 'symmetry-visualizer':
             return <SymmetryVisualizer {...currentQuestion.interactiveHint} />;
+        case 'fraction-visualizer':
+            return <FractionVisualizer {...currentQuestion.interactiveHint} />;
         default:
           return null;
       }
