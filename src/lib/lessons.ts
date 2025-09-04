@@ -27,6 +27,13 @@ export type InteractiveHint =
       sequence: number[];
       operation: 'add' | 'subtract' | 'multiply' | 'divide';
       value: number;
+    }
+  | {
+      type: 'shape-visualizer';
+      shape: 'rectangle' | 'square';
+      width: number;
+      height: number;
+      calculation: 'perimeter' | 'area';
     };
 
 
@@ -51,8 +58,9 @@ export type Question =
       interactiveHint?: never;
     }
   | {
-      type: 'text' | 'number';
+      type: 'text' | 'number' | 'multiple-choice';
       text: string;
+      options?: string[];
       answer: string | string[];
       errorDescription: string;
       hint: string;
@@ -205,8 +213,8 @@ const lessonDetails: Record<string, Question[]> = {
     {
       text: 'What is 5/6 - 1/3?',
       type: 'multiple-choice',
-      options: ['4/3', '4/6', '1/2'],
-      answer: '1/2',
+      options: ['4/3', '4/6', '1/2', '3/6'],
+      answer: ['1/2', '3/6'],
       errorDescription:
         'The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.',
       hint: "Just like with adding, we need a common denominator to subtract. We have 6 and 3. Can we turn the 1/3 into a fraction with 6 at the bottom? What would the new top number be? Now you can subtract easily!",
@@ -259,9 +267,8 @@ const lessonDetails: Record<string, Question[]> = {
       answer: 'Square Numbers',
       errorDescription:
         'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.',
-      hint: "Let's investigate this pattern. It's not just adding the same number each time. Let's try multiplying a number by itself. What's 1x1? What's 2x2? What's 3x3? Do you see a connection to the numbers in the sequence?",
+      hint: "This pattern is a bit trickier than just adding! Let's try thinking about the position of each number. \nThe first number is 1. (1 * 1 = 1) \nThe second number is 4. (2 * 2 = 4) \nThe third number is 9. (3 * 3 = 9) \nWhat do you think the fourth number is? This special pattern has a name. Do you know what it is?",
     },
-
   ],
   'lines-and-angles': [
     {
@@ -376,7 +383,14 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '18 cm',
       errorDescription:
         'The student may have calculated the area instead of the perimeter, or only added one length and one width. Remind them that perimeter is the distance around the entire shape.',
-      hint: "Perimeter is the total length of the fence you would need to go all the way around the shape. A rectangle has four sides. Two of the sides are 5 cm long, and the other two are 4 cm long. What do you get when you add all four of those lengths together (5 + 5 + 4 + 4)?",
+      hint: 'This question is about perimeter. Let\'s use the visualizer to see what that means.',
+      interactiveHint: {
+        type: 'shape-visualizer',
+        shape: 'rectangle',
+        width: 5,
+        height: 4,
+        calculation: 'perimeter',
+      },
     },
     {
       text: 'A square has a side length of 6 cm. What is its area?',
@@ -385,7 +399,14 @@ const lessonDetails: Record<string, Question[]> = {
       answer: '36 sq cm',
       errorDescription:
         'The student may have calculated the perimeter or is confused about the units. Remind them that area is side * side and the units are squared.',
-      hint: "Area tells us how much space is inside a shape. For a square or rectangle, the formula is Length × Width. Since it's a square, the length and width are the same! What is 6 cm × 6 cm? Don't forget that the units get multiplied too (cm × cm = sq cm)!",
+      hint: 'This question is about area. Let\'s use the visualizer to see what that means.',
+      interactiveHint: {
+        type: 'shape-visualizer',
+        shape: 'square',
+        width: 6,
+        height: 6,
+        calculation: 'area',
+      },
     },
   ],
   'playing-with-constructions': [

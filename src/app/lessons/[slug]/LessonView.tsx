@@ -11,6 +11,7 @@ import { CheckCircle2, XCircle, PartyPopper, Lightbulb } from 'lucide-react';
 import { FactorChecker } from './FactorChecker';
 import { QuestionRenderer } from './QuestionRenderer';
 import { PatternVisualizer } from './PatternVisualizer';
+import { ShapeVisualizer } from './ShapeVisualizer';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -120,7 +121,9 @@ export function LessonView({ lesson }: LessonViewProps) {
         case 'factor-checker':
           return <FactorChecker numberToCheck={currentQuestion.interactiveHint.number} />;
         case 'pattern-visualizer':
-            return <PatternVisualizer {...currentQuestion.interactiveHint} />;
+          return <PatternVisualizer {...currentQuestion.interactiveHint} />;
+        case 'shape-visualizer':
+            return <ShapeVisualizer {...currentQuestion.interactiveHint} />;
         default:
           return null;
       }
