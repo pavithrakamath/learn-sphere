@@ -1,6 +1,6 @@
 'use client'
 
-import { Bar, BarChart, CartesianGrid, XAxis, YAxis, Tooltip, ResponsiveContainer, Legend } from 'recharts';
+import { Bar, BarChart, CartesianGrid, XAxis, YAxis, Tooltip, ResponsiveContainer, Legend, Cell } from 'recharts';
 
 interface ChartData {
     name: string;
@@ -9,9 +9,11 @@ interface ChartData {
 
 interface LessonBarChartProps {
     data: ChartData[];
+    onBarClick: (name: string) => void;
+    selectedValue: string | null;
 }
 
-export function LessonBarChart({ data }: LessonBarChartProps) {
+export function LessonBarChart({ data, onBarClick, selectedValue }: LessonBarChartProps) {
     return (
         <ResponsiveContainer width="100%" height="100%">
             <BarChart
@@ -33,7 +35,11 @@ export function LessonBarChart({ data }: LessonBarChartProps) {
                     }}
                 />
                 <Legend />
-                <Bar dataKey="value" fill="hsl(var(--primary))" />
+                <Bar dataKey="value" onClick={(d) => onBarClick(d.name)} cursor="pointer">
+                    {data.map((entry, index) => (
+                        <Cell key={`cell-${index}`} fill={entry.name === selectedValue ? 'hsl(var(--accent))' : 'hsl(var(--primary))'} />
+                    ))}
+                </Bar>
             </BarChart>
         </ResponsiveContainer>
     );

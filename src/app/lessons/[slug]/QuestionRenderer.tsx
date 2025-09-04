@@ -25,17 +25,21 @@ export function QuestionRenderer({
         <>
           <p className="font-code text-xl pt-2">{question.text}</p>
           <div className="my-4 h-64">
-            <LessonBarChart data={question.data} />
+            <LessonBarChart 
+              data={question.data} 
+              onBarClick={isCorrect ? () => {} : onAnswerChange} 
+              selectedValue={userAnswer}
+            />
           </div>
           <p className="font-code text-xl pt-2">{question.question}</p>
-          <Input
-            type="text"
-            value={userAnswer}
-            onChange={(e) => onAnswerChange(e.target.value)}
-            placeholder="Type your answer here"
-            disabled={isCorrect}
-            className="mt-4"
+          {isCorrect && (
+             <Input
+                type="text"
+                value={userAnswer}
+                disabled={true}
+                className="mt-4"
           />
+          )}
         </>
       );
     case 'multiple-choice':
