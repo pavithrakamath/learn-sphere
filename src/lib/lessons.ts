@@ -29,6 +29,7 @@ export interface Question {
   type: 'text' | 'number';
   answer: string | string[];
   errorDescription: string;
+  hint: string;
 }
 
 interface LessonInfo {
@@ -145,6 +146,7 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['3/4', '0.75'],
       errorDescription:
         'The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.',
+      hint: 'To add fractions with different denominators, you first need to find a common denominator. In this case, the smallest number that both 2 and 4 go into is 4.'
     },
     {
       text: 'Which fraction is larger: 2/3 or 3/5?',
@@ -152,12 +154,14 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['2/3'],
       errorDescription:
         'The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.',
+      hint: 'To compare fractions, find a common denominator. The least common multiple of 3 and 5 is 15. Convert both fractions to have a denominator of 15.'
     },
     {
       text: 'What is 5/6 - 1/3?',
       type: 'text',
       answer: ['3/6', '1/2', '0.5'],
-      errorDescription: 'The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.'
+      errorDescription: 'The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.',
+      hint: 'Find a common denominator for 6 and 3. Then, subtract the numerators.'
     }
   ],
   equations: [
@@ -167,12 +171,14 @@ const lessonDetails: Record<string, Question[]> = {
       answer: ['7'],
       errorDescription:
         'The student needs help with isolating the variable in a simple one-step equation.',
+      hint: 'To find x, you need to get it by itself on one side of the equation. What can you do to both sides to remove the "+ 5"?'
     },
      {
       text: 'Solve for y: 3y = 21',
       type: 'number',
       answer: ['7'],
-      errorDescription: 'The student seems to be having trouble with division to solve for a variable. They might be trying to subtract instead.'
+      errorDescription: 'The student seems to be having trouble with division to solve for a variable. They might be trying to subtract instead.',
+      hint: 'The expression "3y" means 3 times y. To solve for y, you need to do the opposite of multiplication.'
     }
   ],
   'patterns-in-mathematics': [
@@ -180,13 +186,15 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'What is the next number in the sequence: 2, 4, 6, 8, ...?',
       type: 'number',
       answer: ['10'],
-      errorDescription: 'The student is having trouble identifying the simple arithmetic progression (adding 2). They may not be looking for the relationship between consecutive numbers.'
+      errorDescription: 'The student is having trouble identifying the simple arithmetic progression (adding 2). They may not be looking for the relationship between consecutive numbers.',
+      hint: 'Look at the difference between each number in the sequence. Is it the same?'
     },
     {
       text: 'Describe the pattern: 1, 4, 9, 16, ...',
       type: 'text',
       answer: ['square numbers', 'squares of consecutive integers'],
-      errorDescription: 'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.'
+      errorDescription: 'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.',
+      hint: 'Think about what happens when you multiply a number by itself. 1x1=?, 2x2=?, 3x3=?'
     }
   ],
   'lines-and-angles': [
@@ -194,13 +202,15 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'An angle that is exactly 90 degrees is called a ___ angle.',
       type: 'text',
       answer: ['right'],
-      errorDescription: 'The student needs to memorize the basic terminology for angles (acute, obtuse, right).'
+      errorDescription: 'The student needs to memorize the basic terminology for angles (acute, obtuse, right).',
+      hint: 'This type of angle is often found in the corners of squares and rectangles.'
     },
     {
       text: 'Two lines that never intersect are called ___ lines.',
       type: 'text',
       answer: ['parallel'],
-      errorDescription: 'The student is confused about the definition of parallel lines versus intersecting or perpendicular lines.'
+      errorDescription: 'The student is confused about the definition of parallel lines versus intersecting or perpendicular lines.',
+      hint: 'Think of train tracks. They run alongside each other but never cross.'
     }
   ],
   'number-play': [
@@ -208,13 +218,15 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'Is the number 79 divisible by 3? (yes/no)',
       type: 'text',
       answer: ['no'],
-      errorDescription: 'The student does not know the divisibility rule for 3 (sum of digits). Encourage them to add the digits (7 + 9 = 16) and see if that sum is divisible by 3.'
+      errorDescription: 'The student does not know the divisibility rule for 3 (sum of digits). Encourage them to add the digits (7 + 9 = 16) and see if that sum is divisible by 3.',
+      hint: 'A number is divisible by 3 if the sum of its digits is divisible by 3. What is 7 + 9?'
     },
     {
       text: 'What are the factors of 12?',
       type: 'text',
       answer: ['1, 2, 3, 4, 6, 12', '1,2,3,4,6,12'],
-      errorDescription: 'The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.'
+      errorDescription: 'The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.',
+      hint: 'Factors are numbers you can multiply together to get another number. For example, 2 and 6 are factors of 12 because 2 * 6 = 12. Can you find all the pairs?'
     }
   ],
   'data-handling-presentation': [
@@ -222,13 +234,15 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'A bar graph uses ___ to show data.',
       type: 'text',
       answer: ['bars', 'rectangles'],
-      errorDescription: 'The student needs to recall the basic components of different types of graphs.'
+      errorDescription: 'The student needs to recall the basic components of different types of graphs.',
+      hint: 'The name of the graph itself is a big clue! What shape do you see in a "bar" graph?'
     },
     {
       text: 'If a pie chart shows that 50% of students like apples, what angle in degrees would represent this?',
       type: 'number',
       answer: ['180'],
-      errorDescription: 'The student is struggling to connect percentages to the degrees of a circle (Total 360). Explain that 50% of 360 is 180.'
+      errorDescription: 'The student is struggling to connect percentages to the degrees of a circle (Total 360). Explain that 50% of 360 is 180.',
+      hint: 'A full circle has 360 degrees. 50% is the same as half. What is half of 360?'
     }
   ],
   'prime-time': [
@@ -236,13 +250,15 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'Is 15 a prime number? (yes/no)',
       type: 'text',
       answer: ['no'],
-      errorDescription: 'The student is confusing the definition of prime and composite numbers. Remind them that a prime number has only two factors: 1 and itself. (15 has factors 1, 3, 5, 15).'
+      errorDescription: 'The student is confusing the definition of prime and composite numbers. Remind them that a prime number has only two factors: 1 and itself. (15 has factors 1, 3, 5, 15).',
+      hint: 'A prime number can only be divided evenly by 1 and itself. Can 15 be divided evenly by any other numbers?'
     },
     {
       text: 'Which of these is a prime number: 9, 10, 11, 12?',
       type: 'number',
       answer: ['11'],
-      errorDescription: 'The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.'
+      errorDescription: 'The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.',
+      hint: 'Check each number one by one. Can it be divided by any number other than 1 and itself?'
     }
   ],
   'perimeter-and-area': [
@@ -250,13 +266,15 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'A rectangle is 5 cm long and 4 cm wide. What is its perimeter?',
       type: 'number',
       answer: ['18'],
-      errorDescription: 'The student may have calculated the area instead of the perimeter. Remind them that perimeter is the distance around the shape (2*length + 2*width).'
+      errorDescription: 'The student may have calculated the area instead of the perimeter. Remind them that perimeter is the distance around the shape (2*length + 2*width).',
+      hint: 'Perimeter is the total length of all the sides added together. A rectangle has four sides.'
     },
     {
       text: 'A square has a side length of 6 cm. What is its area?',
       type: 'number',
       answer: ['36'],
-      errorDescription: 'The student may have calculated the perimeter. Remind them that area of a square is side * side.'
+      errorDescription: 'The student may have calculated the perimeter. Remind them that area of a square is side * side.',
+      hint: 'Area is calculated by multiplying the length by the width. For a square, the length and width are the same.'
     }
   ],
   'playing-with-constructions': [
@@ -264,13 +282,15 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'Which instrument is used to draw a circle?',
       type: 'text',
       answer: ['compass'],
-      errorDescription: 'The student needs to learn the names and uses of basic geometric instruments (compass, ruler, protractor).'
+      errorDescription: 'The student needs to learn the names and uses of basic geometric instruments (compass, ruler, protractor).',
+      hint: 'This tool has a sharp point on one end and a pencil on the other.'
     },
     {
       text: 'To bisect an angle means to divide it into two ___ angles.',
       type: 'text',
       answer: ['equal', 'congruent'],
-      errorDescription: 'The student does not understand the term "bisect". Explain that it means to cut something into two equal halves.'
+      errorDescription: 'The student does not understand the term "bisect". Explain that it means to cut something into two equal halves.',
+      hint: 'The prefix "bi-" often means two. Think about what "sect" might mean in this context.'
     }
   ],
   symmetry: [
@@ -278,13 +298,15 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'How many lines of symmetry does a square have?',
       type: 'number',
       answer: ['4'],
-      errorDescription: 'The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.'
+      errorDescription: 'The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.',
+      hint: 'You can fold a square in half horizontally, vertically, and also along both diagonals.'
     },
     {
       text: 'Does the letter "R" have a line of symmetry? (yes/no)',
       type: 'text',
       answer: ['no'],
-      errorDescription: 'The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.'
+      errorDescription: 'The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.',
+      hint: 'If you fold the letter in half, would both sides match up perfectly? Try folding it vertically and horizontally in your mind.'
     }
   ],
   'the-other-side-of-zero': [
@@ -292,15 +314,21 @@ const lessonDetails: Record<string, Question[]> = {
       text: 'What is -5 + 3?',
       type: 'number',
       answer: ['-2'],
-      errorDescription: 'The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.'
+      errorDescription: 'The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.',
+      hint: 'Start at -5 on a number line. Adding a positive number means moving to the right. Move 3 spaces to the right.'
     },
     {
       text: 'What is 4 - (-2)?',
       type: 'number',
       answer: ['6'],
-      errorDescription: 'The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.'
+      errorDescription: 'The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.',
+      hint: 'Subtracting a negative number is the same as adding the positive. So, 4 - (-2) is the same as 4 + 2.'
     }
   ],
+  decimals: [],
+  percentages: [],
+  ratios: [],
+  'unit-conversions': [],
 };
 
 export function getLessonBySlug(slug: string): Lesson | undefined {

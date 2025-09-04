@@ -6,11 +6,9 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { useProgress } from '@/hooks/use-progress';
-import { PersonalizedHint } from '@/components/PersonalizedHint';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import Link from 'next/link';
-import { CheckCircle2, XCircle, PartyPopper } from 'lucide-react';
-import { ConceptExplainer } from '@/components/ConceptExplainer';
+import { CheckCircle2, XCircle, PartyPopper, Lightbulb } from 'lucide-react';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -22,10 +20,8 @@ export function LessonView({ lesson }: LessonViewProps) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [userAnswer, setUserAnswer] = useState('');
   const [answerStatus, setAnswerStatus] = useState<AnswerStatus>('unanswered');
-  const [showHint, setShowHint] = useState(false);
-  const [showConcept, setShowConcept] = useState(false);
 
-  const { addMistake, updateScore, getPastErrors, markAsCompleted } = useProgress();
+  const { addMistake, updateScore, markAsCompleted } = useProgress();
 
   if (lesson.questions.length === 0) {
     return (
@@ -57,12 +53,9 @@ export function LessonView({ lesson }: LessonViewProps) {
     if (isCorrect) {
       setAnswerStatus('correct');
       updateScore(lesson.slug, 10);
-      setShowHint(false);
-      setShowConcept(false);
     } else {
       setAnswerStatus('incorrect');
       addMistake(lesson.slug, currentQuestion.text, currentQuestion.errorDescription);
-      setShowHint(true);
     }
   };
 
@@ -74,8 +67,6 @@ export function LessonView({ lesson }: LessonViewProps) {
     setCurrentQuestionIndex(nextIndex);
     setUserAnswer('');
     setAnswerStatus('unanswered');
-    setShowHint(false);
-    setShowConcept(false);
   };
   
   if (isLessonFinished) {
@@ -133,19 +124,22 @@ export function LessonView({ lesson }: LessonViewProps) {
              <Alert variant="destructive" className="mt-4">
                  <XCircle className="h-4 w-4" />
                 <AlertTitle>Not quite!</AlertTitle>
-                <AlertDescription>That's okay, learning is about trying. Here's a hint to help.
-                <br />
-                 <Button variant="link" className="p-0 h-auto text-destructive font-bold" onClick={() => setShowConcept(true)}>
-                    Need a refresher? Click to explain the concept.
-                  </Button>
-                </AlertDescription>
+                <AlertDescription>That's okay, learning is about trying. Here's a hint to help.</AlertDescription>
              </Alert>
         )}
 
-        {showConcept && <ConceptExplainer concept={currentQuestion.errorDescription} />}
-
-        {showHint && !showConcept && (
-            <PersonalizedHint lessonName={lesson.title} studentPastErrors={getPastErrors(lesson.slug)} />
+        {answerStatus === 'incorrect' && currentQuestion.hint && (
+            <Card className="mt-6 bg-primary/10">
+                <CardHeader>
+                    <CardTitle className="flex items-center text-primary-foreground">
+                        <Lightbulb className="mr-2 h-5 w-5 text-primary" />
+                        Here's a hint!
+                    </CardTitle>
+                </CardHeader>
+                <CardContent>
+                    <p className="text-muted-foreground">{currentQuestion.hint}</p>
+                </CardContent>
+            </Card>
         )}
       </CardContent>
       <CardFooter>
