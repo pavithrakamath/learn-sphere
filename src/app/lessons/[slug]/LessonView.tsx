@@ -10,6 +10,7 @@ import Link from 'next/link';
 import { CheckCircle2, XCircle, PartyPopper, Lightbulb } from 'lucide-react';
 import { FactorChecker } from './FactorChecker';
 import { QuestionRenderer } from './QuestionRenderer';
+import { PatternVisualizer } from './PatternVisualizer';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -119,6 +120,8 @@ export function LessonView({ lesson }: LessonViewProps) {
       switch(currentQuestion.interactiveHint.type) {
         case 'factor-checker':
           return <FactorChecker numberToCheck={currentQuestion.interactiveHint.number} />;
+        case 'pattern-visualizer':
+            return <PatternVisualizer {...currentQuestion.interactiveHint} />;
         default:
           return null;
       }

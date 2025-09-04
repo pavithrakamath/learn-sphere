@@ -17,10 +17,18 @@ import {
   Binary,
 } from 'lucide-react';
 
-export type InteractiveHint = {
-  type: 'factor-checker';
-  number: number;
-};
+export type InteractiveHint =
+  | {
+      type: 'factor-checker';
+      number: number;
+    }
+  | {
+      type: 'pattern-visualizer';
+      sequence: number[];
+      operation: 'add' | 'subtract' | 'multiply' | 'divide';
+      value: number;
+    };
+
 
 export type Question =
   | {
@@ -178,8 +186,9 @@ const lessonDetails: Record<string, Question[]> = {
   fractions: [
     {
       text: 'What is 1/2 + 1/4?',
-      type: 'text',
-      answer: ['3/4', '0.75'],
+      type: 'multiple-choice',
+      options: ['2/6', '1/6', '3/4', '2/4'],
+      answer: '3/4',
       errorDescription:
         'The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.',
       hint: "Before you can add these fractions, they need to share a common bottom number (denominator). Let's find the smallest number that both 2 and 4 can divide into evenly. What do you think that is?",
@@ -195,8 +204,9 @@ const lessonDetails: Record<string, Question[]> = {
     },
     {
       text: 'What is 5/6 - 1/3?',
-      type: 'text',
-      answer: ['3/6', '1/2', '0.5'],
+      type: 'multiple-choice',
+      options: ['4/3', '4/6', '1/2'],
+      answer: '1/2',
       errorDescription:
         'The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.',
       hint: "Just like with adding fractions, we need a common denominator to subtract. What's a good common denominator for 6 and 3? Once you have that, what does 1/3 become? Now you can subtract!",
@@ -205,16 +215,18 @@ const lessonDetails: Record<string, Question[]> = {
   equations: [
     {
       text: 'If x + 5 = 12, what is x?',
-      type: 'number',
-      answer: ['7'],
+      type: 'multiple-choice',
+      options: ['5', '7', '17', '12'],
+      answer: '7',
       errorDescription:
         'The student needs help with isolating the variable in a simple one-step equation.',
       hint: "Think of it like a balancing scale. To find 'x', we need to get it all by itself on one side. What can you do to both sides of the '=' to make the '+ 5' disappear from the left side?",
     },
     {
       text: 'Solve for y: 3y = 21',
-      type: 'number',
-      answer: ['7'],
+      type: 'multiple-choice',
+      options: ['24', '18', '7', '3'],
+      answer: '7',
       errorDescription:
         'The student seems to be having trouble with division to solve for a variable. They might be trying to subtract instead.',
       hint: "The expression '3y' means 3 is multiplied by y. To get 'y' by itself, we need to do the opposite of multiplication. What is the opposite of multiplying by 3?",
@@ -224,15 +236,26 @@ const lessonDetails: Record<string, Question[]> = {
     {
       text: 'What is the next number in the sequence: 2, 4, 6, 8, ...?',
       type: 'number',
-      answer: ['10'],
+      answer: '10',
       errorDescription:
         'The student is having trouble identifying the simple arithmetic progression (adding 2). They may not be looking for the relationship between consecutive numbers.',
-      hint: 'Let’s look at how the numbers change. How do you get from 2 to 4? How do you get from 4 to 6? Do you see a pattern? What will the next step be?',
+      hint: 'You noticed there is a pattern, that is a great start! Let’s look at it together below.',
+      interactiveHint: {
+        type: 'pattern-visualizer',
+        sequence: [2, 4, 6, 8],
+        operation: 'add',
+        value: 2,
+      },
     },
     {
       text: 'Describe the pattern: 1, 4, 9, 16, ...',
       type: 'multiple-choice',
-      options: ['Adding 3', 'Multiplying by 4', 'Square Numbers', 'Doubling the number'],
+      options: [
+        'Adding 3',
+        'Multiplying by 4',
+        'Square Numbers',
+        'Doubling the number',
+      ],
       answer: 'Square Numbers',
       errorDescription:
         'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.',
@@ -306,7 +329,7 @@ const lessonDetails: Record<string, Question[]> = {
       type: 'chart',
       component: 'BarChart',
       text: 'The bar chart below shows the number of fruits sold at a local shop in one day.',
-       data: [
+      data: [
         { name: 'Apple', value: 45 },
         { name: 'Banana', value: 60 },
         { name: 'Orange', value: 30 },
@@ -347,19 +370,21 @@ const lessonDetails: Record<string, Question[]> = {
   'perimeter-and-area': [
     {
       text: 'A rectangle is 5 cm long and 4 cm wide. What is its perimeter?',
-      type: 'number',
-      answer: '18',
+      type: 'multiple-choice',
+      options: ['9 cm', '18 cm', '20 cm', '20 sq cm'],
+      answer: '18 cm',
       errorDescription:
-        'The student may have calculated the area instead of the perimeter. Remind them that perimeter is the distance around the shape (2*length + 2*width).',
+        'The student may have calculated the area instead of the perimeter, or only added one length and one width. Remind them that perimeter is the distance around the entire shape.',
       hint: "Perimeter is the total distance all the way around the outside of a shape. A rectangle has four sides, right? Two sides are 5 cm and two sides are 4 cm. What do you get when you add all of those up?",
     },
     {
       text: 'A square has a side length of 6 cm. What is its area?',
-      type: 'number',
-      answer: '36',
+      type: 'multiple-choice',
+      options: ['12 cm', '24 cm', '36 cm', '36 sq cm'],
+      answer: '36 sq cm',
       errorDescription:
-        'The student may have calculated the perimeter. Remind them that area of a square is side * side.',
-      hint: "Area is the space inside a shape. For a square or rectangle, you find it by multiplying the length times the width. What do you get when you multiply this square's sides together?",
+        'The student may have calculated the perimeter or is confused about the units. Remind them that area is side * side and the units are squared.',
+      hint: "Area is the space inside a shape. For a square or rectangle, you find it by multiplying the length times the width. What do you get when you multiply this square's sides together? Don't forget the units!",
     },
   ],
   'playing-with-constructions': [
@@ -369,7 +394,7 @@ const lessonDetails: Record<string, Question[]> = {
       options: ['Ruler', 'Protractor', 'Compass', 'Set Square'],
       answer: 'Compass',
       errorDescription:
-        'The student needs to learn the names and uses of basic geometric instruments (compass, ruler, protractor).',
+        'The student needs to learn the names and uses of basic geometric instruments.',
       hint: 'This tool isn’t a ruler or a protractor. It’s the one that has a sharp point on one end and a place to hold a pencil on the other, allowing it to swing around.',
     },
     {
@@ -405,7 +430,8 @@ const lessonDetails: Record<string, Question[]> = {
   'the-other-side-of-zero': [
     {
       text: 'What is -5 + 3?',
-      type: 'number',
+      type: 'multiple-choice',
+      options: ['-8', '-2', '2', '8'],
       answer: '-2',
       errorDescription:
         'The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.',
@@ -413,7 +439,8 @@ const lessonDetails: Record<string, Question[]> = {
     },
     {
       text: 'What is 4 - (-2)?',
-      type: 'number',
+      type: 'multiple-choice',
+      options: ['-2', '2', '6', '8'],
       answer: '6',
       errorDescription:
         'The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.',
