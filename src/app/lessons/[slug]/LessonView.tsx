@@ -1,16 +1,15 @@
 'use client';
 
-import type { Lesson, Question } from '@/lib/lessons';
+import type { Lesson } from '@/lib/lessons';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { useProgress } from '@/hooks/use-progress';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import Link from 'next/link';
 import { CheckCircle2, XCircle, PartyPopper, Lightbulb } from 'lucide-react';
-import { LessonBarChart } from './LessonBarChart';
 import { FactorChecker } from './FactorChecker';
+import { QuestionRenderer } from './QuestionRenderer';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -115,28 +114,11 @@ export function LessonView({ lesson }: LessonViewProps) {
     );
   }
 
-  const renderQuestion = (question: Question) => {
-    switch (question.type) {
-      case 'chart':
-        return (
-          <>
-            <p className="font-code text-xl pt-2">{question.text}</p>
-            <div className="my-4 h-64">
-              <LessonBarChart data={question.data} />
-            </div>
-            <p className="font-code text-xl pt-2">{question.question}</p>
-          </>
-        )
-      default:
-        return <p className="font-code text-xl pt-2">{question.text}</p>
-    }
-  }
-
-  const renderHint = (question: Question) => {
-    if (question.interactiveHint) {
-      switch(question.interactiveHint.type) {
+  const renderHint = () => {
+    if (currentQuestion.interactiveHint) {
+      switch(currentQuestion.interactiveHint.type) {
         case 'factor-checker':
-          return <FactorChecker numberToCheck={question.interactiveHint.number} />;
+          return <FactorChecker numberToCheck={currentQuestion.interactiveHint.number} />;
         default:
           return null;
       }
@@ -151,30 +133,30 @@ export function LessonView({ lesson }: LessonViewProps) {
               </CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-muted-foreground whitespace-pre-wrap">{question.hint}</p>
+            <p className="text-muted-foreground whitespace-pre-wrap">{currentQuestion.hint}</p>
           </CardContent>
       </Card>
     );
   }
 
+  const isAnswered = userAnswer.trim() !== '';
+
   return (
     <Card>
       <CardHeader>
         <CardTitle className="text-2xl font-semibold">Question {currentQuestionIndex + 1}</CardTitle>
-        {renderQuestion(currentQuestion)}
       </CardHeader>
       <CardContent>
-        <div className="flex gap-2">
-          <Input
-            type={currentQuestion.type === 'chart' ? 'text' : currentQuestion.type}
-            value={userAnswer}
-            onChange={(e) => setUserAnswer(e.target.value)}
-            placeholder="Type your answer here"
-            disabled={answerStatus === 'correct'}
-            onKeyDown={(e) => e.key === 'Enter' && answerStatus !== 'correct' && handleCheckAnswer()}
-          />
+        <QuestionRenderer 
+          question={currentQuestion}
+          userAnswer={userAnswer}
+          onAnswerChange={setUserAnswer}
+          isCorrect={answerStatus === 'correct'}
+        />
+        
+        <div className="mt-4 flex gap-2">
           {answerStatus === 'unanswered' && (
-            <Button onClick={handleCheckAnswer}>Check</Button>
+            <Button onClick={handleCheckAnswer} disabled={!isAnswered}>Check</Button>
           )}
           {answerStatus === 'incorrect' && (
              <Button onClick={handleTryAgain} variant="outline">Try Again</Button>
@@ -197,7 +179,7 @@ export function LessonView({ lesson }: LessonViewProps) {
              </Alert>
         )}
 
-        {showHint && renderHint(currentQuestion)}
+        {showHint && renderHint()}
 
       </CardContent>
       <CardFooter>

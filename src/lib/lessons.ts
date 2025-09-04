@@ -29,7 +29,7 @@ export type Question =
       answer: string | string[];
       errorDescription: string;
       hint: string;
-      interactiveHint?: never; // Ensure interactiveHint is not present
+      interactiveHint?: never;
     }
   | {
       type: 'chart';
@@ -40,7 +40,7 @@ export type Question =
       answer: string | string[];
       errorDescription: string;
       hint: string;
-      interactiveHint?: never; // Ensure interactiveHint is not present
+      interactiveHint?: never;
     }
   | {
       type: 'text' | 'number';
@@ -49,7 +49,17 @@ export type Question =
       errorDescription: string;
       hint: string;
       interactiveHint: InteractiveHint;
+    }
+  | {
+      type: 'multiple-choice';
+      text: string;
+      options: string[];
+      answer: string;
+      errorDescription: string;
+      hint: string;
+      interactiveHint?: never;
     };
+
 
 export interface Lesson {
   slug: string;
@@ -176,8 +186,9 @@ const lessonDetails: Record<string, Question[]> = {
     },
     {
       text: 'Which fraction is larger: 2/3 or 3/5?',
-      type: 'text',
-      answer: ['2/3'],
+      type: 'multiple-choice',
+      options: ['2/3', '3/5', 'They are equal'],
+      answer: '2/3',
       errorDescription:
         'The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.',
       hint: "It's tricky to compare fractions with different denominators! Let's make their bottom numbers the same. What's a number that both 3 and 5 can multiply into? Once you figure that out, how would you rewrite each fraction?",
@@ -220,8 +231,9 @@ const lessonDetails: Record<string, Question[]> = {
     },
     {
       text: 'Describe the pattern: 1, 4, 9, 16, ...',
-      type: 'text',
-      answer: ['square numbers', 'squares of consecutive integers'],
+      type: 'multiple-choice',
+      options: ['Adding 3', 'Multiplying by 4', 'Square Numbers', 'Doubling the number'],
+      answer: 'Square Numbers',
       errorDescription:
         'The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.',
       hint: "These numbers might look familiar if you think about multiplication. What is 1x1? What is 2x2? What is 3x3? What do you think the pattern is called?",
@@ -230,16 +242,18 @@ const lessonDetails: Record<string, Question[]> = {
   'lines-and-angles': [
     {
       text: 'An angle that is exactly 90 degrees is called a ___ angle.',
-      type: 'text',
-      answer: ['right'],
+      type: 'multiple-choice',
+      options: ['Acute', 'Obtuse', 'Right', 'Straight'],
+      answer: 'Right',
       errorDescription:
         'The student needs to memorize the basic terminology for angles (acute, obtuse, right).',
       hint: "This is a special angle! Think about the corners of a square or a book. What do we call those sharp, L-shaped corners?",
     },
     {
       text: 'Two lines that never intersect are called ___ lines.',
-      type: 'text',
-      answer: ['parallel'],
+      type: 'multiple-choice',
+      options: ['Parallel', 'Perpendicular', 'Intersecting', 'Curved'],
+      answer: 'Parallel',
       errorDescription:
         'The student is confused about the definition of parallel lines versus intersecting or perpendicular lines.',
       hint: 'Imagine two train tracks running side-by-side. They go on forever without ever touching. What is the word for lines that do that?',
@@ -248,8 +262,9 @@ const lessonDetails: Record<string, Question[]> = {
   'number-play': [
     {
       text: 'Is the number 79 divisible by 3? (yes/no)',
-      type: 'text',
-      answer: ['no'],
+      type: 'multiple-choice',
+      options: ['Yes', 'No'],
+      answer: 'No',
       errorDescription:
         'The student does not know the divisibility rule for 3 (sum of digits). Encourage them to add the digits (7 + 9 = 16) and see if that sum is divisible by 3.',
       hint: "There's a cool trick for this! You don't have to divide. Just add the digits of the number together. What is 7 + 9? Is that sum divisible by 3?",
@@ -302,8 +317,9 @@ const lessonDetails: Record<string, Question[]> = {
   'prime-time': [
     {
       text: 'Is 15 a prime number? (yes/no)',
-      type: 'text',
-      answer: ['no'],
+      type: 'multiple-choice',
+      options: ['Yes', 'No'],
+      answer: 'No',
       errorDescription:
         'The student is confusing the definition of prime and composite numbers. Remind them that a prime number has only two factors: 1 and itself. (15 has factors 1, 3, 5, 15).',
       hint: "A prime number has only two factors: 1 and itself. Let's test 15. Can it be divided evenly by any number other than 1 and 15? Let's check together in the section below.",
@@ -313,9 +329,10 @@ const lessonDetails: Record<string, Question[]> = {
       },
     },
     {
-      text: 'Which of these is a prime number: 9, 10, 11, 12?',
-      type: 'number',
-      answer: ['11'],
+      text: 'Which of these is a prime number?',
+      type: 'multiple-choice',
+      options: ['9', '10', '11', '12'],
+      answer: '11',
       errorDescription:
         'The student needs more practice identifying prime numbers. Have them list the factors for each number in the list.',
       hint: "Let's check them one by one. Can 9 be divided by anything other than 1 and 9? What about 10? What about 11? Which one only has 1 and itself as factors?",
@@ -342,16 +359,18 @@ const lessonDetails: Record<string, Question[]> = {
   'playing-with-constructions': [
     {
       text: 'Which instrument is used to draw a circle?',
-      type: 'text',
-      answer: ['compass'],
+      type: 'multiple-choice',
+      options: ['Ruler', 'Protractor', 'Compass', 'Set Square'],
+      answer: 'Compass',
       errorDescription:
         'The student needs to learn the names and uses of basic geometric instruments (compass, ruler, protractor).',
       hint: 'This tool isn’t a ruler or a protractor. It’s the one that has a sharp point on one end and a place to hold a pencil on the other, allowing it to swing around.',
     },
     {
       text: 'To bisect an angle means to divide it into two ___ angles.',
-      type: 'text',
-      answer: ['equal', 'congruent'],
+      type: 'multiple-choice',
+      options: ['Equal', 'Unequal', 'Acute', 'Obtuse'],
+      answer: 'Equal',
       errorDescription:
         'The student does not understand the term "bisect". Explain that it means to cut something into two equal halves.',
       hint: 'The "bi" in bisect means "two", just like in "bicycle". When you bisect something, you are cutting it into two perfectly matching pieces. What’s another word for matching or the same?',
@@ -360,16 +379,18 @@ const lessonDetails: Record<string, Question[]> = {
   symmetry: [
     {
       text: 'How many lines of symmetry does a square have?',
-      type: 'number',
-      answer: ['4'],
+      type: 'multiple-choice',
+      options: ['1', '2', '4', '8'],
+      answer: '4',
       errorDescription:
         'The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.',
       hint: "Let's count them! You can fold a square in half from top to bottom (that's 1), and from side to side (that's 2). But there are more! How else can you fold a square so the two halves match up perfectly?",
     },
     {
       text: 'Does the letter "R" have a line of symmetry? (yes/no)',
-      type: 'text',
-      answer: ['no'],
+      type: 'multiple-choice',
+      options: ['Yes', 'No'],
+      answer: 'No',
       errorDescription:
         'The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.',
       hint: "Imagine you could fold the letter 'R' on a piece of paper. If you fold it down the middle, does the top half match the bottom? If you fold it side-to-side, do the two sides match? If not, it has no line of symmetry.",
