@@ -1,3 +1,4 @@
+
 [
     {
       "text": "What is the next number in the sequence: 2, 4, 6, 8, ...?",
@@ -38,6 +39,20 @@
         "sequence": [20, 17, 14, 11],
         "operation": "subtract",
         "value": 3
+      }
+    },
+    {
+      "text": "What is the next number in the sequence: 3, 6, 12, 24, ...?",
+      "type": "multiple-choice",
+      "options": ["30", "48", "36", "42"],
+      "answer": "48",
+      "errorDescription": "The student may not be seeing the multiplicative pattern. They might be trying to find an addition pattern instead.",
+      "hint": "Let's investigate this pattern. It seems to be growing very quickly! Adding the same number each time doesn't seem to work. What happens if you try multiplying each number to get the next one? Let's visualize it.",
+      "interactiveHint": {
+        "type": "pattern-visualizer",
+        "sequence": [3, 6, 12, 24],
+        "operation": "multiply",
+        "value": 2
       }
     }
   ]

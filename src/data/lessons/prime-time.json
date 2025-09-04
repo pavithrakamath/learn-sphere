@@ -1,3 +1,4 @@
+
 [
     {
       "text": "Is 15 a prime number?",
@@ -30,6 +31,14 @@
         "type": "factor-checker",
         "number": 23
       }
+    },
+    {
+      "text": "The number 2 is special because it is the only...",
+      "type": "multiple-choice",
+      "options": ["Even prime number", "Odd prime number", "Negative prime number", "Number with one factor"],
+      "answer": "Even prime number",
+      "errorDescription": "The student needs to recall the unique property of the number 2.",
+      "hint": "Let's think about prime numbers. They are numbers that can't be divided evenly by anything other than 1 and themselves. Now let's think about even numbers. What do all even numbers (like 4, 6, 8, 10...) have in common? They can all be divided by 2. This means they have a factor of 2. If a number has a factor of 2, can it be prime? The number 2 is the only exception to this rule. Why is that?"
     }
   ]
   
