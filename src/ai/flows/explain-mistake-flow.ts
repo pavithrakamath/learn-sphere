@@ -8,6 +8,7 @@
  */
 
 import { ai } from '@/ai/genkit';
+import { googleAI } from '@genkit-ai/googleai';
 import { z } from 'zod';
 
 const MistakeExplanationInputSchema = z.object({
@@ -37,6 +38,7 @@ export type MistakeExplanationOutput = z.infer<
 
 const prompt = ai.definePrompt({
   name: 'explainMistakePrompt',
+  model: googleAI.model('gemini-1.5-flash-preview'),
   input: { schema: MistakeExplanationInputSchema },
   output: { schema: MistakeExplanationOutputSchema },
   prompt: `You are a friendly and patient math tutor for 6th-grade students in India. Your goal is to help a student understand why their answer was incorrect without just giving them the solution.
