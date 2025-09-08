@@ -43,6 +43,44 @@
       "answer": "Yes",
       "errorDescription": "The student needs to recall the divisibility rule for 5. Numbers divisible by 5 must end in a 0 or a 5.",
       "hint": "There is a very simple trick for checking divisibility by 5. You only need to look at the very last digit of the number. If the last digit is either a 0 or a 5, then the whole number is divisible by 5. What is the last digit of 145?"
+    },
+    {
+        "text": "A number is divisible by 10 if its last digit is...",
+        "type": "multiple-choice",
+        "options": ["0", "5", "0 or 5", "Any even number"],
+        "answer": "0",
+        "errorDescription": "The student needs to know the specific divisibility rule for 10.",
+        "hint": "Think about the 10 times table: 10, 20, 30, 40, 50... What do all of these numbers have in common in their last digit?"
+    },
+    {
+        "text": "What is the Least Common Multiple (LCM) of 4 and 6?",
+        "type": "number",
+        "answer": "12",
+        "errorDescription": "The student is having trouble finding the LCM. They might be confusing it with the Greatest Common Factor (GCF).",
+        "hint": "Let's list the multiples of both numbers and find the smallest one they have in common.\nMultiples of 4: 4, 8, 12, 16, 20, 24...\nMultiples of 6: 6, 12, 18, 24...\nWhat is the smallest number that appears in both lists?"
+    },
+    {
+        "text": "What is the Greatest Common Factor (GCF) of 12 and 18?",
+        "type": "number",
+        "answer": "6",
+        "errorDescription": "The student is struggling to find the GCF.",
+        "hint": "Let's list all the factors (numbers that divide evenly) for both 12 and 18.\nFactors of 12: 1, 2, 3, 4, 6, 12\nFactors of 18: 1, 2, 3, 6, 9, 18\nNow, look at both lists. What is the biggest number that you can find in both?"
+    },
+    {
+        "text": "A number is divisible by 9 if the sum of its digits is divisible by 9. Is the number 2,349 divisible by 9?",
+        "type": "multiple-choice",
+        "options": ["Yes", "No"],
+        "answer": "Yes",
+        "errorDescription": "The student needs to apply the divisibility rule for 9.",
+        "hint": "Let's use the rule! Add up the digits of the number: 2 + 3 + 4 + 9. What is the sum? Is that sum divisible by 9?"
+    },
+    {
+        "text": "Which of these numbers is a multiple of 8?",
+        "type": "multiple-choice",
+        "options": ["18", "28", "38", "48"],
+        "answer": "48",
+        "errorDescription": "The student needs to identify a multiple of 8.",
+        "hint": "A multiple of 8 is a number you get when you multiply 8 by another whole number (i.e., it's in the 8 times table). Let's check: 8x1=8, 8x2=16, 8x3=24... Keep going until you find one of the options."
     }
   ]
   

@@ -1,3 +1,4 @@
+
 [
     {
       "text": "If x + 5 = 12, what is x?",
@@ -14,6 +15,66 @@
       "answer": "7",
       "errorDescription": "The student seems to be having trouble with division to solve for a variable. They might be trying to subtract instead.",
       "hint": "Let's decode '3y'. In algebra, when a number and a letter are right next to each other, it means they are multiplied. So, this equation is '3 times y equals 21'.\n\nTo find 'y', we need to get it by itself. What's the opposite operation of multiplying by 3? Let's do that to both sides of the equation to find our answer!"
+    },
+    {
+        "text": "Find the value of 'a' in the equation a - 8 = 10.",
+        "type": "number",
+        "answer": "18",
+        "errorDescription": "The student needs practice with solving subtraction equations.",
+        "hint": "To find the value of 'a', we need to get it alone on one side of the equation. Right now, 8 is being subtracted from it. What is the opposite of subtracting 8? Do that to both sides of the equation."
+    },
+    {
+        "text": "If p / 4 = 5, what is p?",
+        "type": "number",
+        "answer": "20",
+        "errorDescription": "The student is struggling with division in equations.",
+        "hint": "The equation means 'p divided by 4 equals 5'. To solve for 'p', you need to do the inverse operation of division. What is the opposite of dividing by 4? Apply that operation to both sides."
+    },
+    {
+        "text": "What is the first step to solve the equation 2x + 3 = 11?",
+        "type": "multiple-choice",
+        "options": ["Add 3 to both sides", "Subtract 3 from both sides", "Divide both sides by 2", "Multiply both sides by 2"],
+        "answer": "Subtract 3 from both sides",
+        "errorDescription": "The student is unsure about the correct order of operations for solving a two-step equation.",
+        "hint": "When solving two-step equations, you generally want to undo the addition or subtraction first, before dealing with multiplication or division. The goal is to isolate the term with the variable (the '2x' part)."
+    },
+    {
+        "text": "Solve for x: 2x + 3 = 11",
+        "type": "number",
+        "answer": "4",
+        "errorDescription": "The student needs help with solving a two-step equation.",
+        "hint": "This is a two-step equation. First, get the term with 'x' by itself by subtracting 3 from both sides. That will give you a new, simpler equation. Then, solve for 'x' by doing the opposite of what's being done to it."
+    },
+    {
+        "text": "An expression like 'x + 5' is different from an equation. What does an equation always have that an expression does not?",
+        "type": "multiple-choice",
+        "options": ["A variable (like x)", "A number", "An equals sign (=)", "An operation (+, -, etc.)"],
+        "answer": "An equals sign (=)",
+        "errorDescription": "The student needs to understand the fundamental difference between an expression and an equation.",
+        "hint": "An 'expression' is like a mathematical phrase (e.g., 'a number plus 5'). An 'equation' is like a full mathematical sentence that says one phrase is equal to another. What symbol makes it a full sentence?"
+    },
+    {
+        "text": "Priya had some marbles. She gave 7 away and now has 15 left. If 'm' is the number of marbles she started with, which equation represents this situation?",
+        "type": "multiple-choice",
+        "options": ["m + 7 = 15", "m - 7 = 15", "7 - m = 15", "15 - 7 = m"],
+        "answer": "m - 7 = 15",
+        "errorDescription": "The student is having trouble translating a word problem into a mathematical equation.",
+        "hint": "Think about what happened. Priya started with 'm' marbles. The action was 'giving 7 away', which is subtraction. The result is '15 left'. So, the starting amount minus the amount given away equals the amount left."
+    },
+    {
+        "text": "Solve the problem from the previous question: If Priya's situation is represented by m - 7 = 15, how many marbles did she start with?",
+        "type": "number",
+        "answer": "22",
+        "errorDescription": "The student needs to solve the equation they identified.",
+        "hint": "You have the equation m - 7 = 15. To find 'm', you need to get it by itself. What is the opposite of subtracting 7? Do this to both sides to find the original number of marbles."
+    },
+    {
+        "text": "Which value of 'k' makes the equation 5k = 30 true?",
+        "type": "multiple-choice",
+        "options": ["5", "6", "25", "35"],
+        "answer": "6",
+        "errorDescription": "The student needs practice with substitution or solving simple multiplication equations.",
+        "hint": "The equation 5k = 30 means '5 times k equals 30'. You can either think '5 times what number gives me 30?' or you can solve for 'k' by dividing both sides of the equation by 5."
     }
   ]
   

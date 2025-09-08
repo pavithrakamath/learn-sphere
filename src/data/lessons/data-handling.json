@@ -59,5 +59,75 @@
       "answer": "210",
       "errorDescription": "The student needs to add up the values from all the bars.",
       "hint": "The question asks for the 'total' number of fruits. 'Total' is a keyword that tells us we need to add things together. You need to find the value for each fruit and then add them all up: 45 + 60 + 30 + 50 + 25. What do you get?"
+    },
+    {
+      "type": "chart",
+      "component": "BarChart",
+      "text": "The bar chart shows the number of fruits sold. How many Oranges were sold?",
+      "data": [
+        { "name": "Apple", "value": 45 },
+        { "name": "Banana", "value": 60 },
+        { "name": "Orange", "value": 30 },
+        { "name": "Grapes", "value": 50 },
+        { "name": "Mango", "value": 25 }
+      ],
+      "question": "How many Oranges were sold?",
+      "answer": "30",
+      "errorDescription": "The student is having trouble reading a specific value from the bar chart.",
+      "hint": "To find out how many oranges were sold, find the bar labeled 'Orange'. Follow the top of that bar across to the vertical line (the y-axis) to see what number it lines up with."
+    },
+    {
+      "type": "multiple-choice",
+      "text": "If a pictograph uses one smiley face symbol 😊 to represent 10 students, how many symbols would you need to show 40 students?",
+      "options": ["2", "3", "4", "5"],
+      "answer": "4",
+      "errorDescription": "The student needs help understanding the scale of a pictograph.",
+      "hint": "The pictograph key tells you that one symbol is worth 10 students. You need to represent 40 students. How many groups of 10 are there in 40? You can find this by dividing 40 by 10."
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In the same pictograph where 😊 = 10 students, what would a half smiley face represent?",
+      "options": ["2 students", "5 students", "10 students", "20 students"],
+      "answer": "5 students",
+      "errorDescription": "The student is struggling to interpret a partial symbol in a pictograph.",
+      "hint": "A whole smiley face represents 10 students. The question asks about a half smiley face. What is half of 10?"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is the primary purpose of using tally marks when collecting data?",
+      "options": ["To make the data look artistic", "To quickly count and keep track of frequencies", "To practice drawing lines", "To create a secret code"],
+      "answer": "To quickly count and keep track of frequencies",
+      "errorDescription": "The student does not understand the function of tally marks.",
+      "hint": "Think about counting a large number of things, like votes in a class election. It's easy to lose your place. Tally marks, especially the method of grouping in fives (||||), provide a simple and fast way to keep a running total."
+    },
+    {
+      "type": "number",
+      "text": "Using the fruit data, what is the difference in sales between the most sold fruit and the least sold fruit?",
+      "data": [
+        { "name": "Apple", "value": 45 },
+        { "name": "Banana", "value": 60 },
+        { "name": "Orange", "value": 30 },
+        { "name": "Grapes", "value": 50 },
+        { "name": "Mango", "value": 25 }
+      ],
+      "answer": "35",
+      "errorDescription": "The student needs to perform a multi-step data interpretation: find the max, find the min, and then subtract.",
+      "hint": "This is a three-step problem. First, find the most sold fruit and its value. Second, find the least sold fruit and its value. Third, find the difference between these two values by subtracting the smaller number from the larger number."
+    },
+    {
+      "type": "chart",
+      "component": "BarChart",
+      "text": "Which two fruits, when combined, have the same number of sales as Bananas?",
+       "data": [
+        { "name": "Apple", "value": 45 },
+        { "name": "Banana", "value": 60 },
+        { "name": "Orange", "value": 30 },
+        { "name": "Grapes", "value": 50 },
+        { "name": "Mango", "value": 25 }
+      ],
+      "question": "Which two fruits, when their sales are added together, equal the sales of Bananas?",
+      "answer": "Orange and Grapes",
+      "errorDescription": "The student is having trouble combining data points to match a target value.",
+      "hint": "First, look at the sales for Bananas. The bar is at 60. Now, you need to find two other fruits whose sales add up to 60. Try adding the sales of different pairs of fruits together until you find the one that equals 60."
     }
 ]

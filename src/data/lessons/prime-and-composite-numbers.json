@@ -47,6 +47,45 @@
       "answer": "Neither prime nor composite",
       "errorDescription": "The student needs to know the special status of the number 1.",
       "hint": "This is a tricky one that catches everyone! Let's think about the rules.\n- A prime number must have exactly two different factors.\n- A composite number must have more than two factors.\n\nNow let's look at 1. How many factors does it have? What are they? Does it fit either of the definitions above?"
+    },
+    {
+        "text": "Which of these numbers is a composite number?",
+        "type": "multiple-choice",
+        "options": ["2", "5", "7", "9"],
+        "answer": "9",
+        "errorDescription": "The student needs to identify a composite number from a list.",
+        "hint": "A composite number is a number that has more than two factors. Let's check the factors for each option:\n- What are the factors of 2?\n- What are the factors of 5?\n- What are the factors of 7?\n- What are the factors of 9? Does it have any factors other than 1 and 9?"
+    },
+    {
+        "text": "What are the prime factors of 12?",
+        "type": "multiple-choice",
+        "options": ["2 and 6", "2 and 3", "3 and 4", "1 and 12"],
+        "answer": "2 and 3",
+        "errorDescription": "The student is confusing factors with prime factors.",
+        "hint": "First, find all the factors of 12 (1, 2, 3, 4, 6, 12). Now, look at that list of factors. Which of those numbers are themselves prime numbers? Those are the prime factors."
+    },
+    {
+        "text": "The only even prime number is...",
+        "type": "number",
+        "answer": "2",
+        "errorDescription": "The student needs to recall this unique property of the number 2.",
+        "hint": "Think about all other even numbers (4, 6, 8, ...). What number can you always divide them by, besides 1 and themselves? Since they have this extra factor, they can't be prime. There is only one even number that doesn't have this problem."
+    },
+    {
+        "text": "Is 39 a prime number?",
+        "type": "multiple-choice",
+        "options": ["Yes", "No"],
+        "answer": "No",
+        "errorDescription": "The student needs to check for divisibility by small prime numbers like 3.",
+        "hint": "To check if 39 is prime, we can test if it's divisible by small prime numbers. Let's try 3. A quick way to check for divisibility by 3 is to add the digits: 3 + 9 = 12. Is 12 divisible by 3? If it is, then 39 is also divisible by 3 and cannot be prime."
+    },
+    {
+        "text": "Two prime numbers that have a difference of 2 (like 3 and 5) are called...",
+        "type": "multiple-choice",
+        "options": ["Double Primes", "Twin Primes", "Cousin Primes", "Paired Primes"],
+        "answer": "Twin Primes",
+        "errorDescription": "The student needs to learn the terminology for specific types of prime numbers.",
+        "hint": "This is a special name for pairs of prime numbers that are very close together. Think about what we call two siblings born at the same time. The name is similar!"
     }
   ]
   

@@ -29,6 +29,78 @@
         "height": 6,
         "calculation": "area"
       }
+    },
+    {
+        "text": "The perimeter of a square is 20 cm. What is the length of one of its sides?",
+        "type": "number",
+        "answer": "5",
+        "errorDescription": "The student is having trouble working backwards from perimeter to find the side length.",
+        "hint": "The perimeter of a square is the total length of all its four equal sides. If the total is 20 cm, how long must one side be? You'll need to divide the total perimeter by the number of sides."
+    },
+    {
+        "text": "The area of a rectangle is 30 sq cm. If its length is 6 cm, what is its width?",
+        "type": "number",
+        "answer": "5",
+        "errorDescription": "The student needs help with the formula for the area of a rectangle (Area = Length × Width) and how to solve for a missing dimension.",
+        "hint": "The formula for the area of a rectangle is Area = Length × Width. You know the area (30) and the length (6). So, 30 = 6 × (Width). What number multiplied by 6 gives you 30?"
+    },
+    {
+        "text": "A rectangular field is 10 meters long and 8 meters wide. What is its area?",
+        "type": "number",
+        "answer": "80",
+        "errorDescription": "The student needs practice applying the area formula.",
+        "hint": "This question is about area. Let's use the visualizer to see how it works.",
+        "interactiveHint": {
+          "type": "shape-visualizer",
+          "shape": "rectangle",
+          "width": 10,
+          "height": 8,
+          "calculation": "area"
+        }
+    },
+    {
+        "text": "If you walk all the way around the same rectangular field (10m long, 8m wide), what distance have you walked?",
+        "type": "number",
+        "answer": "36",
+        "errorDescription": "The student needs to calculate the perimeter for a real-world scenario.",
+        "hint": "Walking all the way around a field means you are covering its perimeter. Let's use the visualizer to calculate it.",
+        "interactiveHint": {
+          "type": "shape-visualizer",
+          "shape": "rectangle",
+          "width": 10,
+          "height": 8,
+          "calculation": "perimeter"
+        }
+    },
+    {
+        "text": "Which measurement is used to describe the amount of carpet needed to cover a floor?",
+        "type": "multiple-choice",
+        "options": ["Perimeter", "Area", "Length", "Volume"],
+        "answer": "Area",
+        "errorDescription": "The student is confusing the real-world applications of area and perimeter.",
+        "hint": "Perimeter measures the distance around something (like a fence). Area measures the amount of surface inside a shape. To cover a floor, you need to know the total surface space."
+    },
+    {
+        "text": "A square photo has an area of 25 sq cm. What is its perimeter?",
+        "type": "number",
+        "answer": "20",
+        "errorDescription": "This is a two-step problem requiring the student to find the side length from the area, and then calculate the perimeter.",
+        "hint": "This is a two-step problem. First, find the side length. If the area of a square is 25, what number multiplied by itself equals 25? Once you have the side length, you can calculate the perimeter (Side + Side + Side + Side)."
+    },
+    {
+        "text": "Which of these units could be used to measure perimeter?",
+        "type": "multiple-choice",
+        "options": ["Square meters (sq m)", "Meters (m)", "Cubic meters (cu m)", "Kilograms (kg)"],
+        "answer": "Meters (m)",
+        "errorDescription": "The student is confused about the units for length vs. area vs. volume.",
+        "hint": "Perimeter is a measure of length or distance. Area is measured in square units. Volume is measured in cubic units. Which of the options is a unit of length?"
+    },
+    {
+        "text": "A square has a side of 3 cm. What is its perimeter?",
+        "type": "number",
+        "answer": "12",
+        "errorDescription": "The student may be calculating area or needs practice with the perimeter formula for a square.",
+        "hint": "Perimeter is the distance all the way around the shape. A square has four equal sides. If one side is 3 cm, what is the total length of all four sides added together?"
     }
   ]
   
