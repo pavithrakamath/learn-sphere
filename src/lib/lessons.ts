@@ -111,6 +111,11 @@ export const lessons: LessonInfo[] = [
     description: 'Explore factors, multiples, and divisibility rules.',
   },
   {
+    slug: 'prime-and-composite-numbers',
+    title: 'Prime and Composite Numbers',
+    description: 'Learn the difference between prime and composite numbers.',
+  },
+  {
     slug: 'basic-geometrical-ideas',
     title: 'Basic Geometrical Ideas',
     description: 'Understand points, lines, curves, and angles.',
@@ -141,8 +146,8 @@ export const lessons: LessonInfo[] = [
     description: 'Learn to organize and interpret data.',
   },
   {
-    slug: 'mensuration',
-    title: 'Mensuration',
+    slug: 'perimeter-and-area',
+    title: 'Perimeter and Area',
     description: 'Calculate the perimeter and area of shapes.',
   },
   {
@@ -179,7 +184,7 @@ const icons: Record<string, LucideIcon> = {
   'playing-with-numbers': Play,
   'data-handling': Presentation,
   'prime-and-composite-numbers': Gem,
-  mensuration: Ruler,
+  'perimeter-and-area': Ruler,
   'playing-with-constructions': Construction,
   symmetry: FlipHorizontal,
   'the-other-side-of-zero': Binary,
