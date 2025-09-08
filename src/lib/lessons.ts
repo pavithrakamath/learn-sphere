@@ -112,8 +112,13 @@ export const lessons: LessonInfo[] = [
   },
   {
     slug: 'prime-and-composite-numbers',
-    title: 'Prime and Composite Numbers',
+    title: 'Prime & Composite Numbers',
     description: 'Learn the difference between prime and composite numbers.',
+  },
+   {
+    slug: 'patterns-in-mathematics',
+    title: 'Patterns in Mathematics',
+    description: 'Recognize and create patterns in numbers and shapes.',
   },
   {
     slug: 'basic-geometrical-ideas',
