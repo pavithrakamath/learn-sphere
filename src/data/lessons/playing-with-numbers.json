@@ -9,7 +9,14 @@
       "hint": "There's a neat trick for checking divisibility by 3, so you don't have to do long division! It works for any number.\n\nStep 1: Add the digits of the number together. What is 7 + 9?\nStep 2: Look at the sum. Is that new number divisible by 3? (Hint: is it in the 3 times table? 3, 6, 9, 12, 15, 18...)\n\nIf the sum of the digits is divisible by 3, the original number is too. If not, then it isn't."
     },
     {
-      "text": "What are the factors of 12?",
+      "text": "In the 'Idli-Vada' game, 'idli' is said for multiples of 3, and 'vada' is said for multiples of 5. What is the first number where a player should say 'idli-vada'?",
+      "type": "number",
+      "answer": "15",
+      "errorDescription": "The student needs to understand the concept of a common multiple. 'Idli-vada' is said for a number that is a multiple of BOTH 3 and 5.",
+      "hint": "This is a great question! 'Idli-vada' is for numbers that are special. They have to be in the 3-times table AND the 5-times table.\n\nMultiples of 3 are: 3, 6, 9, 12, 15, 18...\nMultiples of 5 are: 5, 10, 15, 20, 25...\n\nWhat's the very first number you see that appears in BOTH lists? This is called the 'Least Common Multiple' or LCM."
+    },
+    {
+      "text": "What are all the factors of 12? (These are the jump sizes that will land on treasure placed at 12 in the 'Jump Jackpot' game).",
       "type": "multiple-choice",
       "answer": "1, 2, 3, 4, 6, 12",
       "options": [

@@ -13,6 +13,14 @@
       }
     },
     {
+      "text": "In the 'Jump Jackpot' game, a jump size of 2 can reach treasure at 14 and 36. But a jump size of 7 only reaches 14. Pairs of numbers that have no common factors other than 1 are called co-prime. Which of these pairs is co-prime?",
+      "type": "multiple-choice",
+      "options": ["12 and 26", "4 and 9", "15 and 39"],
+      "answer": "4 and 9",
+      "errorDescription": "The student needs to understand the concept of co-prime numbers. They should check each pair for common factors other than 1.",
+      "hint": "Let's be treasure hunters! A pair is 'safe' (co-prime) if the only jump size that can reach both is 1. We need to find the pair that has no other common factor.\n\n- **12 and 26:** Are they both even? If so, they share a common factor...\n- **4 and 9:** What are the factors of 4? What are the factors of 9? Do they share any besides 1?\n- **15 and 39:** Let's check for divisibility by 3. What is 1+5? What is 3+9? Are both sums divisible by 3? If so, they share a common factor..."
+    },
+    {
       "text": "Which of these is a prime number?",
       "type": "multiple-choice",
       "options": ["9", "10", "11", "12"],
