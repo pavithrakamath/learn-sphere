@@ -19,6 +19,8 @@ import {
   Puzzle,
   Ruler,
 } from 'lucide-react';
+import fs from 'fs/promises';
+import path from 'path';
 
 export type InteractiveHint =
   | {
@@ -98,85 +100,6 @@ export interface Lesson {
   questions: Question[];
 }
 
-interface LessonInfo {
-  slug: string;
-  title: string;
-  description: string;
-}
-
-export const lessons: LessonInfo[] = [
-  {
-    slug: 'playing-with-numbers',
-    title: 'Playing with Numbers',
-    description: 'Explore factors, multiples, and divisibility rules.',
-  },
-  {
-    slug: 'prime-and-composite-numbers',
-    title: 'Prime & Composite Numbers',
-    description: 'Learn the difference between prime and composite numbers.',
-  },
-   {
-    slug: 'patterns-in-mathematics',
-    title: 'Patterns in Mathematics',
-    description: 'Recognize and create patterns in numbers and shapes.',
-  },
-  {
-    slug: 'basic-geometrical-ideas',
-    title: 'Basic Geometrical Ideas',
-    description: 'Understand points, lines, curves, and angles.',
-  },
-   {
-    slug: 'understanding-elementary-shapes',
-    title: 'Understanding Elementary Shapes',
-    description: 'Learn about different angles and triangles.',
-  },
-  {
-    slug: 'the-other-side-of-zero',
-    title: 'Integers',
-    description: 'Get to know integers and their operations.',
-  },
-  {
-    slug: 'fractions',
-    title: 'Fractions',
-    description: 'Master adding, subtracting, and comparing fractions.',
-  },
-    {
-    slug: 'decimals',
-    title: 'Decimals',
-    description: 'Understand decimal places and operations.',
-  },
-  {
-    slug: 'data-handling',
-    title: 'Data Handling',
-    description: 'Learn to organize and interpret data.',
-  },
-  {
-    slug: 'perimeter-and-area',
-    title: 'Perimeter and Area',
-    description: 'Calculate the perimeter and area of shapes.',
-  },
-  {
-    slug: 'equations',
-    title: 'Algebra',
-    description: 'Learn to solve simple algebraic equations.',
-  },
-  {
-    slug: 'ratios',
-    title: 'Ratio and Proportion',
-    description: 'Explore the relationship between different quantities.',
-  },
-  {
-    slug: 'symmetry',
-    title: 'Symmetry',
-    description: 'Identify lines of symmetry in different figures.',
-  },
-   {
-    slug: 'playing-with-constructions',
-    title: 'Practical Geometry',
-    description: 'Use tools to construct geometric shapes.',
-  },
-];
-
 const icons: Record<string, LucideIcon> = {
   equations: Calculator,
   fractions: DivideCircle,
@@ -201,22 +124,48 @@ export function getIconForLesson(slug: string): LucideIcon {
   return icons[slug] || Calculator;
 }
 
-export async function getLessonBySlug(slug: string): Promise<Lesson | undefined> {
-  const lessonInfo = lessons.find((l) => l.slug === slug);
-  if (!lessonInfo) return undefined;
+const lessonsDirectory = path.join(process.cwd(), 'src/data/lessons');
 
+export async function getAllLessons(): Promise<Omit<Lesson, 'questions'>[]> {
   try {
-    const { default: questions } = await import(`@/data/lessons/${slug}.json`);
+    const filenames = await fs.readdir(lessonsDirectory);
+    const lessonFiles = filenames.filter((filename) => filename.endsWith('.json'));
+
+    const lessons = await Promise.all(
+      lessonFiles.map(async (filename) => {
+        const filePath = path.join(lessonsDirectory, filename);
+        const fileContents = await fs.readFile(filePath, 'utf8');
+        const data = JSON.parse(fileContents);
+        const slug = filename.replace(/\.json$/, '');
+        return {
+          slug,
+          title: data.title,
+          description: data.description,
+        };
+      })
+    );
+
+    return lessons;
+  } catch (error) {
+    console.error('Error reading lessons directory:', error);
+    return [];
+  }
+}
+
+
+export async function getLessonBySlug(slug: string): Promise<Lesson | undefined> {
+  const filePath = path.join(lessonsDirectory, `${slug}.json`);
+  try {
+    const fileContents = await fs.readFile(filePath, 'utf8');
+    const data = JSON.parse(fileContents);
     return {
-      ...lessonInfo,
-      questions: questions as Question[],
+      slug,
+      title: data.title,
+      description: data.description,
+      questions: data.questions as Question[],
     };
   } catch (e) {
     console.error(`Could not load lesson data for slug: ${slug}`, e);
-    // Return lesson with empty questions if JSON is missing
-    return {
-      ...lessonInfo,
-      questions: [],
-    };
+    return undefined;
   }
 }

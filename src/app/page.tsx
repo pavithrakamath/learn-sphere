@@ -1,8 +1,9 @@
 import { Header } from '@/components/Header';
 import { LessonCard } from '@/components/LessonCard';
-import { lessons } from '@/lib/lessons';
+import { getAllLessons } from '@/lib/lessons';
 
-export default function Home() {
+export default async function Home() {
+  const lessons = await getAllLessons();
   return (
     <div className="flex min-h-screen w-full flex-col">
       <Header />

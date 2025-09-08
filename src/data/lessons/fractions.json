@@ -1,101 +1,104 @@
 
-[
-    {
-      "text": "What is 1/2 + 1/4?",
-      "type": "multiple-choice",
-      "options": ["2/6", "1/6", "3/4", "2/4"],
-      "answer": "3/4",
-      "errorDescription": "The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.",
-      "hint": "Let's visualize this problem to understand it better.",
-      "interactiveHint": {
-        "type": "fraction-visualizer",
-        "fraction1": { "numerator": 1, "denominator": 2 },
-        "fraction2": { "numerator": 1, "denominator": 4 },
-        "operation": "add"
-      }
-    },
-    {
-      "text": "Which fraction is larger: 2/3 or 3/5?",
-      "type": "multiple-choice",
-      "options": ["2/3", "3/5", "They are equal"],
-      "answer": "2/3",
-      "errorDescription": "The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.",
-      "hint": "It's tough to compare fractions just by looking at them when their denominators (the bottom numbers) are different. To compare them, we need to make their denominators the same. This is called finding a 'common denominator'.\n\nHere's the cool part: a common denominator is just a 'common multiple' of the two bottom numbers. A common multiple is a number that both numbers can divide into evenly.\n\nLet's find a common multiple for 3 and 5. An easy way is to just multiply them: 3 × 5 = 15. So, 15 is a common denominator!\n\nNow, convert both fractions to have 15 on the bottom, and the bigger one will be easy to spot!"
-    },
-    {
-      "text": "What is 5/6 - 1/3?",
-      "type": "multiple-choice",
-      "options": ["4/3", "4/6", "1/2", "3/6"],
-      "answer": ["1/2", "3/6"],
-      "errorDescription": "The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.",
-      "hint": "Let's see what this looks like visually.",
-      "interactiveHint": {
-        "type": "fraction-visualizer",
-        "fraction1": { "numerator": 5, "denominator": 6 },
-        "fraction2": { "numerator": 1, "denominator": 3 },
-        "operation": "subtract"
-      }
-    },
-    {
-        "text": "Which of these fractions is equivalent to 1/2?",
-        "type": "multiple-choice",
-        "options": ["2/3", "3/5", "4/8", "5/9"],
-        "answer": "4/8",
-        "errorDescription": "The student needs to understand the concept of equivalent fractions.",
-        "hint": "Equivalent fractions represent the same amount, just with different numbers. To find a fraction equivalent to 1/2, you need to multiply both the numerator (top number) and the denominator (bottom number) by the same number. For example, 1/2 is the same as (1×2)/(2×2) = 2/4. Check the options to see which one follows this rule."
-    },
-    {
-        "text": "What is 3/8 + 4/8?",
-        "type": "multiple-choice",
-        "options": ["7/16", "7/8", "1/8", "12/64"],
-        "answer": "7/8",
-        "errorDescription": "The student is adding the denominators as well as the numerators.",
-        "hint": "When adding fractions that have the same denominator (the bottom number), the process is simple! You just add the numerators (the top numbers) together, and the denominator stays the same. Think of it like adding 3 apples and 4 apples - you get 7 apples. Here you are adding 3 eighths and 4 eighths."
-    },
-    {
-        "text": "What is the improper fraction for the mixed number 2 1/3?",
-        "type": "multiple-choice",
-        "options": ["3/3", "6/3", "7/3", "2/3"],
-        "answer": "7/3",
-        "errorDescription": "The student needs help converting a mixed number to an improper fraction.",
-        "hint": "To convert a mixed number to an improper fraction, follow these two steps:\n1. Multiply the whole number by the denominator: 2 × 3 = 6.\n2. Add the result to the numerator: 6 + 1 = 7.\nThis new number is your new numerator, and the denominator stays the same."
-    },
-    {
-        "text": "What is the mixed number for the improper fraction 11/4?",
-        "type": "multiple-choice",
-        "options": ["2 3/4", "3 1/4", "4 1/4", "11 1/4"],
-        "answer": "2 3/4",
-        "errorDescription": "The student is struggling to convert an improper fraction to a mixed number.",
-        "hint": "An improper fraction is just a division problem in disguise. Divide the numerator by the denominator (11 ÷ 4). The result of the division is your whole number. The remainder becomes the new numerator, and the denominator stays the same. How many times does 4 go into 11?"
-    },
-    {
-        "text": "Anjali ate 1/3 of a pizza and Ben ate 1/3 of the same pizza. What fraction of the pizza did they eat altogether?",
-        "type": "multiple-choice",
-        "options": ["1/6", "2/6", "2/3", "1/9"],
-        "answer": "2/3",
-        "errorDescription": "The student needs to apply fraction addition to a real-world scenario.",
-        "hint": "This is a simple addition problem. You need to add the fraction Anjali ate to the fraction Ben ate. Since the denominators are the same, you just add the numerators. What is 1/3 + 1/3?"
-    },
-    {
-        "text": "What is 2/3 of 12?",
-        "type": "number",
-        "answer": "8",
-        "errorDescription": "The student does not understand how to find a fraction of a whole number.",
-        "hint": "Finding a fraction 'of' a number means you need to do two things:\n1. Divide the whole number by the denominator: 12 ÷ 3 = ?\n2. Multiply the result by the numerator. What is your answer from step 1, multiplied by 2?"
-    },
-    {
-        "text": "What is 1/2 - 1/8?",
-        "type": "multiple-choice",
-        "options": ["1/6", "0/6", "3/8", "1/4"],
-        "answer": "3/8",
-        "errorDescription": "The student needs more practice with subtracting fractions with unlike denominators.",
-        "hint": "Let's work this out visually. You can't subtract eighths from halves directly.",
-        "interactiveHint": {
-          "type": "fraction-visualizer",
-          "fraction1": { "numerator": 1, "denominator": 2 },
-          "fraction2": { "numerator": 1, "denominator": 8 },
-          "operation": "subtract"
+{
+    "title": "Fractions",
+    "description": "Master adding, subtracting, and comparing fractions.",
+    "questions": [
+        {
+          "text": "What is 1/2 + 1/4?",
+          "type": "multiple-choice",
+          "options": ["2/6", "1/6", "3/4", "2/4"],
+          "answer": "3/4",
+          "errorDescription": "The student struggled to add fractions with unlike denominators. They might need a reminder on finding a common denominator.",
+          "hint": "To add fractions, they must have a 'common denominator'. This means the bottom number of each fraction needs to be the same. We can turn 1/2 into an equivalent fraction with a denominator of 4. How do we do that? By multiplying both the top and bottom by 2! So, 1/2 becomes 2/4. Now, what is 2/4 + 1/4?",
+          "interactiveHint": {
+            "type": "fraction-visualizer",
+            "fraction1": { "numerator": 1, "denominator": 2 },
+            "fraction2": { "numerator": 1, "denominator": 4 },
+            "operation": "add"
+          }
+        },
+        {
+          "text": "Which fraction is larger: 2/3 or 3/5?",
+          "type": "multiple-choice",
+          "options": ["2/3", "3/5", "They are equal"],
+          "answer": "2/3",
+          "errorDescription": "The student had trouble comparing fractions. A visual method or finding a common denominator would be helpful.",
+          "hint": "It's tough to compare fractions just by looking at them when their denominators (the bottom numbers) are different. To compare them, we need to make their denominators the same. A 'common multiple' of 3 and 5 is 15. Let's convert both fractions to have 15 as the denominator.\n\nTo get from 3 to 15, we multiply by 5. So we do the same to the top: 2 x 5 = 10. So 2/3 becomes 10/15.\nTo get from 5 to 15, we multiply by 3. So we do the same to the top: 3 x 3 = 9. So 3/5 becomes 9/15.\n\nNow, which is bigger: 10/15 or 9/15?"
+        },
+        {
+          "text": "What is 5/6 - 1/3?",
+          "type": "multiple-choice",
+          "options": ["4/3", "4/6", "1/2", "3/6"],
+          "answer": ["1/2", "3/6"],
+          "errorDescription": "The student needs practice subtracting fractions with different denominators. Remind them to find a common denominator first.",
+          "hint": "Let's see what this looks like visually. You can't subtract thirds from sixths directly!",
+          "interactiveHint": {
+            "type": "fraction-visualizer",
+            "fraction1": { "numerator": 5, "denominator": 6 },
+            "fraction2": { "numerator": 1, "denominator": 3 },
+            "operation": "subtract"
+          }
+        },
+        {
+            "text": "Which of these fractions is equivalent to 1/2?",
+            "type": "multiple-choice",
+            "options": ["2/3", "3/5", "4/8", "5/9"],
+            "answer": "4/8",
+            "errorDescription": "The student needs to understand the concept of equivalent fractions.",
+            "hint": "Equivalent fractions represent the same amount, just with different numbers. To find a fraction equivalent to 1/2, you need to multiply both the numerator (top number) and the denominator (bottom number) by the same number. For example, 1/2 is the same as (1×2)/(2×2) = 2/4. Check the options to see which one follows this rule."
+        },
+        {
+            "text": "What is 3/8 + 4/8?",
+            "type": "multiple-choice",
+            "options": ["7/16", "7/8", "1/8", "12/64"],
+            "answer": "7/8",
+            "errorDescription": "The student is adding the denominators as well as the numerators.",
+            "hint": "When adding fractions that have the same denominator (the bottom number), the process is simple! You just add the numerators (the top numbers) together, and the denominator stays the same. Think of it like adding 3 apples and 4 apples - you get 7 apples. Here you are adding 3 eighths and 4 eighths."
+        },
+        {
+            "text": "What is the improper fraction for the mixed number 2 1/3?",
+            "type": "multiple-choice",
+            "options": ["3/3", "6/3", "7/3", "2/3"],
+            "answer": "7/3",
+            "errorDescription": "The student needs help converting a mixed number to an improper fraction.",
+            "hint": "To convert a mixed number to an improper fraction, follow these two steps:\n1. Multiply the whole number by the denominator: 2 × 3 = 6.\n2. Add the result to the numerator: 6 + 1 = 7.\nThis new number is your new numerator, and the denominator stays the same."
+        },
+        {
+            "text": "What is the mixed number for the improper fraction 11/4?",
+            "type": "multiple-choice",
+            "options": ["2 3/4", "3 1/4", "4 1/4", "11 1/4"],
+            "answer": "2 3/4",
+            "errorDescription": "The student is struggling to convert an improper fraction to a mixed number.",
+            "hint": "An improper fraction is just a division problem in disguise. Divide the numerator by the denominator (11 ÷ 4). The result of the division is your whole number. The remainder becomes the new numerator, and the denominator stays the same. How many times does 4 go into 11?"
+        },
+        {
+            "text": "Anjali ate 1/3 of a pizza and Ben ate 1/3 of the same pizza. What fraction of the pizza did they eat altogether?",
+            "type": "multiple-choice",
+            "options": ["1/6", "2/6", "2/3", "1/9"],
+            "answer": "2/3",
+            "errorDescription": "The student needs to apply fraction addition to a real-world scenario.",
+            "hint": "This is a simple addition problem. You need to add the fraction Anjali ate to the fraction Ben ate. Since the denominators are the same, you just add the numerators. What is 1/3 + 1/3?"
+        },
+        {
+            "text": "What is 2/3 of 12?",
+            "type": "number",
+            "answer": "8",
+            "errorDescription": "The student does not understand how to find a fraction of a whole number.",
+            "hint": "Finding a fraction 'of' a number means you need to do two things:\n1. Divide the whole number by the denominator: 12 ÷ 3 = ?\n2. Multiply the result by the numerator. What is your answer from step 1, multiplied by 2?"
+        },
+        {
+            "text": "What is 1/2 - 1/8?",
+            "type": "multiple-choice",
+            "options": ["1/6", "0/6", "3/8", "1/4"],
+            "answer": "3/8",
+            "errorDescription": "The student needs more practice with subtracting fractions with unlike denominators.",
+            "hint": "Let's work this out visually. You can't subtract eighths from halves directly.",
+            "interactiveHint": {
+              "type": "fraction-visualizer",
+              "fraction1": { "numerator": 1, "denominator": 2 },
+              "fraction2": { "numerator": 1, "denominator": 8 },
+              "operation": "subtract"
+            }
         }
-    }
-  ]
-  
+    ]
+}

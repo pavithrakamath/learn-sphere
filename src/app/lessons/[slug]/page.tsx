@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { getLessonBySlug, getIconForLesson } from '@/lib/lessons';
+import { getLessonBySlug, getIconForLesson, getAllLessons } from '@/lib/lessons';
 import { Header } from '@/components/Header';
 import { LessonView } from './LessonView';
 
@@ -44,7 +44,7 @@ export default async function LessonPage({ params }: LessonPageProps) {
 }
 
 export async function generateStaticParams() {
-    const { lessons } = await import('@/lib/lessons');
+    const lessons = await getAllLessons();
     return lessons.map((lesson) => ({
       slug: lesson.slug,
     }));

@@ -1,103 +1,106 @@
 
-[
-    {
-      "text": "What is the next number in the sequence: 2, 4, 6, 8, ...?",
-      "type": "multiple-choice",
-      "options": ["9", "10", "12", "14"],
-      "answer": "10",
-      "errorDescription": "The student is having trouble identifying the simple arithmetic progression (adding 2). They may not be looking for the relationship between consecutive numbers.",
-      "hint": "You noticed there is a pattern, that is a great start! Let’s look at it together below.",
-      "interactiveHint": {
-        "type": "pattern-visualizer",
-        "sequence": [2, 4, 6, 8],
-        "operation": "add",
-        "value": 2
-      }
-    },
-    {
-      "text": "Describe the pattern: 1, 4, 9, 16, ...",
-      "type": "multiple-choice",
-      "options": [
-        "Adding 3",
-        "Multiplying by 4",
-        "Square Numbers",
-        "Doubling the number"
-      ],
-      "answer": "Square Numbers",
-      "errorDescription": "The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.",
-      "hint": "This pattern is a bit trickier than just adding or multiplying by the same number each time. Let's look at the position of each number in the sequence:\n\nThe 1st number is 1. (Think: 1 × 1 = 1)\nThe 2nd number is 4. (Think: 2 × 2 = 4)\nThe 3rd number is 9. (Think: 3 × 3 = 9)\nThe 4th number is 16. (Think: 4 × 4 = 16)\n\nWhat do you notice? Each number is its position number multiplied by itself. This special pattern has a name. Do you know what it is?"
-    },
-    {
-      "text": "Find the next number in this sequence: 20, 17, 14, 11, ...?",
-      "type": "multiple-choice",
-      "options": ["8", "9", "10", "7"],
-      "answer": "8",
-      "errorDescription": "The student is having trouble with a subtraction pattern. They need to identify the common difference.",
-      "hint": "This pattern is going down instead of up. What's the difference between each number? Let's check it out together.",
-      "interactiveHint": {
-        "type": "pattern-visualizer",
-        "sequence": [20, 17, 14, 11],
-        "operation": "subtract",
-        "value": 3
-      }
-    },
-    {
-      "text": "What is the next number in the sequence: 3, 6, 12, 24, ...?",
-      "type": "multiple-choice",
-      "options": ["30", "48", "36", "42"],
-      "answer": "48",
-      "errorDescription": "The student may not be seeing the multiplicative pattern. They might be trying to find an addition pattern instead.",
-      "hint": "Let's investigate this pattern. It seems to be growing very quickly! Adding the same number each time doesn't seem to work. What happens if you try multiplying each number to get the next one? Let's visualize it.",
-      "interactiveHint": {
-        "type": "pattern-visualizer",
-        "sequence": [3, 6, 12, 24],
-        "operation": "multiply",
-        "value": 2
-      }
-    },
-    {
-      "text": "What are the numbers in this pattern called: 1, 3, 6, 10, 15, ...?",
-      "type": "multiple-choice",
-      "options": ["Square Numbers", "Triangular Numbers", "Cube Numbers", "Even Numbers"],
-      "answer": "Triangular Numbers",
-      "errorDescription": "The student does not recognize the triangular number sequence.",
-      "hint": "This pattern is created by adding consecutive numbers (1, 1+2, 1+2+3, 1+2+3+4, etc.). If you arrange dots for each number, they form a specific shape. What shape is it?"
-    },
-    {
-      "text": "What is the missing number in the sequence: 5, 10, ___, 20, 25?",
-      "type": "number",
-      "answer": "15",
-      "errorDescription": "The student needs to identify a simple 'add 5' pattern.",
-      "hint": "Look at the numbers on either side of the blank space. The pattern is counting up by a fixed amount each time. What number is halfway between 10 and 20 in this sequence?"
-    },
-    {
-      "text": "What is the next number in the Powers of 2 sequence: 1, 2, 4, 8, 16, ...?",
-      "type": "number",
-      "answer": "32",
-      "errorDescription": "The student is struggling to identify a geometric progression (multiplying by 2).",
-      "hint": "Each number in this sequence is found by multiplying the previous number by 2. What is 16 multiplied by 2?"
-    },
-    {
-      "text": "What is the next number in the sequence of perfect squares: 1, 4, 9, 16, 25, ...?",
-      "type": "number",
-      "answer": "36",
-      "errorDescription": "The student needs to identify the next square number.",
-      "hint": "This sequence is made by multiplying a number by itself: 1x1, 2x2, 3x3, 4x4, 5x5. What is the next multiplication in this pattern?"
-    },
-    {
-      "text": "Find the next number in this sequence: 1, 1, 2, 3, 5, 8, ...?",
-      "type": "number",
-      "answer": "13",
-      "errorDescription": "The student does not recognize the Fibonacci (or Virahānka) sequence.",
-      "hint": "This is a famous sequence! To get the next number, you add the two previous numbers together. For example, 2+3=5, and 3+5=8. What is the next number after 8?"
-    },
-    {
-      "text": "Describe the rule for this pattern: 100, 90, 80, 70, ...",
-      "type": "multiple-choice",
-      "options": ["Adding 10", "Subtracting 10", "Dividing by 10", "Multiplying by 10"],
-      "answer": "Subtracting 10",
-      "errorDescription": "The student needs to identify the rule for a simple subtraction sequence.",
-      "hint": "Look at how the numbers are changing. Are they getting bigger or smaller? By how much each time? This will tell you the rule."
-    }
-  ]
-  
+{
+    "title": "Patterns in Mathematics",
+    "description": "Recognize and create patterns in numbers and shapes.",
+    "questions": [
+        {
+          "text": "What is the next number in the sequence: 2, 4, 6, 8, ...?",
+          "type": "multiple-choice",
+          "options": ["9", "10", "12", "14"],
+          "answer": "10",
+          "errorDescription": "The student is having trouble identifying the simple arithmetic progression (adding 2). They may not be looking for the relationship between consecutive numbers.",
+          "hint": "You noticed there is a pattern, that is a great start! Let’s look at it together below.",
+          "interactiveHint": {
+            "type": "pattern-visualizer",
+            "sequence": [2, 4, 6, 8],
+            "operation": "add",
+            "value": 2
+          }
+        },
+        {
+          "text": "Describe the pattern: 1, 4, 9, 16, ...",
+          "type": "multiple-choice",
+          "options": [
+            "Adding 3",
+            "Multiplying by 4",
+            "Square Numbers",
+            "Doubling the number"
+          ],
+          "answer": "Square Numbers",
+          "errorDescription": "The student may not recognize the pattern of perfect squares. Prompt them to think about multiplying a number by itself.",
+          "hint": "This pattern is a bit trickier than just adding or multiplying by the same number each time. Let's look at the position of each number in the sequence:\n\nThe 1st number is 1. (Think: 1 × 1 = 1)\nThe 2nd number is 4. (Think: 2 × 2 = 4)\nThe 3rd number is 9. (Think: 3 × 3 = 9)\nThe 4th number is 16. (Think: 4 × 4 = 16)\n\nWhat do you notice? Each number is its position number multiplied by itself. This special pattern has a name. Do you know what it is?"
+        },
+        {
+          "text": "Find the next number in this sequence: 20, 17, 14, 11, ...?",
+          "type": "multiple-choice",
+          "options": ["8", "9", "10", "7"],
+          "answer": "8",
+          "errorDescription": "The student is having trouble with a subtraction pattern. They need to identify the common difference.",
+          "hint": "This pattern is going down instead of up. What's the difference between each number? Let's check it out together.",
+          "interactiveHint": {
+            "type": "pattern-visualizer",
+            "sequence": [20, 17, 14, 11],
+            "operation": "subtract",
+            "value": 3
+          }
+        },
+        {
+          "text": "What is the next number in the sequence: 3, 6, 12, 24, ...?",
+          "type": "multiple-choice",
+          "options": ["30", "48", "36", "42"],
+          "answer": "48",
+          "errorDescription": "The student may not be seeing the multiplicative pattern. They might be trying to find an addition pattern instead.",
+          "hint": "Let's investigate this pattern. It seems to be growing very quickly! Adding the same number each time doesn't seem to work. What happens if you try multiplying each number to get the next one? Let's visualize it.",
+          "interactiveHint": {
+            "type": "pattern-visualizer",
+            "sequence": [3, 6, 12, 24],
+            "operation": "multiply",
+            "value": 2
+          }
+        },
+        {
+          "text": "What are the numbers in this pattern called: 1, 3, 6, 10, 15, ...?",
+          "type": "multiple-choice",
+          "options": ["Square Numbers", "Triangular Numbers", "Cube Numbers", "Even Numbers"],
+          "answer": "Triangular Numbers",
+          "errorDescription": "The student does not recognize the triangular number sequence.",
+          "hint": "This pattern is created by adding consecutive numbers (1, 1+2, 1+2+3, 1+2+3+4, etc.). If you arrange dots for each number, they form a specific shape. What shape is it?"
+        },
+        {
+          "text": "What is the missing number in the sequence: 5, 10, ___, 20, 25?",
+          "type": "number",
+          "answer": "15",
+          "errorDescription": "The student needs to identify a simple 'add 5' pattern.",
+          "hint": "Look at the numbers on either side of the blank space. The pattern is counting up by a fixed amount each time. What number is halfway between 10 and 20 in this sequence?"
+        },
+        {
+          "text": "What is the next number in the Powers of 2 sequence: 1, 2, 4, 8, 16, ...?",
+          "type": "number",
+          "answer": "32",
+          "errorDescription": "The student is struggling to identify a geometric progression (multiplying by 2).",
+          "hint": "Each number in this sequence is found by multiplying the previous number by 2. What is 16 multiplied by 2?"
+        },
+        {
+          "text": "What is the next number in the sequence of perfect squares: 1, 4, 9, 16, 25, ...?",
+          "type": "number",
+          "answer": "36",
+          "errorDescription": "The student needs to identify the next square number.",
+          "hint": "This sequence is made by multiplying a number by itself: 1x1, 2x2, 3x3, 4x4, 5x5. What is the next multiplication in this pattern?"
+        },
+        {
+          "text": "Find the next number in this sequence: 1, 1, 2, 3, 5, 8, ...?",
+          "type": "number",
+          "answer": "13",
+          "errorDescription": "The student does not recognize the Fibonacci (or Virahānka) sequence.",
+          "hint": "This is a famous sequence! To get the next number, you add the two previous numbers together. For example, 2+3=5, and 3+5=8. What is the next number after 8?"
+        },
+        {
+          "text": "Describe the rule for this pattern: 100, 90, 80, 70, ...",
+          "type": "multiple-choice",
+          "options": ["Adding 10", "Subtracting 10", "Dividing by 10", "Multiplying by 10"],
+          "answer": "Subtracting 10",
+          "errorDescription": "The student needs to identify the rule for a simple subtraction sequence.",
+          "hint": "Look at how the numbers are changing. Are they getting bigger or smaller? By how much each time? This will tell you the rule."
+        }
+    ]
+}

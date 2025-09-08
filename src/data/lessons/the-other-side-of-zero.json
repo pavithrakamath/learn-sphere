@@ -1,77 +1,80 @@
 
-[
-    {
-      "text": "What is -5 + 3?",
-      "type": "multiple-choice",
-      "options": ["-8", "-2", "2", "8"],
-      "answer": "-2",
-      "errorDescription": "The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.",
-      "hint": "Imagine a number line like a thermometer. Start at the first number, which is -5 (5 degrees below zero). The second number is a positive 3, so we need to get warmer by 3 degrees. If you go up 3 steps from -5, which number do you land on?"
-    },
-    {
-      "text": "What is 4 - (-2)?",
-      "type": "multiple-choice",
-      "options": ["-2", "2", "6", "8"],
-      "answer": "6",
-      "errorDescription": "The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.",
-      "hint": "This looks tricky, but there's a simple rule that makes it easy: subtracting a negative number is the same as adding its positive version. The two minus signs next to each other effectively turn into a plus sign. So, '4 - (-2)' is the exact same problem as '4 + 2'. What's the answer to that?"
-    },
-    {
-        "text": "What is the opposite of 7?",
-        "type": "number",
-        "answer": "-7",
-        "errorDescription": "The student needs to understand the concept of opposites or additive inverses.",
-        "hint": "The opposite of a number is the same distance from zero on the number line, but on the other side. If 7 is 7 steps to the right of zero, what number is 7 steps to the left of zero?"
-    },
-    {
-        "text": "What is -3 - 4?",
-        "type": "number",
-        "answer": "-7",
-        "errorDescription": "The student is having trouble subtracting a positive number from a negative number.",
-        "hint": "Start at -3 on the number line. Subtracting 4 means you need to move 4 steps further to the left (in the negative direction). Where do you end up?"
-    },
-    {
-        "text": "Which number is greater: -10 or -2?",
-        "type": "multiple-choice",
-        "options": ["-10", "-2", "They are equal"],
-        "answer": "-2",
-        "errorDescription": "The student is confused about comparing negative numbers.",
-        "hint": "On a number line, numbers get greater as you move to the right. Think of a thermometer: is -2 degrees warmer or colder than -10 degrees? The warmer temperature is the greater number."
-    },
-    {
-        "text": "What is (-4) × 3?",
-        "type": "number",
-        "answer": "-12",
-        "errorDescription": "The student needs practice with multiplying a negative number by a positive number.",
-        "hint": "When you multiply a negative number by a positive number, the result is always negative. So, first just multiply 4 by 3. Then, make the answer negative."
-    },
-    {
-        "text": "What is (-5) × (-3)?",
-        "type": "number",
-        "answer": "15",
-        "errorDescription": "The student is struggling with the rule for multiplying two negative numbers.",
-        "hint": "A key rule in integers is that when you multiply a negative number by another negative number, the result is positive. So, you just need to calculate 5 × 3."
-    },
-    {
-        "text": "If a diver is 15 meters below sea level, what integer represents their position?",
-        "type": "number",
-        "answer": "-15",
-        "errorDescription": "The student needs to translate a real-world scenario into a negative integer.",
-        "hint": "Think of sea level as zero. If something is 'below' sea level, we represent it with a negative number. If it were above sea level, it would be positive."
-    },
-    {
-        "text": "What is 10 + (-4)?",
-        "type": "number",
-        "answer": "6",
-        "errorDescription": "The student is having trouble adding a negative number.",
-        "hint": "Adding a negative number is the same as subtracting its positive counterpart. So, 10 + (-4) is the same problem as 10 - 4."
-    },
-    {
-        "text": "What is (-12) ÷ 3?",
-        "type": "number",
-        "answer": "-4",
-        "errorDescription": "The student needs to apply the rules of division with negative numbers.",
-        "hint": "Just like multiplication, when you divide a negative number by a positive number, the answer is always negative. So, first divide 12 by 3, and then make your answer negative."
-    }
-  ]
-  
+{
+    "title": "Integers",
+    "description": "Get to know integers and their operations.",
+    "questions": [
+        {
+          "text": "What is -5 + 3?",
+          "type": "multiple-choice",
+          "options": ["-8", "-2", "2", "8"],
+          "answer": "-2",
+          "errorDescription": "The student is struggling with adding integers. A number line can be a helpful visual tool for these operations.",
+          "hint": "Imagine a number line like a thermometer. Start at the first number, which is -5 (5 degrees below zero). The second number is a positive 3, so we need to get warmer by 3 degrees. If you go up 3 steps from -5, which number do you land on?"
+        },
+        {
+          "text": "What is 4 - (-2)?",
+          "type": "multiple-choice",
+          "options": ["-2", "2", "6", "8"],
+          "answer": "6",
+          "errorDescription": "The student is confused about subtracting a negative number. Remind them that subtracting a negative is the same as adding a positive.",
+          "hint": "This looks tricky, but there's a simple rule that makes it easy: subtracting a negative number is the same as adding its positive version. The two minus signs next to each other effectively turn into a plus sign. So, '4 - (-2)' is the exact same problem as '4 + 2'. What's the answer to that?"
+        },
+        {
+            "text": "What is the opposite of 7?",
+            "type": "number",
+            "answer": "-7",
+            "errorDescription": "The student needs to understand the concept of opposites or additive inverses.",
+            "hint": "The opposite of a number is the same distance from zero on the number line, but on the other side. If 7 is 7 steps to the right of zero, what number is 7 steps to the left of zero?"
+        },
+        {
+            "text": "What is -3 - 4?",
+            "type": "number",
+            "answer": "-7",
+            "errorDescription": "The student is having trouble subtracting a positive number from a negative number.",
+            "hint": "Start at -3 on the number line. Subtracting 4 means you need to move 4 steps further to the left (in the negative direction). Where do you end up?"
+        },
+        {
+            "text": "Which number is greater: -10 or -2?",
+            "type": "multiple-choice",
+            "options": ["-10", "-2", "They are equal"],
+            "answer": "-2",
+            "errorDescription": "The student is confused about comparing negative numbers.",
+            "hint": "On a number line, numbers get greater as you move to the right. Think of a thermometer: is -2 degrees warmer or colder than -10 degrees? The warmer temperature is the greater number."
+        },
+        {
+            "text": "What is (-4) × 3?",
+            "type": "number",
+            "answer": "-12",
+            "errorDescription": "The student needs practice with multiplying a negative number by a positive number.",
+            "hint": "When you multiply a negative number by a positive number, the result is always negative. So, first just multiply 4 by 3. Then, make the answer negative."
+        },
+        {
+            "text": "What is (-5) × (-3)?",
+            "type": "number",
+            "answer": "15",
+            "errorDescription": "The student is struggling with the rule for multiplying two negative numbers.",
+            "hint": "A key rule in integers is that when you multiply a negative number by another negative number, the result is positive. So, you just need to calculate 5 × 3."
+        },
+        {
+            "text": "If a diver is 15 meters below sea level, what integer represents their position?",
+            "type": "number",
+            "answer": "-15",
+            "errorDescription": "The student needs to translate a real-world scenario into a negative integer.",
+            "hint": "Think of sea level as zero. If something is 'below' sea level, we represent it with a negative number. If it were above sea level, it would be positive."
+        },
+        {
+            "text": "What is 10 + (-4)?",
+            "type": "number",
+            "answer": "6",
+            "errorDescription": "The student is having trouble adding a negative number.",
+            "hint": "Adding a negative number is the same as subtracting its positive counterpart. So, 10 + (-4) is the same problem as 10 - 4."
+        },
+        {
+            "text": "What is (-12) ÷ 3?",
+            "type": "number",
+            "answer": "-4",
+            "errorDescription": "The student needs to apply the rules of division with negative numbers.",
+            "hint": "Just like multiplication, when you divide a negative number by a positive number, the answer is always negative. So, first divide 12 by 3, and then make your answer negative."
+        }
+    ]
+}

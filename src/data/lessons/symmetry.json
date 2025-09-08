@@ -1,92 +1,95 @@
 
-[
-    {
-      "text": "How many lines of symmetry does a square have?",
-      "type": "multiple-choice",
-      "options": ["1", "2", "4", "8"],
-      "answer": "4",
-      "errorDescription": "The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.",
-      "hint": "A line of symmetry is an imaginary line where you can fold a shape and have both halves match up perfectly. Let's look at a visual to be sure.",
-      "interactiveHint": {
-        "type": "symmetry-visualizer",
-        "shape": "square"
-      }
-    },
-    {
-      "text": "Does the letter \"R\" have a line of symmetry?",
-      "type": "multiple-choice",
-      "options": ["Yes", "No"],
-      "answer": "No",
-      "errorDescription": "The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.",
-      "hint": "Let's visualize the letter \"R\" to check. Remember, for a line to be a line of symmetry, the shape has to be identical on both sides of the line.",
-      "interactiveHint": {
-        "type": "symmetry-visualizer",
-        "shape": "letter-r"
-      }
-    },
-    {
-      "text": "Which of these letters has a horizontal line of symmetry?",
-      "type": "multiple-choice",
-      "options": ["A", "F", "M", "E"],
-      "answer": "E",
-      "errorDescription": "The student needs to differentiate between vertical and horizontal symmetry.",
-      "hint": "A horizontal line of symmetry is a line that runs from left to right, cutting the shape into a top half and a bottom half that are mirror images of each other. Imagine drawing a horizontal line through the middle of each letter. Which one can be folded top-to-bottom so the parts match perfectly?"
-    },
-    {
-      "text": "How many lines of symmetry does a rectangle (that is not a square) have?",
-      "type": "multiple-choice",
-      "options": ["1", "2", "4", "0"],
-      "answer": "2",
-      "errorDescription": "The student is confusing the symmetry of a rectangle with a square. A rectangle only has two lines of symmetry, not four.",
-      "hint": "A rectangle is very similar to a square, but not quite the same. You can fold it in half horizontally and vertically, and the halves will match. But what about the diagonals? If you fold a rectangle diagonally, will the two halves match up perfectly? Let's think about it. The diagonals of a rectangle are not lines of symmetry."
-    },
-    {
-        "text": "Which of these shapes has rotational symmetry?",
-        "type": "multiple-choice",
-        "options": ["A scalene triangle", "The letter F", "A pinwheel", "A semi-circle"],
-        "answer": "A pinwheel",
-        "errorDescription": "The student needs help identifying rotational symmetry.",
-        "hint": "Rotational symmetry means a shape looks the same after it has been rotated by less than a full 360-degree turn. Which of the options can you turn part-way and have it look identical to how it started?"
-    },
-    {
-        "text": "What is the smallest angle of rotation that will make a regular hexagon look the same?",
-        "type": "multiple-choice",
-        "options": ["60 degrees", "90 degrees", "120 degrees", "180 degrees"],
-        "answer": "60 degrees",
-        "errorDescription": "The student needs to calculate the angle of rotational symmetry.",
-        "hint": "A full circle is 360 degrees. A regular hexagon has 6 equal sides and 6 equal angles. To find the smallest angle of rotation, divide 360 by the number of sides. What is 360 ÷ 6?"
-    },
-    {
-        "text": "How many lines of symmetry does an equilateral triangle have?",
-        "type": "multiple-choice",
-        "options": ["0", "1", "2", "3"],
-        "answer": "3",
-        "errorDescription": "The student is having trouble visualizing the lines of symmetry in an equilateral triangle.",
-        "hint": "An equilateral triangle has all sides equal and all angles equal. You can draw a line from each vertex (corner) to the midpoint of the opposite side. How many such lines can you draw?"
-    },
-    {
-        "text": "Does a circle have lines of symmetry?",
-        "type": "multiple-choice",
-        "options": ["No", "Yes, only one", "Yes, only four", "Yes, infinitely many"],
-        "answer": "Yes, infinitely many",
-        "errorDescription": "The student needs to understand the unique symmetrical properties of a circle.",
-        "hint": "A line of symmetry divides a shape into two perfect mirror halves. For a circle, any line that passes through its center is a line of symmetry. How many such lines can you draw through the center of a circle?"
-    },
-    {
-        "text": "The letter 'H' has...",
-        "type": "multiple-choice",
-        "options": ["Only horizontal symmetry", "Only vertical symmetry", "Both horizontal and vertical symmetry", "No symmetry"],
-        "answer": "Both horizontal and vertical symmetry",
-        "errorDescription": "The student needs to check for both types of line symmetry.",
-        "hint": "Try folding the letter 'H'. Can you fold it top to bottom so the halves match? Can you fold it left to right so the halves match? If you can do both, what does that mean?"
-    },
-    {
-        "text": "Which of these figures has a line of symmetry?",
-        "type": "multiple-choice",
-        "options": ["A parallelogram (that is not a rectangle)", "The letter 'J'", "A kite", "A scalene triangle"],
-        "answer": "A kite",
-        "errorDescription": "The student needs to identify symmetry in less common shapes.",
-        "hint": "Let's check each shape. A parallelogram's diagonals don't work. The letter J is not symmetrical. A scalene triangle has no equal sides. What about a kite? It has one pair of equal sides next to each other. The line that goes between them is a line of symmetry."
-    }
-  ]
-  
+{
+    "title": "Symmetry",
+    "description": "Identify lines of symmetry in different figures.",
+    "questions": [
+        {
+          "text": "How many lines of symmetry does a square have?",
+          "type": "multiple-choice",
+          "options": ["1", "2", "4", "8"],
+          "answer": "4",
+          "errorDescription": "The student is not visualizing all the lines of symmetry (horizontal, vertical, and two diagonals). Drawing and folding a square might help.",
+          "hint": "A line of symmetry is an imaginary line where you can fold a shape and have both halves match up perfectly. Let's look at a visual to be sure.",
+          "interactiveHint": {
+            "type": "symmetry-visualizer",
+            "shape": "square"
+          }
+        },
+        {
+          "text": "Does the letter \"R\" have a line of symmetry?",
+          "type": "multiple-choice",
+          "options": ["Yes", "No"],
+          "answer": "No",
+          "errorDescription": "The student is incorrectly identifying a line of symmetry. Encourage them to try folding the letter in different ways to see if the two halves match.",
+          "hint": "Let's visualize the letter \"R\" to check. Remember, for a line to be a line of symmetry, the shape has to be identical on both sides of the line.",
+          "interactiveHint": {
+            "type": "symmetry-visualizer",
+            "shape": "letter-r"
+          }
+        },
+        {
+          "text": "Which of these letters has a horizontal line of symmetry?",
+          "type": "multiple-choice",
+          "options": ["A", "F", "M", "E"],
+          "answer": "E",
+          "errorDescription": "The student needs to differentiate between vertical and horizontal symmetry.",
+          "hint": "A horizontal line of symmetry is a line that runs from left to right, cutting the shape into a top half and a bottom half that are mirror images of each other. Imagine drawing a horizontal line through the middle of each letter. Which one can be folded top-to-bottom so the parts match perfectly?"
+        },
+        {
+          "text": "How many lines of symmetry does a rectangle (that is not a square) have?",
+          "type": "multiple-choice",
+          "options": ["1", "2", "4", "0"],
+          "answer": "2",
+          "errorDescription": "The student is confusing the symmetry of a rectangle with a square. A rectangle only has two lines of symmetry, not four.",
+          "hint": "A rectangle is very similar to a square, but not quite the same. You can fold it in half horizontally and vertically, and the halves will match. But what about the diagonals? If you fold a rectangle diagonally, will the two halves match up perfectly? Let's think about it. The diagonals of a rectangle are not lines of symmetry."
+        },
+        {
+            "text": "Which of these shapes has rotational symmetry?",
+            "type": "multiple-choice",
+            "options": ["A scalene triangle", "The letter F", "A pinwheel", "A semi-circle"],
+            "answer": "A pinwheel",
+            "errorDescription": "The student needs help identifying rotational symmetry.",
+            "hint": "Rotational symmetry means a shape looks the same after it has been rotated by less than a full 360-degree turn. Which of the options can you turn part-way and have it look identical to how it started?"
+        },
+        {
+            "text": "What is the smallest angle of rotation that will make a regular hexagon look the same?",
+            "type": "multiple-choice",
+            "options": ["60 degrees", "90 degrees", "120 degrees", "180 degrees"],
+            "answer": "60 degrees",
+            "errorDescription": "The student needs to calculate the angle of rotational symmetry.",
+            "hint": "A full circle is 360 degrees. A regular hexagon has 6 equal sides and 6 equal angles. To find the smallest angle of rotation, divide 360 by the number of sides. What is 360 ÷ 6?"
+        },
+        {
+            "text": "How many lines of symmetry does an equilateral triangle have?",
+            "type": "multiple-choice",
+            "options": ["0", "1", "2", "3"],
+            "answer": "3",
+            "errorDescription": "The student is having trouble visualizing the lines of symmetry in an equilateral triangle.",
+            "hint": "An equilateral triangle has all sides equal and all angles equal. You can draw a line from each vertex (corner) to the midpoint of the opposite side. How many such lines can you draw?"
+        },
+        {
+            "text": "Does a circle have lines of symmetry?",
+            "type": "multiple-choice",
+            "options": ["No", "Yes, only one", "Yes, only four", "Yes, infinitely many"],
+            "answer": "Yes, infinitely many",
+            "errorDescription": "The student needs to understand the unique symmetrical properties of a circle.",
+            "hint": "A line of symmetry divides a shape into two perfect mirror halves. For a circle, any line that passes through its center is a line of symmetry. How many such lines can you draw through the center of a circle?"
+        },
+        {
+            "text": "The letter 'H' has...",
+            "type": "multiple-choice",
+            "options": ["Only horizontal symmetry", "Only vertical symmetry", "Both horizontal and vertical symmetry", "No symmetry"],
+            "answer": "Both horizontal and vertical symmetry",
+            "errorDescription": "The student needs to check for both types of line symmetry.",
+            "hint": "Try folding the letter 'H'. Can you fold it top to bottom so the halves match? Can you fold it left to right so the halves match? If you can do both, what does that mean?"
+        },
+        {
+            "text": "Which of these figures has a line of symmetry?",
+            "type": "multiple-choice",
+            "options": ["A parallelogram (that is not a rectangle)", "The letter 'J'", "A kite", "A scalene triangle"],
+            "answer": "A kite",
+            "errorDescription": "The student needs to identify symmetry in less common shapes.",
+            "hint": "Let's check each shape. A parallelogram's diagonals don't work. The letter J is not symmetrical. A scalene triangle has no equal sides. What about a kite? It has one pair of equal sides next to each other. The line that goes between them is a line of symmetry."
+        }
+    ]
+}

@@ -1,83 +1,87 @@
 
-[
-    {
-        "text": "What is the smallest, most basic unit in geometry, often represented by a dot?",
-        "type": "multiple-choice",
-        "options": ["Line", "Point", "Curve", "Angle"],
-        "answer": "Point",
-        "errorDescription": "The student needs to recall the fundamental definitions in geometry. A point has no size, only position.",
-        "hint": "Think about the very beginning of any drawing. What is the first mark you make? It marks a location, but it doesn't have any length or width itself. This is the starting 'point' for all other shapes."
-    },
-    {
-        "text": "A line that goes on forever in both directions is called a...",
-        "type": "multiple-choice",
-        "options": ["Line Segment", "Ray", "Line", "Curve"],
-        "answer": "Line",
-        "errorDescription": "The student is confusing lines, line segments, and rays.",
-        "hint": "In geometry, we have a few ways to talk about straight paths.\n- A 'Line Segment' has two endpoints; it stops.\n- A 'Ray' has one starting point and goes on forever in one direction.\n- What do we call the one that has no endpoints and goes on forever in both directions?"
-    },
-    {
-        "text": "What do you call a part of a line that has two fixed endpoints?",
-        "type": "multiple-choice",
-        "options": ["Ray", "Line", "Line Segment", "Parallel Line"],
-        "answer": "Line Segment",
-        "errorDescription": "The student needs to distinguish between a line, a ray, and a line segment based on endpoints.",
-        "hint": "Imagine a piece of string pulled tight. It has a beginning and an end. It doesn't go on forever. Which geometric term describes a straight path with two definite ends?"
-    },
-    {
-        "text": "Two lines that are in the same plane and never intersect are called...",
-        "type": "multiple-choice",
-        "options": ["Perpendicular lines", "Intersecting lines", "Parallel lines", "Curved lines"],
-        "answer": "Parallel lines",
-        "errorDescription": "The student needs to understand the definition of parallel lines.",
-        "hint": "Think of the two rails of a straight railway track. They always stay the same distance apart and never cross. What is the geometric name for such lines?"
-    },
-    {
-        "text": "When two lines cross each other at a single point, they are called...",
-        "type": "multiple-choice",
-        "options": ["Parallel lines", "Intersecting lines", "Rays", "Line Segments"],
-        "answer": "Intersecting lines",
-        "errorDescription": "The student is confusing intersecting lines with parallel lines.",
-        "hint": "What happens when two roads cross? They meet at a common point. The same concept applies to lines in geometry. What is the term for this?"
-    },
-    {
-        "text": "A flat surface that extends infinitely in all directions is called a...",
-        "type": "multiple-choice",
-        "options": ["Point", "Line", "Plane", "Solid"],
-        "answer": "Plane",
-        "errorDescription": "The student is confusing basic geometric concepts.",
-        "hint": "Think of the surface of a perfectly flat table, but imagine it goes on forever without any edges. This is the concept of a plane in geometry."
-    },
-    {
-        "text": "What is formed when two rays share a common endpoint?",
-        "type": "multiple-choice",
-        "options": ["A Line", "A Triangle", "An Angle", "A Circle"],
-        "answer": "An Angle",
-        "errorDescription": "The student needs to understand how an angle is formed.",
-        "hint": "This common endpoint is called the 'vertex'. The two rays are the 'arms' of the shape. What do we call the space or rotation between these two arms?"
-    },
-    {
-        "text": "A path of points that is straight is called a...",
-        "type": "multiple-choice",
-        "options": ["Curve", "Line", "Circle", "Arc"],
-        "answer": "Line",
-        "errorDescription": "The student needs to understand the basic definition of a line.",
-        "hint": "If you connect two points with the shortest possible path, you get one of these. It has no thickness and extends forever in both directions."
-    },
-    {
-        "text": "How many lines can be drawn through a single given point?",
-        "type": "multiple-choice",
-        "options": ["One", "Two", "Three", "Infinitely many"],
-        "answer": "Infinitely many",
-        "errorDescription": "The student is having trouble visualizing the concept.",
-        "hint": "Imagine a point is like the center of a wheel. How many spokes can you draw coming out from the center? There is no limit!"
-    },
-    {
-        "text": "How many lines can be drawn that pass through two distinct given points?",
-        "type": "multiple-choice",
-        "options": ["One", "Two", "Infinitely many", "None"],
-        "answer": "One",
-        "errorDescription": "The student needs to understand this fundamental postulate of geometry.",
-        "hint": "Try it with a pencil and paper. Mark two separate dots. Now, try to draw a straight line that goes through both of them. Can you draw more than one *straight* line that connects them?"
-    }
-]
+{
+    "title": "Basic Geometrical Ideas",
+    "description": "Understand points, lines, curves, and angles.",
+    "questions": [
+        {
+            "text": "What is the smallest, most basic unit in geometry, often represented by a dot?",
+            "type": "multiple-choice",
+            "options": ["Line", "Point", "Curve", "Angle"],
+            "answer": "Point",
+            "errorDescription": "The student needs to recall the fundamental definitions in geometry. A point has no size, only position.",
+            "hint": "Think about the very beginning of any drawing. What is the first mark you make? It marks a location, but it doesn't have any length or width itself. This is the starting 'point' for all other shapes."
+        },
+        {
+            "text": "A line that goes on forever in both directions is called a...",
+            "type": "multiple-choice",
+            "options": ["Line Segment", "Ray", "Line", "Curve"],
+            "answer": "Line",
+            "errorDescription": "The student is confusing lines, line segments, and rays.",
+            "hint": "In geometry, we have a few ways to talk about straight paths.\n- A 'Line Segment' has two endpoints; it stops.\n- A 'Ray' has one starting point and goes on forever in one direction.\n- What do we call the one that has no endpoints and goes on forever in both directions?"
+        },
+        {
+            "text": "What do you call a part of a line that has two fixed endpoints?",
+            "type": "multiple-choice",
+            "options": ["Ray", "Line", "Line Segment", "Parallel Line"],
+            "answer": "Line Segment",
+            "errorDescription": "The student needs to distinguish between a line, a ray, and a line segment based on endpoints.",
+            "hint": "Imagine a piece of string pulled tight. It has a beginning and an end. It doesn't go on forever. Which geometric term describes a straight path with two definite ends?"
+        },
+        {
+            "text": "Two lines that are in the same plane and never intersect are called...",
+            "type": "multiple-choice",
+            "options": ["Perpendicular lines", "Intersecting lines", "Parallel lines", "Curved lines"],
+            "answer": "Parallel lines",
+            "errorDescription": "The student needs to understand the definition of parallel lines.",
+            "hint": "Think of the two rails of a straight railway track. They always stay the same distance apart and never cross. What is the geometric name for such lines?"
+        },
+        {
+            "text": "When two lines cross each other at a single point, they are called...",
+            "type": "multiple-choice",
+            "options": ["Parallel lines", "Intersecting lines", "Rays", "Line Segments"],
+            "answer": "Intersecting lines",
+            "errorDescription": "The student is confusing intersecting lines with parallel lines.",
+            "hint": "What happens when two roads cross? They meet at a common point. The same concept applies to lines in geometry. What is the term for this?"
+        },
+        {
+            "text": "A flat surface that extends infinitely in all directions is called a...",
+            "type": "multiple-choice",
+            "options": ["Point", "Line", "Plane", "Solid"],
+            "answer": "Plane",
+            "errorDescription": "The student is confusing basic geometric concepts.",
+            "hint": "Think of the surface of a perfectly flat table, but imagine it goes on forever without any edges. This is the concept of a plane in geometry."
+        },
+        {
+            "text": "What is formed when two rays share a common endpoint?",
+            "type": "multiple-choice",
+            "options": ["A Line", "A Triangle", "An Angle", "A Circle"],
+            "answer": "An Angle",
+            "errorDescription": "The student needs to understand how an angle is formed.",
+            "hint": "This common endpoint is called the 'vertex'. The two rays are the 'arms' of the shape. What do we call the space or rotation between these two arms?"
+        },
+        {
+            "text": "A path of points that is straight is called a...",
+            "type": "multiple-choice",
+            "options": ["Curve", "Line", "Circle", "Arc"],
+            "answer": "Line",
+            "errorDescription": "The student needs to understand the basic definition of a line.",
+            "hint": "If you connect two points with the shortest possible path, you get one of these. It has no thickness and extends forever in both directions."
+        },
+        {
+            "text": "How many lines can be drawn through a single given point?",
+            "type": "multiple-choice",
+            "options": ["One", "Two", "Three", "Infinitely many"],
+            "answer": "Infinitely many",
+            "errorDescription": "The student is having trouble visualizing the concept.",
+            "hint": "Imagine a point is like the center of a wheel. How many spokes can you draw coming out from the center? There is no limit!"
+        },
+        {
+            "text": "How many lines can be drawn that pass through two distinct given points?",
+            "type": "multiple-choice",
+            "options": ["One", "Two", "Infinitely many", "None"],
+            "answer": "One",
+            "errorDescription": "The student needs to understand this fundamental postulate of geometry.",
+            "hint": "Try it with a pencil and paper. Mark two separate dots. Now, try to draw a straight line that goes through both of them. Can you draw more than one *straight* line that connects them?"
+        }
+    ]
+}

@@ -1,83 +1,86 @@
 
-[
-    {
-      "text": "Which instrument is used to draw a perfect circle?",
-      "type": "multiple-choice",
-      "options": ["Ruler", "Protractor", "Compass", "Set Square"],
-      "answer": "Compass",
-      "errorDescription": "The student needs to learn the names and uses of basic geometric instruments.",
-      "hint": "This is a special tool for geometry. It has a sharp point on one end to anchor it to the paper, and a holder for a pencil on the other end. By keeping the pointed end still and swinging the pencil end around, you can draw a perfect circle."
-    },
-    {
-      "text": "To bisect an angle means to divide it into two ___ angles.",
-      "type": "multiple-choice",
-      "options": ["Equal", "Unequal", "Acute", "Obtuse"],
-      "answer": "Equal",
-      "errorDescription": "The student does not understand the term \"bisect\". Explain that it means to cut something into two equal halves.",
-      "hint": "Let's break down the word. \"Bi-\" is a prefix that means \"two\" (like in \"bicycle\"). \"Sect\" means \"to cut\" (like in \"section\"). So, \"bisect\" literally means to cut into two. When we do this in geometry, we always mean cutting it into two perfectly... what kind of pieces?"
-    },
-    {
-        "text": "What instrument is used to measure angles?",
-        "type": "multiple-choice",
-        "options": ["Ruler", "Protractor", "Compass", "Scale"],
-        "answer": "Protractor",
-        "errorDescription": "The student is confusing the tools for measuring length and angles.",
-        "hint": "This tool is usually a semi-circle or a full circle and is marked with degrees (from 0° to 180° or 360°). Which instrument is that?"
-    },
-    {
-        "text": "To construct a line segment of a specific length, say 7 cm, which two instruments would be most useful?",
-        "type": "multiple-choice",
-        "options": ["Protractor and Compass", "Ruler and Protractor", "Ruler and Compass", "Compass and Set Square"],
-        "answer": "Ruler and Compass",
-        "errorDescription": "The student needs to think about the functions of each tool for construction.",
-        "hint": "First, you need a tool to measure the 7 cm length. Then, you need a tool to accurately transfer that length to draw the segment. A ruler measures length, and a compass is excellent for drawing arcs of a specific radius (length)."
-    },
-    {
-        "text": "When you construct a perpendicular bisector of a line segment, what angle does it form with the segment?",
-        "type": "multiple-choice",
-        "options": ["45 degrees", "60 degrees", "90 degrees", "180 degrees"],
-        "answer": "90 degrees",
-        "errorDescription": "The student does not understand the meaning of 'perpendicular'.",
-        "hint": "The word 'perpendicular' has a very specific meaning in geometry. It describes two lines that meet to form a right angle. What is the measure of a right angle?"
-    },
-    {
-        "text": "If you bisect a 60-degree angle, what will be the measure of the two new angles?",
-        "type": "number",
-        "answer": "30",
-        "errorDescription": "The student needs to apply the concept of bisection to a specific angle measure.",
-        "hint": "To 'bisect' means to divide into two equal parts. If you are dividing a 60-degree angle into two equal parts, what is 60 divided by 2?"
-    },
-    {
-        "text": "A student wants to draw a line parallel to a given line. Which tool, along with a ruler, is specifically designed to help with this?",
-        "type": "multiple-choice",
-        "options": ["Protractor", "Compass", "Set Square", "French Curve"],
-        "answer": "Set Square",
-        "errorDescription": "The student is unfamiliar with the use of a set square for drawing parallel lines.",
-        "hint": "A set square is a triangular ruler. By sliding it along a straight edge (like another ruler), you can easily draw lines that are parallel to each other."
-    },
-    {
-        "text": "To construct an angle of 60 degrees without using a protractor, what is the first shape you typically construct?",
-        "type": "multiple-choice",
-        "options": ["A square", "An equilateral triangle", "A circle", "A right-angled triangle"],
-        "answer": "An equilateral triangle",
-        "errorDescription": "The student doesn't know the connection between an equilateral triangle and 60-degree angles.",
-        "hint": "All angles in an equilateral triangle are equal. Since the sum of angles in any triangle is 180 degrees, what must each angle in an equilateral triangle be? This property is the key to constructing a 60-degree angle."
-    },
-    {
-        "text": "What is the main purpose of a ruler in geometry?",
-        "type": "multiple-choice",
-        "options": ["To measure angles", "To draw circles", "To draw straight lines and measure length", "To bisect angles"],
-        "answer": "To draw straight lines and measure length",
-        "errorDescription": "The student needs to identify the primary function of a ruler.",
-        "hint": "Think about what you use a ruler for in your everyday school work. It has markings for centimeters or inches. What do these markings help you do?"
-    },
-    {
-        "text": "When constructing the bisector of a line segment, you are finding its...",
-        "type": "multiple-choice",
-        "options": ["Length", "Midpoint", "Endpoint", "Angle"],
-        "answer": "Midpoint",
-        "errorDescription": "The student needs to understand what a line segment bisector accomplishes.",
-        "hint": "To 'bisect' a line segment means to divide it into two equal parts. The point that marks this division is exactly in the middle of the segment. What is the geometric term for the middle point?"
-    }
-  ]
-  
+{
+    "title": "Practical Geometry",
+    "description": "Use tools to construct geometric shapes.",
+    "questions": [
+        {
+          "text": "Which instrument is used to draw a perfect circle?",
+          "type": "multiple-choice",
+          "options": ["Ruler", "Protractor", "Compass", "Set Square"],
+          "answer": "Compass",
+          "errorDescription": "The student needs to learn the names and uses of basic geometric instruments.",
+          "hint": "This is a special tool for geometry. It has a sharp point on one end to anchor it to the paper, and a holder for a pencil on the other end. By keeping the pointed end still and swinging the pencil end around, you can draw a perfect circle."
+        },
+        {
+          "text": "To bisect an angle means to divide it into two ___ angles.",
+          "type": "multiple-choice",
+          "options": ["Equal", "Unequal", "Acute", "Obtuse"],
+          "answer": "Equal",
+          "errorDescription": "The student does not understand the term \"bisect\". Explain that it means to cut something into two equal halves.",
+          "hint": "Let's break down the word. \"Bi-\" is a prefix that means \"two\" (like in \"bicycle\"). \"Sect\" means \"to cut\" (like in \"section\"). So, \"bisect\" literally means to cut into two. When we do this in geometry, we always mean cutting it into two perfectly... what kind of pieces?"
+        },
+        {
+            "text": "What instrument is used to measure angles?",
+            "type": "multiple-choice",
+            "options": ["Ruler", "Protractor", "Compass", "Scale"],
+            "answer": "Protractor",
+            "errorDescription": "The student is confusing the tools for measuring length and angles.",
+            "hint": "This tool is usually a semi-circle or a full circle and is marked with degrees (from 0° to 180° or 360°). Which instrument is that?"
+        },
+        {
+            "text": "To construct a line segment of a specific length, say 7 cm, which two instruments would be most useful?",
+            "type": "multiple-choice",
+            "options": ["Protractor and Compass", "Ruler and Protractor", "Ruler and Compass", "Compass and Set Square"],
+            "answer": "Ruler and Compass",
+            "errorDescription": "The student needs to think about the functions of each tool for construction.",
+            "hint": "First, you need a tool to measure the 7 cm length. Then, you need a tool to accurately transfer that length to draw the segment. A ruler measures length, and a compass is excellent for drawing arcs of a specific radius (length)."
+        },
+        {
+            "text": "When you construct a perpendicular bisector of a line segment, what angle does it form with the segment?",
+            "type": "multiple-choice",
+            "options": ["45 degrees", "60 degrees", "90 degrees", "180 degrees"],
+            "answer": "90 degrees",
+            "errorDescription": "The student does not understand the meaning of 'perpendicular'.",
+            "hint": "The word 'perpendicular' has a very specific meaning in geometry. It describes two lines that meet to form a right angle. What is the measure of a right angle?"
+        },
+        {
+            "text": "If you bisect a 60-degree angle, what will be the measure of the two new angles?",
+            "type": "number",
+            "answer": "30",
+            "errorDescription": "The student needs to apply the concept of bisection to a specific angle measure.",
+            "hint": "To 'bisect' means to divide into two equal parts. If you are dividing a 60-degree angle into two equal parts, what is 60 divided by 2?"
+        },
+        {
+            "text": "A student wants to draw a line parallel to a given line. Which tool, along with a ruler, is specifically designed to help with this?",
+            "type": "multiple-choice",
+            "options": ["Protractor", "Compass", "Set Square", "French Curve"],
+            "answer": "Set Square",
+            "errorDescription": "The student is unfamiliar with the use of a set square for drawing parallel lines.",
+            "hint": "A set square is a triangular ruler. By sliding it along a straight edge (like another ruler), you can easily draw lines that are parallel to each other."
+        },
+        {
+            "text": "To construct an angle of 60 degrees without using a protractor, what is the first shape you typically construct?",
+            "type": "multiple-choice",
+            "options": ["A square", "An equilateral triangle", "A circle", "A right-angled triangle"],
+            "answer": "An equilateral triangle",
+            "errorDescription": "The student doesn't know the connection between an equilateral triangle and 60-degree angles.",
+            "hint": "All angles in an equilateral triangle are equal. Since the sum of angles in any triangle is 180 degrees, what must each angle in an equilateral triangle be? This property is the key to constructing a 60-degree angle."
+        },
+        {
+            "text": "What is the main purpose of a ruler in geometry?",
+            "type": "multiple-choice",
+            "options": ["To measure angles", "To draw circles", "To draw straight lines and measure length", "To bisect angles"],
+            "answer": "To draw straight lines and measure length",
+            "errorDescription": "The student needs to identify the primary function of a ruler.",
+            "hint": "Think about what you use a ruler for in your everyday school work. It has markings for centimeters or inches. What do these markings help you do?"
+        },
+        {
+            "text": "When constructing the bisector of a line segment, you are finding its...",
+            "type": "multiple-choice",
+            "options": ["Length", "Midpoint", "Endpoint", "Angle"],
+            "answer": "Midpoint",
+            "errorDescription": "The student needs to understand what a line segment bisector accomplishes.",
+            "hint": "To 'bisect' a line segment means to divide it into two equal parts. The point that marks this division is exactly in the middle of the segment. What is the geometric term for the middle point?"
+        }
+    ]
+}

@@ -1,76 +1,80 @@
 
-[
-    {
-        "text": "In the number 23.45, what is the place value of the digit 4?",
-        "type": "multiple-choice",
-        "options": ["Tens", "Ones", "Tenths", "Hundredths"],
-        "answer": "Tenths",
-        "errorDescription": "The student needs help understanding place value after the decimal point.",
-        "hint": "The first position to the right of the decimal point is the 'tenths' place. It represents parts of a whole. Think of it as 4 out of 10."
-    },
-    {
-        "text": "What is 0.5 + 0.3?",
-        "type": "number",
-        "answer": "0.8",
-        "errorDescription": "The student is struggling with simple decimal addition.",
-        "hint": "Adding decimals is just like adding whole numbers. Just make sure you line up the decimal points! In this case, you are adding 5 tenths and 3 tenths. How many tenths do you have in total?"
-    },
-    {
-        "text": "Convert the fraction 3/10 to a decimal.",
-        "type": "number",
-        "answer": "0.3",
-        "errorDescription": "The student needs to understand the relationship between fractions and decimals.",
-        "hint": "The fraction 3/10 means 'three tenths'. In decimal form, the first place after the decimal point is the tenths place. So, how would you write 'three tenths' as a decimal?"
-    },
-    {
-        "text": "Which is greater: 0.7 or 0.59?",
-        "type": "multiple-choice",
-        "options": ["0.7", "0.59", "They are equal"],
-        "answer": "0.7",
-        "errorDescription": "The student is having trouble comparing decimals with different numbers of digits.",
-        "hint": "To compare decimals, it helps to make them have the same number of digits after the decimal point. You can add a zero to the end of 0.7 to make it 0.70. Now, which is bigger: 70 hundredths or 59 hundredths?"
-    },
-    {
-        "text": "What is 1.2 - 0.5?",
-        "type": "number",
-        "answer": "0.7",
-        "errorDescription": "The student needs practice with decimal subtraction that involves borrowing.",
-        "hint": "Line up the decimal points. You are trying to subtract 5 tenths from 2 tenths, which you can't do directly. You need to 'borrow' from the ones place, just like in regular subtraction. So you are calculating 12 tenths minus 5 tenths."
-    },
-    {
-        "text": "What is 2.5 multiplied by 3?",
-        "type": "number",
-        "answer": "7.5",
-        "errorDescription": "The student is having trouble with decimal multiplication.",
-        "hint": "First, ignore the decimal point and just multiply 25 by 3. What do you get? Now, count the total number of decimal places in the original numbers (there is one, in 2.5). Place the decimal point in your answer so it has the same number of decimal places."
-    },
-    {
-        "text": "Write the number 'fifty-two and six hundredths' in decimal form.",
-        "type": "number",
-        "answer": "52.06",
-        "errorDescription": "The student is struggling to convert words to decimal notation, especially with place value.",
-        "hint": "'Fifty-two' is the whole number part, before the decimal. 'Six hundredths' means the digit 6 should be in the second place after the decimal point. What do you need to put in the tenths place as a placeholder?"
-    },
-    {
-        "text": "Convert the decimal 0.75 to a fraction in its simplest form.",
-        "type": "multiple-choice",
-        "options": ["75/10", "3/4", "7/5", "1/2"],
-        "answer": "3/4",
-        "errorDescription": "The student needs help converting decimals to fractions and simplifying them.",
-        "hint": "The decimal 0.75 means '75 hundredths', which you can write as the fraction 75/100. Now, you need to simplify this fraction. What is the biggest number that can divide both 75 and 100?"
-    },
-    {
-        "text": "Ravi bought a chocolate for ₹10.50 and a juice for ₹20.75. How much did he spend in total?",
-        "type": "number",
-        "answer": "31.25",
-        "errorDescription": "The student needs to apply decimal addition to a real-world problem.",
-        "hint": "To find the total amount, you need to add the cost of the chocolate and the juice. Remember to line up the decimal points when you add ₹10.50 and ₹20.75."
-    },
-    {
-        "text": "If a ribbon is 5.6 meters long and you cut it into 8 equal pieces, how long will each piece be?",
-        "type": "number",
-        "answer": "0.7",
-        "errorDescription": "The student is struggling with decimal division.",
-        "hint": "To find the length of each piece, you need to divide the total length of the ribbon by the number of pieces. What is 5.6 divided by 8? Think about it like this: what number, when multiplied by 8, gives you 5.6?"
-    }
-]
+{
+    "title": "Decimals",
+    "description": "Understand decimal places and operations.",
+    "questions": [
+        {
+            "text": "In the number 23.45, what is the place value of the digit 4?",
+            "type": "multiple-choice",
+            "options": ["Tens", "Ones", "Tenths", "Hundredths"],
+            "answer": "Tenths",
+            "errorDescription": "The student needs help understanding place value after the decimal point.",
+            "hint": "The first position to the right of the decimal point is the 'tenths' place. It represents parts of a whole. Think of it as 4 out of 10."
+        },
+        {
+            "text": "What is 0.5 + 0.3?",
+            "type": "number",
+            "answer": "0.8",
+            "errorDescription": "The student is struggling with simple decimal addition.",
+            "hint": "Adding decimals is just like adding whole numbers. Just make sure you line up the decimal points! In this case, you are adding 5 tenths and 3 tenths. How many tenths do you have in total?"
+        },
+        {
+            "text": "Convert the fraction 3/10 to a decimal.",
+            "type": "number",
+            "answer": "0.3",
+            "errorDescription": "The student needs to understand the relationship between fractions and decimals.",
+            "hint": "The fraction 3/10 means 'three tenths'. In decimal form, the first place after the decimal point is the tenths place. So, how would you write 'three tenths' as a decimal?"
+        },
+        {
+            "text": "Which is greater: 0.7 or 0.59?",
+            "type": "multiple-choice",
+            "options": ["0.7", "0.59", "They are equal"],
+            "answer": "0.7",
+            "errorDescription": "The student is having trouble comparing decimals with different numbers of digits.",
+            "hint": "To compare decimals, it helps to make them have the same number of digits after the decimal point. You can add a zero to the end of 0.7 to make it 0.70. Now, which is bigger: 70 hundredths or 59 hundredths?"
+        },
+        {
+            "text": "What is 1.2 - 0.5?",
+            "type": "number",
+            "answer": "0.7",
+            "errorDescription": "The student needs practice with decimal subtraction that involves borrowing.",
+            "hint": "Line up the decimal points. You are trying to subtract 5 tenths from 2 tenths, which you can't do directly. You need to 'borrow' from the ones place, just like in regular subtraction. So you are calculating 12 tenths minus 5 tenths."
+        },
+        {
+            "text": "What is 2.5 multiplied by 3?",
+            "type": "number",
+            "answer": "7.5",
+            "errorDescription": "The student is having trouble with decimal multiplication.",
+            "hint": "First, ignore the decimal point and just multiply 25 by 3. What do you get? Now, count the total number of decimal places in the original numbers (there is one, in 2.5). Place the decimal point in your answer so it has the same number of decimal places."
+        },
+        {
+            "text": "Write the number 'fifty-two and six hundredths' in decimal form.",
+            "type": "number",
+            "answer": "52.06",
+            "errorDescription": "The student is struggling to convert words to decimal notation, especially with place value.",
+            "hint": "'Fifty-two' is the whole number part, before the decimal. 'Six hundredths' means the digit 6 should be in the second place after the decimal point. What do you need to put in the tenths place as a placeholder?"
+        },
+        {
+            "text": "Convert the decimal 0.75 to a fraction in its simplest form.",
+            "type": "multiple-choice",
+            "options": ["75/10", "3/4", "7/5", "1/2"],
+            "answer": "3/4",
+            "errorDescription": "The student needs help converting decimals to fractions and simplifying them.",
+            "hint": "The decimal 0.75 means '75 hundredths', which you can write as the fraction 75/100. Now, you need to simplify this fraction. What is the biggest number that can divide both 75 and 100?"
+        },
+        {
+            "text": "Ravi bought a chocolate for ₹10.50 and a juice for ₹20.75. How much did he spend in total?",
+            "type": "number",
+            "answer": "31.25",
+            "errorDescription": "The student needs to apply decimal addition to a real-world problem.",
+            "hint": "To find the total amount, you need to add the cost of the chocolate and the juice. Remember to line up the decimal points when you add ₹10.50 and ₹20.75."
+        },
+        {
+            "text": "If a ribbon is 5.6 meters long and you cut it into 8 equal pieces, how long will each piece be?",
+            "type": "number",
+            "answer": "0.7",
+            "errorDescription": "The student is struggling with decimal division.",
+            "hint": "To find the length of each piece, you need to divide the total length of the ribbon by the number of pieces. What is 5.6 divided by 8? Think about it like this: what number, when multiplied by 8, gives you 5.6?"
+        }
+    ]
+}

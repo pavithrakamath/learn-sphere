@@ -1,86 +1,89 @@
 
-[
-    {
-      "text": "Is the number 79 divisible by 3? (yes/no)",
-      "type": "multiple-choice",
-      "options": ["Yes", "No"],
-      "answer": "No",
-      "errorDescription": "The student does not know the divisibility rule for 3 (sum of digits). Encourage them to add the digits (7 + 9 = 16) and see if that sum is divisible by 3.",
-      "hint": "There's a neat trick for checking divisibility by 3, so you don't have to do long division! It works for any number.\n\nStep 1: Add the digits of the number together. What is 7 + 9?\nStep 2: Look at the sum. Is that new number divisible by 3? (Hint: is it in the 3 times table? 3, 6, 9, 12, 15, 18...)\n\nIf the sum of the digits is divisible by 3, the original number is too. If not, then it isn't."
-    },
-    {
-      "text": "In the 'Idli-Vada' game, 'idli' is said for multiples of 3, and 'vada' is said for multiples of 5. What is the first number where a player should say 'idli-vada'?",
-      "type": "number",
-      "answer": "15",
-      "errorDescription": "The student needs to understand the concept of a common multiple. 'Idli-vada' is said for a number that is a multiple of BOTH 3 and 5.",
-      "hint": "This is a great question! 'Idli-vada' is for numbers that are special. They have to be in the 3-times table AND the 5-times table.\n\nMultiples of 3 are: 3, 6, 9, 12, 15, 18...\nMultiples of 5 are: 5, 10, 15, 20, 25...\n\nWhat's the very first number you see that appears in BOTH lists? This is called the 'Least Common Multiple' or LCM."
-    },
-    {
-      "text": "What are all the factors of 12? (These are the jump sizes that will land on treasure placed at 12 in the 'Jump Jackpot' game).",
-      "type": "multiple-choice",
-      "answer": "1, 2, 3, 4, 6, 12",
-      "options": [
-        "1, 12",
-        "1, 2, 3, 4, 6",
-        "1, 2, 3, 4, 6, 12",
-        "12, 24, 36"
-      ],
-      "errorDescription": "The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.",
-      "hint": "Factors are all the numbers that can be multiplied to get another number. Let's find all the pairs for 12. It's best to be systematic:\n\n- Start with 1: 1 × 12 = 12. So, 1 and 12 are factors.\n- Try 2: Does 2 go into 12 evenly? Yes, 2 × 6 = 12. So, 2 and 6 are factors.\n- Try 3: Does 3 go into 12 evenly? Yes, 3 × 4 = 12. So, 3 and 4 are factors.\n- What about 5? No.\n\nNow, collect all the numbers we found into one list, from smallest to largest. Which option matches?"
-    },
-    {
-      "text": "A number that is divisible by 2 is called an ___ number.",
-      "type": "multiple-choice",
-      "options": ["Even", "Odd", "Prime", "Factor"],
-      "answer": "Even",
-      "errorDescription": "The student needs to recall the definition of an even number.",
-      "hint": "Think about how we count: 1, 2, 3, 4, 5, 6... We often talk about numbers that can be split into two equal groups without any leftovers. These are the numbers we use when we pair things up, like socks! What is the special name for these numbers?"
-    },
-    {
-      "text": "Is the number 145 divisible by 5? (yes/no)",
-      "type": "multiple-choice",
-      "options": ["Yes", "No"],
-      "answer": "Yes",
-      "errorDescription": "The student needs to recall the divisibility rule for 5. Numbers divisible by 5 must end in a 0 or a 5.",
-      "hint": "There is a very simple trick for checking divisibility by 5. You only need to look at the very last digit of the number. If the last digit is either a 0 or a 5, then the whole number is divisible by 5. What is the last digit of 145?"
-    },
-    {
-        "text": "A number is divisible by 10 if its last digit is...",
-        "type": "multiple-choice",
-        "options": ["0", "5", "0 or 5", "Any even number"],
-        "answer": "0",
-        "errorDescription": "The student needs to know the specific divisibility rule for 10.",
-        "hint": "Think about the 10 times table: 10, 20, 30, 40, 50... What do all of these numbers have in common in their last digit?"
-    },
-    {
-        "text": "What is the Least Common Multiple (LCM) of 4 and 6?",
-        "type": "number",
-        "answer": "12",
-        "errorDescription": "The student is having trouble finding the LCM. They might be confusing it with the Greatest Common Factor (GCF).",
-        "hint": "Let's list the multiples of both numbers and find the smallest one they have in common.\nMultiples of 4: 4, 8, 12, 16, 20, 24...\nMultiples of 6: 6, 12, 18, 24...\nWhat is the smallest number that appears in both lists?"
-    },
-    {
-        "text": "What is the Greatest Common Factor (GCF) of 12 and 18?",
-        "type": "number",
-        "answer": "6",
-        "errorDescription": "The student is struggling to find the GCF.",
-        "hint": "Let's list all the factors (numbers that divide evenly) for both 12 and 18.\nFactors of 12: 1, 2, 3, 4, 6, 12\nFactors of 18: 1, 2, 3, 6, 9, 18\nNow, look at both lists. What is the biggest number that you can find in both?"
-    },
-    {
-        "text": "A number is divisible by 9 if the sum of its digits is divisible by 9. Is the number 2,349 divisible by 9?",
-        "type": "multiple-choice",
-        "options": ["Yes", "No"],
-        "answer": "Yes",
-        "errorDescription": "The student needs to apply the divisibility rule for 9.",
-        "hint": "Let's use the rule! Add up the digits of the number: 2 + 3 + 4 + 9. What is the sum? Is that sum divisible by 9?"
-    },
-    {
-        "text": "Which of these numbers is a multiple of 8?",
-        "type": "multiple-choice",
-        "options": ["18", "28", "38", "48"],
-        "answer": "48",
-        "errorDescription": "The student needs to identify a multiple of 8.",
-        "hint": "A multiple of 8 is a number you get when you multiply 8 by another whole number (i.e., it's in the 8 times table). Let's check: 8x1=8, 8x2=16, 8x3=24... Keep going until you find one of the options."
-    }
-  ]
-  
+{
+    "title": "Playing with Numbers",
+    "description": "Explore factors, multiples, and divisibility rules.",
+    "questions": [
+        {
+          "text": "Is the number 79 divisible by 3? (yes/no)",
+          "type": "multiple-choice",
+          "options": ["Yes", "No"],
+          "answer": "No",
+          "errorDescription": "The student does not know the divisibility rule for 3 (sum of digits). Encourage them to add the digits (7 + 9 = 16) and see if that sum is divisible by 3.",
+          "hint": "There's a neat trick for checking divisibility by 3, so you don't have to do long division! It works for any number.\n\nStep 1: Add the digits of the number together. What is 7 + 9?\nStep 2: Look at the sum. Is that new number divisible by 3? (Hint: is it in the 3 times table? 3, 6, 9, 12, 15, 18...)\n\nIf the sum of the digits is divisible by 3, the original number is too. If not, then it isn't."
+        },
+        {
+          "text": "In the 'Idli-Vada' game, 'idli' is said for multiples of 3, and 'vada' is said for multiples of 5. What is the first number where a player should say 'idli-vada'?",
+          "type": "number",
+          "answer": "15",
+          "errorDescription": "The student needs to understand the concept of a common multiple. 'Idli-vada' is said for a number that is a multiple of BOTH 3 and 5.",
+          "hint": "This is a great question! 'Idli-vada' is for numbers that are special. They have to be in the 3-times table AND the 5-times table.\n\nMultiples of 3 are: 3, 6, 9, 12, 15, 18...\nMultiples of 5 are: 5, 10, 15, 20, 25...\n\nWhat's the very first number you see that appears in BOTH lists? This is called the 'Least Common Multiple' or LCM."
+        },
+        {
+          "text": "What are all the factors of 12? (These are the jump sizes that will land on treasure placed at 12 in the 'Jump Jackpot' game).",
+          "type": "multiple-choice",
+          "answer": "1, 2, 3, 4, 6, 12",
+          "options": [
+            "1, 12",
+            "1, 2, 3, 4, 6",
+            "1, 2, 3, 4, 6, 12",
+            "12, 24, 36"
+          ],
+          "errorDescription": "The student is missing some factors or is confusing factors with multiples. Remind them that factors are numbers that divide evenly into 12.",
+          "hint": "Factors are all the numbers that can be multiplied to get another number. Let's find all the pairs for 12. It's best to be systematic:\n\n- Start with 1: 1 × 12 = 12. So, 1 and 12 are factors.\n- Try 2: Does 2 go into 12 evenly? Yes, 2 × 6 = 12. So, 2 and 6 are factors.\n- Try 3: Does 3 go into 12 evenly? Yes, 3 × 4 = 12. So, 3 and 4 are factors.\n- What about 5? No.\n\nNow, collect all the numbers we found into one list, from smallest to largest. Which option matches?"
+        },
+        {
+          "text": "A number that is divisible by 2 is called an ___ number.",
+          "type": "multiple-choice",
+          "options": ["Even", "Odd", "Prime", "Factor"],
+          "answer": "Even",
+          "errorDescription": "The student needs to recall the definition of an even number.",
+          "hint": "Think about how we count: 1, 2, 3, 4, 5, 6... We often talk about numbers that can be split into two equal groups without any leftovers. These are the numbers we use when we pair things up, like socks! What is the special name for these numbers?"
+        },
+        {
+          "text": "Is the number 145 divisible by 5? (yes/no)",
+          "type": "multiple-choice",
+          "options": ["Yes", "No"],
+          "answer": "Yes",
+          "errorDescription": "The student needs to recall the divisibility rule for 5. Numbers divisible by 5 must end in a 0 or a 5.",
+          "hint": "There is a very simple trick for checking divisibility by 5. You only need to look at the very last digit of the number. If the last digit is either a 0 or a 5, then the whole number is divisible by 5. What is the last digit of 145?"
+        },
+        {
+            "text": "A number is divisible by 10 if its last digit is...",
+            "type": "multiple-choice",
+            "options": ["0", "5", "0 or 5", "Any even number"],
+            "answer": "0",
+            "errorDescription": "The student needs to know the specific divisibility rule for 10.",
+            "hint": "Think about the 10 times table: 10, 20, 30, 40, 50... What do all of these numbers have in common in their last digit?"
+        },
+        {
+            "text": "What is the Least Common Multiple (LCM) of 4 and 6?",
+            "type": "number",
+            "answer": "12",
+            "errorDescription": "The student is having trouble finding the LCM. They might be confusing it with the Greatest Common Factor (GCF).",
+            "hint": "Let's list the multiples of both numbers and find the smallest one they have in common.\nMultiples of 4: 4, 8, 12, 16, 20, 24...\nMultiples of 6: 6, 12, 18, 24...\nWhat is the smallest number that appears in both lists?"
+        },
+        {
+            "text": "What is the Greatest Common Factor (GCF) of 12 and 18?",
+            "type": "number",
+            "answer": "6",
+            "errorDescription": "The student is struggling to find the GCF.",
+            "hint": "Let's list all the factors (numbers that divide evenly) for both 12 and 18.\nFactors of 12: 1, 2, 3, 4, 6, 12\nFactors of 18: 1, 2, 3, 6, 9, 18\nNow, look at both lists. What is the biggest number that you can find in both?"
+        },
+        {
+            "text": "A number is divisible by 9 if the sum of its digits is divisible by 9. Is the number 2,349 divisible by 9?",
+            "type": "multiple-choice",
+            "options": ["Yes", "No"],
+            "answer": "Yes",
+            "errorDescription": "The student needs to apply the divisibility rule for 9.",
+            "hint": "Let's use the rule! Add up the digits of the number: 2 + 3 + 4 + 9. What is the sum? Is that sum divisible by 9?"
+        },
+        {
+            "text": "Which of these numbers is a multiple of 8?",
+            "type": "multiple-choice",
+            "options": ["18", "28", "38", "48"],
+            "answer": "48",
+            "errorDescription": "The student needs to identify a multiple of 8.",
+            "hint": "A multiple of 8 is a number you get when you multiply 8 by another whole number (i.e., it's in the 8 times table). Let's check: 8x1=8, 8x2=16, 8x3=24... Keep going until you find one of the options."
+        }
+    ]
+}

@@ -1,83 +1,86 @@
 
-[
-    {
-      "text": "An angle that is less than 90 degrees is called a ___ angle.",
-      "type": "multiple-choice",
-      "options": ["Acute", "Obtuse", "Right", "Straight"],
-      "answer": "Acute",
-      "errorDescription": "The student needs to memorize the basic terminology for angles (acute, obtuse, right).",
-      "hint": "Think of the word 'acute' in English. It can mean sharp. An acute angle looks like a sharp point, smaller than the corner of a square. Which option fits that description?"
-    },
-    {
-      "text": "A triangle with all three sides of equal length is called...",
-      "type": "multiple-choice",
-      "options": ["Isosceles", "Scalene", "Equilateral", "Right-angled"],
-      "answer": "Equilateral",
-      "errorDescription": "The student is confused about the classification of triangles by their side lengths.",
-      "hint": "Let's break down the names!\n- 'Iso' often means 'same' and 'sceles' relates to legs. (It has two same legs/sides).\n- 'Equi' means 'equal' and 'lateral' means 'side'. What do you think 'equilateral' means?"
-    },
-    {
-        "text": "An angle that is exactly 90 degrees is called a ___ angle.",
-        "type": "multiple-choice",
-        "options": ["Acute", "Obtuse", "Right", "Straight"],
-        "answer": "Right",
-        "errorDescription": "The student needs to recall the definition of a right angle.",
-        "hint": "This is the type of angle you find at the corner of a square or a book. It forms a perfect 'L' shape."
-    },
-    {
-        "text": "An angle that is greater than 90 degrees but less than 180 degrees is called a ___ angle.",
-        "type": "multiple-choice",
-        "options": ["Acute", "Obtuse", "Right", "Reflex"],
-        "answer": "Obtuse",
-        "errorDescription": "The student is confusing obtuse and acute angles.",
-        "hint": "Think of an angle that is 'wider' than the corner of a square. The word for this sounds a bit like 'obscure' or 'large'."
-    },
-    {
-        "text": "A triangle with two equal sides is called...",
-        "type": "multiple-choice",
-        "options": ["Isosceles", "Scalene", "Equilateral", "Right-angled"],
-        "answer": "Isosceles",
-        "errorDescription": "The student needs to know the classification of triangles by side length.",
-        "hint": "The prefix 'iso-' means 'same'. This type of triangle has two 'same' sides. The angles opposite those sides are also equal."
-    },
-    {
-        "text": "A triangle with no equal sides is called...",
-        "type": "multiple-choice",
-        "options": ["Isosceles", "Scalene", "Equilateral", "Acute-angled"],
-        "answer": "Scalene",
-        "errorDescription": "The student has mixed up the names for different types of triangles.",
-        "hint": "This type of triangle has sides of all different lengths, and all its angles are different too. The name might remind you of 'scales' on a fish, which are all jumbled."
-    },
-    {
-        "text": "What is the sum of all angles in any triangle?",
-        "type": "multiple-choice",
-        "options": ["90 degrees", "180 degrees", "270 degrees", "360 degrees"],
-        "answer": "180 degrees",
-        "errorDescription": "This is a fundamental property of triangles that the student needs to memorize.",
-        "hint": "This is a very important rule in geometry. No matter what a triangle looks like (big, small, wide, narrow), if you add up its three interior angles, you always get the same number. This number is half of the degrees in a full circle."
-    },
-    {
-        "text": "A triangle that has one 90-degree angle is called a ___ triangle.",
-        "type": "multiple-choice",
-        "options": ["Acute", "Obtuse", "Right-angled", "Equilateral"],
-        "answer": "Right-angled",
-        "errorDescription": "The student needs to classify triangles by their angles.",
-        "hint": "The name of this triangle comes directly from the type of angle it contains. What do we call a 90-degree angle?"
-    },
-    {
-        "text": "How many degrees are in a straight angle (a straight line)?",
-        "type": "number",
-        "answer": "180",
-        "errorDescription": "The student needs to know the measure of a straight angle.",
-        "hint": "A straight angle is like two right angles placed next to each other. If a right angle is 90 degrees, what is 90 + 90?"
-    },
-    {
-        "text": "A quadrilateral with four equal sides and four right angles is a...",
-        "type": "multiple-choice",
-        "options": ["Rectangle", "Rhombus", "Square", "Trapezoid"],
-        "answer": "Square",
-        "errorDescription": "The student needs to know the specific properties of a square.",
-        "hint": "This is the most 'perfect' type of quadrilateral. It has all the properties of a rectangle (four right angles) and a rhombus (four equal sides) combined."
-    }
-]
-
+{
+    "title": "Understanding Elementary Shapes",
+    "description": "Learn about different angles and triangles.",
+    "questions": [
+        {
+          "text": "An angle that is less than 90 degrees is called a ___ angle.",
+          "type": "multiple-choice",
+          "options": ["Acute", "Obtuse", "Right", "Straight"],
+          "answer": "Acute",
+          "errorDescription": "The student needs to memorize the basic terminology for angles (acute, obtuse, right).",
+          "hint": "Think of the word 'acute' in English. It can mean sharp. An acute angle looks like a sharp point, smaller than the corner of a square. Which option fits that description?"
+        },
+        {
+          "text": "A triangle with all three sides of equal length is called...",
+          "type": "multiple-choice",
+          "options": ["Isosceles", "Scalene", "Equilateral", "Right-angled"],
+          "answer": "Equilateral",
+          "errorDescription": "The student is confused about the classification of triangles by their side lengths.",
+          "hint": "Let's break down the names!\n- 'Iso' often means 'same' and 'sceles' relates to legs. (It has two same legs/sides).\n- 'Equi' means 'equal' and 'lateral' means 'side'. What do you think 'equilateral' means?"
+        },
+        {
+            "text": "An angle that is exactly 90 degrees is called a ___ angle.",
+            "type": "multiple-choice",
+            "options": ["Acute", "Obtuse", "Right", "Straight"],
+            "answer": "Right",
+            "errorDescription": "The student needs to recall the definition of a right angle.",
+            "hint": "This is the type of angle you find at the corner of a square or a book. It forms a perfect 'L' shape."
+        },
+        {
+            "text": "An angle that is greater than 90 degrees but less than 180 degrees is called a ___ angle.",
+            "type": "multiple-choice",
+            "options": ["Acute", "Obtuse", "Right", "Reflex"],
+            "answer": "Obtuse",
+            "errorDescription": "The student is confusing obtuse and acute angles.",
+            "hint": "Think of an angle that is 'wider' than the corner of a square. The word for this sounds a bit like 'obscure' or 'large'."
+        },
+        {
+            "text": "A triangle with two equal sides is called...",
+            "type": "multiple-choice",
+            "options": ["Isosceles", "Scalene", "Equilateral", "Right-angled"],
+            "answer": "Isosceles",
+            "errorDescription": "The student needs to know the classification of triangles by side length.",
+            "hint": "The prefix 'iso-' means 'same'. This type of triangle has two 'same' sides. The angles opposite those sides are also equal."
+        },
+        {
+            "text": "A triangle with no equal sides is called...",
+            "type": "multiple-choice",
+            "options": ["Isosceles", "Scalene", "Equilateral", "Acute-angled"],
+            "answer": "Scalene",
+            "errorDescription": "The student has mixed up the names for different types of triangles.",
+            "hint": "This type of triangle has sides of all different lengths, and all its angles are different too. The name might remind you of 'scales' on a fish, which are all jumbled."
+        },
+        {
+            "text": "What is the sum of all angles in any triangle?",
+            "type": "multiple-choice",
+            "options": ["90 degrees", "180 degrees", "270 degrees", "360 degrees"],
+            "answer": "180 degrees",
+            "errorDescription": "This is a fundamental property of triangles that the student needs to memorize.",
+            "hint": "This is a very important rule in geometry. No matter what a triangle looks like (big, small, wide, narrow), if you add up its three interior angles, you always get the same number. This number is half of the degrees in a full circle."
+        },
+        {
+            "text": "A triangle that has one 90-degree angle is called a ___ triangle.",
+            "type": "multiple-choice",
+            "options": ["Acute", "Obtuse", "Right-angled", "Equilateral"],
+            "answer": "Right-angled",
+            "errorDescription": "The student needs to classify triangles by their angles.",
+            "hint": "The name of this triangle comes directly from the type of angle it contains. What do we call a 90-degree angle?"
+        },
+        {
+            "text": "How many degrees are in a straight angle (a straight line)?",
+            "type": "number",
+            "answer": "180",
+            "errorDescription": "The student needs to know the measure of a straight angle.",
+            "hint": "A straight angle is like two right angles placed next to each other. If a right angle is 90 degrees, what is 90 + 90?"
+        },
+        {
+            "text": "A quadrilateral with four equal sides and four right angles is a...",
+            "type": "multiple-choice",
+            "options": ["Rectangle", "Rhombus", "Square", "Trapezoid"],
+            "answer": "Square",
+            "errorDescription": "The student needs to know the specific properties of a square.",
+            "hint": "This is the most 'perfect' type of quadrilateral. It has all the properties of a rectangle (four right angles) and a rhombus (four equal sides) combined."
+        }
+    ]
+}

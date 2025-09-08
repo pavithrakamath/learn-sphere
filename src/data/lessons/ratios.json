@@ -1,79 +1,83 @@
 
-[
-    {
-        "text": "In a basket, there are 4 apples and 6 oranges. What is the ratio of apples to oranges?",
-        "type": "multiple-choice",
-        "options": ["4:6", "6:4", "4:10", "6:10"],
-        "answer": "4:6",
-        "errorDescription": "The student is not writing the ratio in the correct order.",
-        "hint": "A ratio compares two quantities in a specific order. The question asks for the ratio of *apples to oranges*, so the number of apples should come first, followed by the number of oranges."
-    },
-    {
-        "text": "Simplify the ratio 4:6.",
-        "type": "multiple-choice",
-        "options": ["1:2", "2:3", "3:2", "4:6"],
-        "answer": "2:3",
-        "errorDescription": "The student needs help simplifying ratios.",
-        "hint": "Simplifying a ratio is like simplifying a fraction. You need to find the greatest common factor (GCF) of both numbers and divide them by it. What is the biggest number that can divide both 4 and 6?"
-    },
-    {
-        "text": "If the ratio of boys to girls in a class is 3:5 and there are 15 boys, how many girls are there?",
-        "type": "number",
-        "answer": "25",
-        "errorDescription": "The student is struggling to use a ratio to find an unknown quantity.",
-        "hint": "The ratio is 3:5. This means for every 3 boys, there are 5 girls. You have 15 boys. How many groups of 3 boys do you have (15 ÷ 3)? Now, multiply that number by the girls' part of the ratio (5)."
-    },
-    {
-        "text": "Are the ratios 1:2 and 3:6 equivalent?",
-        "type": "multiple-choice",
-        "options": ["Yes", "No"],
-        "answer": "Yes",
-        "errorDescription": "The student needs to understand the concept of equivalent ratios.",
-        "hint": "To check if ratios are equivalent, you can see if you can multiply or divide both parts of the first ratio by the same number to get the second ratio. Can you multiply both 1 and 2 by a number to get 3 and 6?"
-    },
-    {
-        "text": "A recipe calls for 2 cups of flour for every 1 cup of sugar. What is the ratio of sugar to flour?",
-        "type": "multiple-choice",
-        "options": ["2:1", "1:2", "2:3", "1:3"],
-        "answer": "1:2",
-        "errorDescription": "The student needs to pay close attention to the order requested in the ratio question.",
-        "hint": "Be careful with the order! The question asks for the ratio of *sugar to flour*. How many cups of sugar are there? How many cups of flour? Put them in that order."
-    },
-    {
-        "text": "In a bag of 20 marbles, the ratio of red to blue marbles is 3:1. How many red marbles are there?",
-        "type": "number",
-        "answer": "15",
-        "errorDescription": "The student needs help with part-to-total ratio problems.",
-        "hint": "The ratio 3:1 means that for every 4 marbles in total (3 red + 1 blue), 3 are red. First, find out how many groups of 4 are in the total of 20 marbles (20 ÷ 4). Then, multiply that number by the 'red' part of the ratio (3)."
-    },
-    {
-        "text": "The price of 3 pencils is ₹12. What is the price of 5 pencils at the same rate?",
-        "type": "number",
-        "answer": "20",
-        "errorDescription": "The student is struggling with a proportion problem.",
-        "hint": "This is a proportion problem. First, find the cost of one pencil. If 3 pencils cost ₹12, what is the cost of one pencil (12 ÷ 3)? Once you know the cost of one, you can easily find the cost of five."
-    },
-    {
-        "text": "Which of these is NOT a way to write the ratio of A to B?",
-        "type": "multiple-choice",
-        "options": ["A:B", "A/B", "A to B", "A x B"],
-        "answer": "A x B",
-        "errorDescription": "The student needs to recognize the standard notations for ratios.",
-        "hint": "Ratios are a way of comparing quantities through division. The colon (:) and the fraction bar (/) are both used to represent this comparison. Which option represents multiplication instead?"
-    },
-    {
-        "text": "A map has a scale of 1 cm : 5 km. If the distance between two cities on the map is 4 cm, what is the actual distance?",
-        "type": "number",
-        "answer": "20",
-        "errorDescription": "The student needs to apply a scale ratio to find a real-world distance.",
-        "hint": "The scale tells you that every 1 cm on the map represents 5 km in reality. If you have 4 cm on the map, you need to multiply that by the scale factor. What is 4 times 5?"
-    },
-    {
-        "text": "A team won 8 games and lost 4. What is the ratio of wins to total games played?",
-        "type": "multiple-choice",
-        "options": ["8:4", "4:8", "8:12", "4:12"],
-        "answer": "8:12",
-        "errorDescription": "The student is not calculating the total for a part-to-total ratio.",
-        "hint": "The question asks for the ratio of *wins to total games*. You know the number of wins is 8. But what is the *total* number of games played? You need to add the wins and losses together first."
-    }
-]
+{
+    "title": "Ratio and Proportion",
+    "description": "Explore the relationship between different quantities.",
+    "questions": [
+        {
+            "text": "In a basket, there are 4 apples and 6 oranges. What is the ratio of apples to oranges?",
+            "type": "multiple-choice",
+            "options": ["4:6", "6:4", "4:10", "6:10"],
+            "answer": "4:6",
+            "errorDescription": "The student is not writing the ratio in the correct order.",
+            "hint": "A ratio compares two quantities in a specific order. The question asks for the ratio of *apples to oranges*, so the number of apples should come first, followed by the number of oranges."
+        },
+        {
+            "text": "Simplify the ratio 4:6.",
+            "type": "multiple-choice",
+            "options": ["1:2", "2:3", "3:2", "4:6"],
+            "answer": "2:3",
+            "errorDescription": "The student needs help simplifying ratios.",
+            "hint": "Simplifying a ratio is like simplifying a fraction. You need to find the greatest common factor (GCF) of both numbers and divide them by it. What is the biggest number that can divide both 4 and 6?"
+        },
+        {
+            "text": "If the ratio of boys to girls in a class is 3:5 and there are 15 boys, how many girls are there?",
+            "type": "number",
+            "answer": "25",
+            "errorDescription": "The student is struggling to use a ratio to find an unknown quantity.",
+            "hint": "The ratio is 3:5. This means for every 3 boys, there are 5 girls. You have 15 boys. How many groups of 3 boys do you have (15 ÷ 3)? Now, multiply that number by the girls' part of the ratio (5)."
+        },
+        {
+            "text": "Are the ratios 1:2 and 3:6 equivalent?",
+            "type": "multiple-choice",
+            "options": ["Yes", "No"],
+            "answer": "Yes",
+            "errorDescription": "The student needs to understand the concept of equivalent ratios.",
+            "hint": "To check if ratios are equivalent, you can see if you can multiply or divide both parts of the first ratio by the same number to get the second ratio. Can you multiply both 1 and 2 by a number to get 3 and 6?"
+        },
+        {
+            "text": "A recipe calls for 2 cups of flour for every 1 cup of sugar. What is the ratio of sugar to flour?",
+            "type": "multiple-choice",
+            "options": ["2:1", "1:2", "2:3", "1:3"],
+            "answer": "1:2",
+            "errorDescription": "The student needs to pay close attention to the order requested in the ratio question.",
+            "hint": "Be careful with the order! The question asks for the ratio of *sugar to flour*. How many cups of sugar are there? How many cups of flour? Put them in that order."
+        },
+        {
+            "text": "In a bag of 20 marbles, the ratio of red to blue marbles is 3:1. How many red marbles are there?",
+            "type": "number",
+            "answer": "15",
+            "errorDescription": "The student needs help with part-to-total ratio problems.",
+            "hint": "The ratio 3:1 means that for every 4 marbles in total (3 red + 1 blue), 3 are red. First, find out how many groups of 4 are in the total of 20 marbles (20 ÷ 4). Then, multiply that number by the 'red' part of the ratio (3)."
+        },
+        {
+            "text": "The price of 3 pencils is ₹12. What is the price of 5 pencils at the same rate?",
+            "type": "number",
+            "answer": "20",
+            "errorDescription": "The student is struggling with a proportion problem.",
+            "hint": "This is a proportion problem. First, find the cost of one pencil. If 3 pencils cost ₹12, what is the cost of one pencil (12 ÷ 3)? Once you know the cost of one, you can easily find the cost of five."
+        },
+        {
+            "text": "Which of these is NOT a way to write the ratio of A to B?",
+            "type": "multiple-choice",
+            "options": ["A:B", "A/B", "A to B", "A x B"],
+            "answer": "A x B",
+            "errorDescription": "The student needs to recognize the standard notations for ratios.",
+            "hint": "Ratios are a way of comparing quantities through division. The colon (:) and the fraction bar (/) are both used to represent this comparison. Which option represents multiplication instead?"
+        },
+        {
+            "text": "A map has a scale of 1 cm : 5 km. If the distance between two cities on the map is 4 cm, what is the actual distance?",
+            "type": "number",
+            "answer": "20",
+            "errorDescription": "The student needs to apply a scale ratio to find a real-world distance.",
+            "hint": "The scale tells you that every 1 cm on the map represents 5 km in reality. If you have 4 cm on the map, you need to multiply that by the scale factor. What is 4 times 5?"
+        },
+        {
+            "text": "A team won 8 games and lost 4. What is the ratio of wins to total games played?",
+            "type": "multiple-choice",
+            "options": ["8:4", "4:8", "8:12", "4:12"],
+            "answer": "8:12",
+            "errorDescription": "The student is not calculating the total for a part-to-total ratio.",
+            "hint": "The question asks for the ratio of *wins to total games*. You know the number of wins is 8. But what is the *total* number of games played? You need to add the wins and losses together first."
+        }
+    ]
+}
