@@ -9,7 +9,7 @@ import { cn } from '@/lib/utils';
 import { Slider } from '@/components/ui/slider';
 
 interface SymmetryVisualizerProps {
-  shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel' | 'letter-j';
+  shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel' | 'letter-j' | 'equilateral-triangle';
 }
 
 const Square = ({ showLines }: { showLines: boolean }) => (
@@ -61,6 +61,14 @@ const Pinwheel = ({ rotation }: { rotation: number }) => (
     </svg>
 );
 
+const EquilateralTriangle = ({ rotation }: { rotation: number }) => (
+    <svg viewBox="0 0 100 100" className="h-48 w-48">
+      <g transform={`rotate(${rotation}, 50, 50)`} className="transition-transform duration-300">
+        <polygon points="50,15 93,85 7,85" fill="hsl(var(--primary) / 0.2)" stroke="hsl(var(--primary))" strokeWidth="2" />
+      </g>
+    </svg>
+  );
+
 
 const shapeMap: Record<
   SymmetryVisualizerProps['shape'],
@@ -96,6 +104,12 @@ const shapeMap: Record<
       description: 'A pinwheel has rotational symmetry. It looks the same after being rotated by 90°, 180°, and 270°. Its order of rotational symmetry is 4.',
       type: 'rotational',
   },
+  'equilateral-triangle': {
+    component: EquilateralTriangle,
+    name: 'Equilateral Triangle',
+    description: 'An equilateral triangle has rotational symmetry of order 3. It looks the same after being rotated by 120° and 240°. It also has 3 lines of symmetry.',
+    type: 'rotational',
+  }
 };
 
 
@@ -117,16 +131,17 @@ export function SymmetryVisualizer({ shape }: SymmetryVisualizerProps) {
       );
     }
      if (type === 'rotational') {
+      const step = shape === 'equilateral-triangle' ? 120 : 90;
       return (
         <div className='space-y-2'>
             <p className="text-muted-foreground text-sm">{description}</p>
             <div className='flex items-center gap-2'>
-                <Button size="sm" onClick={() => setRotation(r => r + 90)}>
+                <Button size="sm" onClick={() => setRotation(r => r + step)}>
                     <RotateCw className="mr-2" />
-                    Rotate 90°
+                    Rotate {step}°
                 </Button>
             </div>
-            <Slider value={[rotation % 360]} min={0} max={360} step={90} onValueChange={(val) => setRotation(val[0])} />
+            <Slider value={[rotation % 360]} min={0} max={360} step={step} onValueChange={(val) => setRotation(val[0])} />
             <p className="text-sm font-medium text-center">Current Rotation: {rotation}°</p>
         </div>
       );

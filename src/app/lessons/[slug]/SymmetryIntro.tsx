@@ -56,8 +56,9 @@ export function SymmetryIntro() {
                 <p className="text-muted-foreground mb-4">
                     A shape has rotational symmetry if it looks the same after being rotated by less than a full 360-degree turn around a central point. The number of times it matches is called the 'order' of symmetry.
                 </p>
-                <div className="flex justify-center">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                    <SymmetryVisualizer shape="pinwheel" />
+                   <SymmetryVisualizer shape="equilateral-triangle" />
                 </div>
             </Card>
           </TabsContent>
