@@ -3,8 +3,8 @@
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import Image from 'next/image';
 import { FlipHorizontal, RotateCw } from 'lucide-react';
+import { SymmetryVisualizer } from './SymmetryVisualizer';
 
 export function SymmetryIntro() {
   return (
@@ -24,24 +24,17 @@ export function SymmetryIntro() {
             <FlipHorizontal className="mr-3 h-6 w-6" />
             Line of Symmetry (Reflection)
           </h3>
-          <div className="flex flex-col items-center gap-4 md:flex-row">
-            <div className="flex-1">
+          <div className="flex flex-col gap-4">
+            <div>
               <p className="text-muted-foreground">
                 This is the most common type of symmetry. A line of symmetry is an imaginary line that divides a shape into two identical halves that are mirror images of each other.
               </p>
               <p className="mt-2 text-muted-foreground">
-                If you were to fold the shape along this line, the two halves would match up perfectly. A shape can have one, multiple, or no lines of symmetry.
+                If you were to fold the shape along this line, the two halves would match up perfectly. A shape can have one, multiple, or no lines of symmetry. Try revealing the lines on the square below!
               </p>
             </div>
             <div className="flex-shrink-0">
-              <Image
-                src="https://picsum.photos/300/200"
-                data-ai-hint="butterfly nature"
-                alt="Butterfly showing line symmetry"
-                width={300}
-                height={200}
-                className="rounded-md shadow-md"
-              />
+                <SymmetryVisualizer shape="square" />
             </div>
           </div>
         </div>
@@ -51,24 +44,17 @@ export function SymmetryIntro() {
             <RotateCw className="mr-3 h-6 w-6" />
             Rotational Symmetry
           </h3>
-           <div className="flex flex-col items-center gap-4 md:flex-row-reverse">
-            <div className="flex-1">
+           <div className="flex flex-col gap-4">
+            <div>
                 <p className="text-muted-foreground">
                     A shape has rotational symmetry if it looks the same after being rotated by less than a full 360-degree turn around a central point.
                 </p>
                 <p className="mt-2 text-muted-foreground">
-                    The <Badge variant="secondary">Order of Rotational Symmetry</Badge> is the number of times the shape matches its original position in one full rotation. A pinwheel, for example, has a rotational symmetry of order 4 because it looks the same at 90°, 180°, 270°, and 360°.
+                    The <Badge variant="secondary">Order of Rotational Symmetry</Badge> is the number of times the shape matches its original position in one full rotation. A pinwheel, for example, has a rotational symmetry of order 4 because it looks the same at 90°, 180°, 270°, and 360°. Try rotating it below.
                 </p>
             </div>
             <div className="flex-shrink-0">
-               <Image
-                src="https://picsum.photos/300/200"
-                data-ai-hint="pinwheel toy"
-                alt="Pinwheel showing rotational symmetry"
-                width={300}
-                height={200}
-                className="rounded-md shadow-md"
-              />
+               <SymmetryVisualizer shape="pinwheel" />
             </div>
           </div>
         </div>

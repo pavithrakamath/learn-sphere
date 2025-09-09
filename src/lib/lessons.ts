@@ -42,7 +42,7 @@ export type InteractiveHint =
     }
   | {
       type: 'symmetry-visualizer';
-      shape: 'square' | 'letter-r';
+      shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel';
     }
   | {
       type: 'fraction-visualizer';
