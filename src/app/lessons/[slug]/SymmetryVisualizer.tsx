@@ -64,7 +64,7 @@ const Pinwheel = ({ rotation }: { rotation: number }) => (
 const EquilateralTriangle = ({ rotation }: { rotation: number }) => (
     <svg viewBox="0 0 100 100" className="h-48 w-48">
       <g transform={`rotate(${rotation}, 50, 50)`} className="transition-transform duration-300">
-        <polygon points="50,15 93,85 7,85" fill="hsl(var(--primary) / 0.2)" stroke="hsl(var(--primary))" strokeWidth="2" />
+        <polygon points="50,10 93.3,75 6.7,75" fill="hsl(var(--primary) / 0.2)" stroke="hsl(var(--primary))" strokeWidth="2" />
       </g>
     </svg>
   );
