@@ -101,11 +101,7 @@
             "options": ["1", "2", "4", "0"],
             "answer": "2",
             "errorDescription": "The student is confusing the rotational symmetry of a rectangle with that of a square.",
-            "hint": "A rectangle only looks the same after a 180-degree (half) turn and a 360-degree (full) turn. A 90-degree turn will make it look taller than it is wide. So, how many times does it fit onto itself in a full rotation?",
-            "interactiveHint": {
-                "type": "symmetry-visualizer",
-                "shape": "rectangle"
-            }
+            "hint": "A rectangle only looks the same after a 180-degree (half) turn and a 360-degree (full) turn. A 90-degree turn will make it look taller than it is wide. So, how many times does it fit onto itself in a full rotation?"
         },
         {
             "text": "What is the smallest angle of rotation that will make a regular hexagon look the same?",
