@@ -49,6 +49,10 @@ export type InteractiveHint =
       fraction1: { numerator: number; denominator: number };
       fraction2: { numerator: number; denominator: number };
       operation: 'add' | 'subtract';
+    }
+  | {
+      type: 'collatz-visualizer';
+      startingNumber: number;
     };
 
 

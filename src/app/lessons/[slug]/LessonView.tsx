@@ -14,6 +14,7 @@ import { PatternVisualizer } from './PatternVisualizer';
 import { ShapeVisualizer } from './ShapeVisualizer';
 import { SymmetryVisualizer } from './SymmetryVisualizer';
 import { FractionVisualizer } from './FractionVisualizer';
+import { CollatzVisualizer } from './CollatzVisualizer';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -30,7 +31,7 @@ export function LessonView({ lesson }: LessonViewProps) {
 
   const { addMistake, updateScore, markAsCompleted } = useProgress();
 
-  if (lesson.questions.length === 0) {
+  if (!lesson.questions || lesson.questions.length === 0) {
     return (
         <Card>
             <CardHeader>
@@ -130,6 +131,8 @@ export function LessonView({ lesson }: LessonViewProps) {
             return <SymmetryVisualizer {...currentQuestion.interactiveHint} />;
         case 'fraction-visualizer':
             return <FractionVisualizer {...currentQuestion.interactiveHint} />;
+        case 'collatz-visualizer':
+            return <CollatzVisualizer {...currentQuestion.interactiveHint} />;
         default:
           return null;
       }
