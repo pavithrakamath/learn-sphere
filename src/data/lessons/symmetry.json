@@ -60,12 +60,28 @@
             "hint": "A full circle is 360 degrees. A regular hexagon has 6 equal sides and 6 equal angles. To find the smallest angle of rotation, divide 360 by the number of sides. What is 360 ÷ 6?"
         },
         {
-            "text": "How many lines of symmetry does an equilateral triangle have?",
+            "text": "The 'order of rotational symmetry' is the number of times a figure fits onto itself during a full 360-degree turn. What is the order of rotational symmetry of a square?",
             "type": "multiple-choice",
-            "options": ["0", "1", "2", "3"],
+            "options": ["1", "2", "4", "8"],
+            "answer": "4",
+            "errorDescription": "The student is having trouble understanding the 'order' of rotational symmetry.",
+            "hint": "Imagine turning a square around its center point. It will look exactly the same after a 90-degree turn, a 180-degree turn, a 270-degree turn, and a full 360-degree turn. How many times is that in total?"
+        },
+        {
+            "text": "What is the order of rotational symmetry for an equilateral triangle?",
+            "type": "multiple-choice",
+            "options": ["1", "2", "3", "6"],
             "answer": "3",
-            "errorDescription": "The student is having trouble visualizing the lines of symmetry in an equilateral triangle.",
-            "hint": "An equilateral triangle has all sides equal and all angles equal. You can draw a line from each vertex (corner) to the midpoint of the opposite side. How many such lines can you draw?"
+            "errorDescription": "The student needs to determine how many times an equilateral triangle matches itself in a full rotation.",
+            "hint": "An equilateral triangle has 3 equal sides and 3 equal angles. It looks the same after a 120-degree turn, a 240-degree turn, and a 360-degree turn. So, what is its order of rotational symmetry?"
+        },
+        {
+            "text": "What is the order of rotational symmetry for a rectangle that is not a square?",
+            "type": "multiple-choice",
+            "options": ["1", "2", "4", "0"],
+            "answer": "2",
+            "errorDescription": "The student is confusing the rotational symmetry of a rectangle with that of a square.",
+            "hint": "A rectangle only looks the same after a 180-degree (half) turn and a 360-degree (full) turn. A 90-degree turn will make it look taller than it is wide. So, how many times does it fit onto itself in a full rotation?"
         },
         {
             "text": "Does a circle have lines of symmetry?",
