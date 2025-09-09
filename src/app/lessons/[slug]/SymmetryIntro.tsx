@@ -4,7 +4,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { SymmetryVisualizer } from './SymmetryVisualizer';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { FlipHorizontal, RotateCw, Symmetry } from 'lucide-react';
+import { FlipHorizontal, RotateCw, Puzzle } from 'lucide-react';
 
 export function SymmetryIntro() {
   return (
@@ -31,7 +31,7 @@ export function SymmetryIntro() {
               <RotateCw className="mr-2" /> Rotational Symmetry
             </TabsTrigger>
             <TabsTrigger value="asymmetry">
-              <Symmetry className="mr-2" /> Asymmetry
+              <Puzzle className="mr-2" /> Asymmetry
             </TabsTrigger>
           </TabsList>
           <TabsContent value="line" className="mt-4">
