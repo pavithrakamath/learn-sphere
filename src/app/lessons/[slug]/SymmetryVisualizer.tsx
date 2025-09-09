@@ -12,14 +12,16 @@ interface SymmetryVisualizerProps {
   shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel' | 'letter-j' | 'equilateral-triangle';
 }
 
-const Square = ({ showLines }: { showLines: boolean }) => (
+const Square = ({ showLines, rotation = 0 }: { showLines: boolean, rotation?: number }) => (
   <svg viewBox="0 0 100 100" className="h-48 w-48">
-    <rect x="10" y="10" width="80" height="80" fill="hsl(var(--primary) / 0.2)" stroke="hsl(var(--primary))" strokeWidth="2" />
-    {/* Lines of Symmetry */}
-    <line x1="50" y1="0" x2="50" y2="100" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
-    <line x1="0" y1="50" x2="100" y2="50" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
-    <line x1="0" y1="0" x2="100" y2="100" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
-    <line x1="100" y1="0" x2="0" y2="100" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
+    <g transform={`rotate(${rotation}, 50, 50)`} className="transition-transform duration-300">
+        <rect x="10" y="10" width="80" height="80" fill="hsl(var(--primary) / 0.2)" stroke="hsl(var(--primary))" strokeWidth="2" />
+        {/* Lines of Symmetry */}
+        <line x1="50" y1="0" x2="50" y2="100" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
+        <line x1="0" y1="50" x2="100" y2="50" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
+        <line x1="0" y1="0" x2="100" y2="100" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
+        <line x1="100" y1="0" x2="0" y2="100" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
+    </g>
   </svg>
 );
 
@@ -61,15 +63,6 @@ const Pinwheel = ({ rotation }: { rotation: number }) => (
     </svg>
 );
 
-const EquilateralTriangle = ({ rotation }: { rotation: number }) => (
-    <svg viewBox="0 0 100 100" className="h-48 w-48">
-      <g transform={`rotate(${rotation}, 50, 50)`} className="transition-transform duration-300">
-        <polygon points="50,10 93.3,75 6.7,75" fill="hsl(var(--primary) / 0.2)" stroke="hsl(var(--primary))" strokeWidth="2" />
-      </g>
-    </svg>
-  );
-
-
 const shapeMap: Record<
   SymmetryVisualizerProps['shape'],
   { component: React.FC<any>; name: string; description: string; type: 'line' | 'rotational' | 'asymmetric' }
@@ -105,9 +98,9 @@ const shapeMap: Record<
       type: 'rotational',
   },
   'equilateral-triangle': {
-    component: EquilateralTriangle,
-    name: 'Equilateral Triangle',
-    description: 'An equilateral triangle has rotational symmetry of order 3. It looks the same after being rotated by 120° and 240°. It also has 3 lines of symmetry.',
+    component: Square,
+    name: 'Square (Rotation)',
+    description: 'A square has rotational symmetry of order 4. It looks the same after being rotated by 90°, 180°, and 270°. It also has 4 lines of symmetry.',
     type: 'rotational',
   }
 };
@@ -131,7 +124,7 @@ export function SymmetryVisualizer({ shape }: SymmetryVisualizerProps) {
       );
     }
      if (type === 'rotational') {
-      const step = shape === 'equilateral-triangle' ? 120 : 90;
+      const step = shape === 'pinwheel' ? 90 : 90; // Pinwheel and Square both step 90 degrees
       return (
         <div className='space-y-2'>
             <p className="text-muted-foreground text-sm">{description}</p>

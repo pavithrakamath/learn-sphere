@@ -88,14 +88,6 @@
             "hint": "Imagine turning a square around its center point. It will look exactly the same after a 90-degree turn, a 180-degree turn, a 270-degree turn, and a full 360-degree turn. How many times is that in total?"
         },
         {
-            "text": "What is the order of rotational symmetry for an equilateral triangle?",
-            "type": "multiple-choice",
-            "options": ["1", "2", "3", "6"],
-            "answer": "3",
-            "errorDescription": "The student needs to determine how many times an equilateral triangle matches itself in a full rotation.",
-            "hint": "An equilateral triangle has 3 equal sides and 3 equal angles. It looks the same after a 120-degree turn, a 240-degree turn, and a 360-degree turn. So, what is its order of rotational symmetry?"
-        },
-        {
             "text": "What is the order of rotational symmetry for a rectangle that is not a square?",
             "type": "multiple-choice",
             "options": ["1", "2", "4", "0"],
