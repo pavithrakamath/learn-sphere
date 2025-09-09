@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -8,7 +9,7 @@ import { cn } from '@/lib/utils';
 import { Slider } from '@/components/ui/slider';
 
 interface SymmetryVisualizerProps {
-  shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel';
+  shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel' | 'letter-j';
 }
 
 const Square = ({ showLines }: { showLines: boolean }) => (
@@ -41,6 +42,13 @@ const LetterR = ({ showLines }: { showLines: boolean }) => (
     </svg>
 );
 
+const LetterJ = () => (
+    <svg viewBox="0 0 100 100" className="h-48 w-48">
+        <text x="50" y="80" fontFamily="sans-serif" fontSize="80" textAnchor="middle" fill="hsl(var(--primary) / 0.5)">J</text>
+    </svg>
+);
+
+
 const Pinwheel = ({ rotation }: { rotation: number }) => (
     <svg viewBox="0 0 100 100" className="h-48 w-48">
         <g transform={`rotate(${rotation}, 50, 50)`} className="transition-transform duration-300">
@@ -56,26 +64,36 @@ const Pinwheel = ({ rotation }: { rotation: number }) => (
 
 const shapeMap: Record<
   SymmetryVisualizerProps['shape'],
-  { component: React.FC<any>; description: string; type: 'line' | 'rotational' }
+  { component: React.FC<any>; name: string; description: string; type: 'line' | 'rotational' | 'asymmetric' }
 > = {
   square: {
     component: Square,
+    name: "Square",
     description: 'A square has four lines of symmetry: one vertical, one horizontal, and two diagonals. Notice how if you fold along any of these lines, the two halves match perfectly!',
     type: 'line',
   },
   rectangle: {
     component: Rectangle,
-    description: 'A rectangle has two lines of symmetry: one vertical and one horizontal. The diagonals (shown as faint dotted lines) are NOT lines of symmetry. If you fold a paper rectangle along a diagonal, the two halves will not match up!',
+    name: "Rectangle",
+    description: 'A rectangle has two lines of symmetry: one vertical and one horizontal. The diagonals (faint lines) are NOT lines of symmetry. If you fold a paper rectangle along a diagonal, the halves won\'t match up!',
     type: 'line',
   },
   'letter-r': {
     component: LetterR,
-    description: 'The letter "R" has no lines of symmetry. There is no line you can draw where folding the shape would make the two halves match up. Try imagining it!',
-    type: 'line',
+    name: 'Letter "R"',
+    description: 'The letter "R" has no lines of symmetry and no rotational symmetry. There is no line you can draw where folding the shape would make the two halves match up.',
+    type: 'asymmetric',
+  },
+  'letter-j': {
+    component: LetterJ,
+    name: 'Letter "J"',
+    description: 'The letter "J" is another example of an asymmetric shape. It has no lines of symmetry and no rotational symmetry.',
+    type: 'asymmetric',
   },
   pinwheel: {
       component: Pinwheel,
-      description: 'A pinwheel has rotational symmetry. It looks the same after being rotated by 90°, 180°, 270°, and 360°. Its order of rotational symmetry is 4.',
+      name: "Pinwheel",
+      description: 'A pinwheel has rotational symmetry. It looks the same after being rotated by 90°, 180°, and 270°. Its order of rotational symmetry is 4.',
       type: 'rotational',
   },
 };
@@ -84,62 +102,55 @@ const shapeMap: Record<
 export function SymmetryVisualizer({ shape }: SymmetryVisualizerProps) {
   const [showLines, setShowLines] = useState(false);
   const [rotation, setRotation] = useState(0);
-  const { component: ShapeComponent, description, type } = shapeMap[shape];
+  const { component: ShapeComponent, name, description, type } = shapeMap[shape];
 
   const renderControls = () => {
     if (type === 'line') {
       return (
-        <div className='space-y-4'>
-            <p className="text-muted-foreground">{description}</p>
+        <div className='space-y-2'>
+            <p className="text-muted-foreground text-sm">{description}</p>
             <Button onClick={() => setShowLines(!showLines)} className="bg-accent hover:bg-accent/90 text-accent-foreground">
                 <Eye className="mr-2" />
-                {showLines ? 'Hide' : 'Reveal'} Lines of Symmetry
+                {showLines ? 'Hide' : 'Reveal'} Lines
             </Button>
         </div>
       );
     }
      if (type === 'rotational') {
       return (
-        <div className='space-y-4'>
-            <p className="text-muted-foreground">{description}</p>
+        <div className='space-y-2'>
+            <p className="text-muted-foreground text-sm">{description}</p>
             <div className='flex items-center gap-2'>
-                <Button onClick={() => setRotation(r => r - 90)}>
-                    <RotateCw className="mr-2 transform -scale-x-100" />
-                    Rotate
-                </Button>
-                 <Button onClick={() => setRotation(r => r + 90)}>
+                <Button size="sm" onClick={() => setRotation(r => r + 90)}>
                     <RotateCw className="mr-2" />
-                    Rotate
+                    Rotate 90°
                 </Button>
             </div>
-            <Slider value={[rotation]} min={0} max={360} step={90} onValueChange={(val) => setRotation(val[0])} />
-            <p className="text-sm font-medium">Current Rotation: {rotation}°</p>
+            <Slider value={[rotation % 360]} min={0} max={360} step={90} onValueChange={(val) => setRotation(val[0])} />
+            <p className="text-sm font-medium text-center">Current Rotation: {rotation}°</p>
         </div>
       );
+    }
+    if (type === 'asymmetric') {
+        return <p className="text-muted-foreground text-sm">{description}</p>
     }
     return null;
   }
 
   return (
-    <Card className="mt-6 bg-primary/10">
+    <Card className="bg-primary/5 h-full">
       <CardHeader>
-        <CardTitle className="flex items-center text-primary-foreground">
-          <Lightbulb className="mr-2 h-5 w-5 text-primary" />
-          Let's Visualize the Shape
+        <CardTitle className="flex items-center text-primary-foreground text-lg">
+          {name}
         </CardTitle>
       </CardHeader>
       <CardContent>
-        <div className="flex flex-col items-center gap-4 md:flex-row">
-          <div className="flex-1 flex justify-center items-center p-4 rounded-lg bg-background/50 min-h-[15rem]">
+        <div className="flex flex-col items-center gap-4">
+          <div className="flex-1 flex justify-center items-center p-4 rounded-lg bg-background/50 min-h-[14rem]">
              <ShapeComponent showLines={showLines} rotation={rotation} />
           </div>
-          <div className="flex-1 space-y-4">
+          <div className="flex-1 space-y-4 w-full">
             {renderControls()}
-            <div className="mt-4 rounded-lg border border-green-500 bg-green-50 p-4 text-green-800">
-                <p>
-                    Now that you see how it works, try answering the original question again!
-                </p>
-            </div>
           </div>
         </div>
       </CardContent>
