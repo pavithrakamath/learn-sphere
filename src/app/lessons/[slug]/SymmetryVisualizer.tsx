@@ -7,7 +7,7 @@ import { Eye, Lightbulb } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 interface SymmetryVisualizerProps {
-  shape: 'square' | 'letter-r';
+  shape: 'square' | 'letter-r' | 'rectangle';
 }
 
 const Square = ({ showLines }: { showLines: boolean }) => (
@@ -21,6 +21,18 @@ const Square = ({ showLines }: { showLines: boolean }) => (
   </svg>
 );
 
+const Rectangle = ({ showLines }: { showLines: boolean }) => (
+    <svg viewBox="0 0 120 100" className="h-48 w-56">
+      <rect x="10" y="10" width="100" height="80" fill="hsl(var(--primary) / 0.2)" stroke="hsl(var(--primary))" strokeWidth="2" />
+      {/* Lines of Symmetry */}
+      <line x1="60" y1="0" x2="60" y2="100" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
+      <line x1="0" y1="50" x2="120" y2="50" stroke="hsl(var(--accent))" strokeWidth="2" strokeDasharray="4" className={cn('transition-opacity duration-500', showLines ? 'opacity-100' : 'opacity-0')} />
+      {/* Diagonals (not lines of symmetry for a non-square rectangle) */}
+      <line x1="10" y1="10" x2="110" y2="90" stroke="hsl(var(--muted-foreground))" strokeWidth="1" strokeDasharray="2 4" className={cn('transition-opacity duration-500', showLines ? 'opacity-50' : 'opacity-0')} />
+      <line x1="110" y1="10" x2="10" y2="90" stroke="hsl(var(--muted-foreground))" strokeWidth="1" strokeDasharray="2 4" className={cn('transition-opacity duration-500', showLines ? 'opacity-50' : 'opacity-0')} />
+    </svg>
+  );
+
 const LetterR = ({ showLines }: { showLines: boolean }) => (
     <svg viewBox="0 0 100 100" className="h-48 w-48">
         <text x="50" y="80" fontFamily="sans-serif" fontSize="80" textAnchor="middle" fill="hsl(var(--primary) / 0.5)">R</text>
@@ -33,6 +45,10 @@ const shapeMap: Record<SymmetryVisualizerProps['shape'], { component: React.FC<{
     square: {
         component: Square,
         description: 'A square has four lines of symmetry: one vertical, one horizontal, and two diagonals. Notice how if you fold along any of these lines, the two halves match perfectly!'
+    },
+    rectangle: {
+        component: Rectangle,
+        description: 'A rectangle has two lines of symmetry: one vertical and one horizontal. The diagonals (shown as faint dotted lines) are NOT lines of symmetry. If you fold a paper rectangle along a diagonal, the two halves will not match up!'
     },
     'letter-r': {
         component: LetterR,
