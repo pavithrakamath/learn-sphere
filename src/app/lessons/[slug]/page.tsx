@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { getLessonBySlug, getIconForLesson, getAllLessons } from '@/lib/lessons';
 import { Header } from '@/components/Header';
 import { LessonView } from './LessonView';
+import { SymmetryIntro } from './SymmetryIntro';
 
 interface LessonPageProps {
   params: {
@@ -35,6 +36,8 @@ export default async function LessonPage({ params }: LessonPageProps) {
             </div>
           </div>
           
+          {lesson.slug === 'symmetry' && <SymmetryIntro />}
+
           <LessonView lesson={lesson} />
 
         </div>
