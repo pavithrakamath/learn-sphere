@@ -1,3 +1,4 @@
+
 import type { LucideIcon } from 'lucide-react';
 import {
   Calculator,
@@ -23,6 +24,8 @@ import {
   FlaskConical,
   Beaker,
   Dna,
+  Book,
+  Atom,
 } from 'lucide-react';
 import fs from 'fs/promises';
 import path from 'path';
@@ -106,10 +109,12 @@ export interface Lesson {
   slug: string;
   title: string;
   description: string;
+  subject: string;
   questions: Question[];
 }
 
 const icons: Record<string, LucideIcon> = {
+  // Math
   equations: Calculator,
   fractions: DivideCircle,
   decimals: Baseline,
@@ -127,6 +132,7 @@ const icons: Record<string, LucideIcon> = {
   'the-other-side-of-zero': Binary,
   'basic-geometrical-ideas': PenTool,
   'understanding-elementary-shapes': Puzzle,
+  // Science
   'diversity-in-the-living-world': Leaf,
   'exploring-magnets': Magnet,
   'materials-around-us': FlaskConical,
@@ -134,13 +140,50 @@ const icons: Record<string, LucideIcon> = {
   'living-creatures': Dna,
 };
 
+const subjects = {
+    math: {
+        name: 'Mathematics',
+        icon: Book,
+        lessons: [
+            'equations', 'fractions', 'decimals', 'percentages', 'ratios', 'unit-conversions',
+            'patterns-in-mathematics', 'lines-and-angles', 'playing-with-numbers', 'data-handling',
+            'prime-and-composite-numbers', 'perimeter-and-area', 'playing-with-constructions',
+            'symmetry', 'the-other-side-of-zero', 'basic-geometrical-ideas', 'understanding-elementary-shapes'
+        ]
+    },
+    science: {
+        name: 'Science',
+        icon: Atom,
+        lessons: [
+            'diversity-in-the-living-world', 'exploring-magnets', 'materials-around-us',
+            'methods-of-separation', 'living-creatures'
+        ]
+    }
+}
+
 export function getIconForLesson(slug: string): LucideIcon {
   return icons[slug] || Calculator;
 }
 
+export function getSubjects() {
+    return Object.keys(subjects).map(slug => ({
+        slug,
+        ...subjects[slug as keyof typeof subjects]
+    }));
+}
+
+export function getSubjectBySlug(slug: string) {
+    const subjectData = subjects[slug as keyof typeof subjects];
+    if (!subjectData) return null;
+    return {
+        slug,
+        ...subjectData
+    }
+}
+
 const lessonsDirectory = path.join(process.cwd(), 'src/data/lessons');
 
-export async function getAllLessons(): Promise<Omit<Lesson, 'questions'>[]> {
+export async function getAllLessons(): Promise<Omit<Lesson, 'questions' | 'subject'>[]> {
   try {
     const filenames = await fs.readdir(lessonsDirectory);
     const lessonFiles = filenames.filter((filename) => filename.endsWith('.json'));
@@ -166,8 +209,32 @@ export async function getAllLessons(): Promise<Omit<Lesson, 'questions'>[]> {
   }
 }
 
+export async function getLessonsBySubject(subjectSlug: string): Promise<Omit<Lesson, 'questions' | 'subject'>[]> {
+    const subject = getSubjectBySlug(subjectSlug);
+    if (!subject) return [];
 
-export async function getLessonBySlug(slug: string): Promise<Lesson | undefined> {
+    try {
+        const lessons = await Promise.all(
+            subject.lessons.map(async (lessonSlug) => {
+                const filePath = path.join(lessonsDirectory, `${lessonSlug}.json`);
+                const fileContents = await fs.readFile(filePath, 'utf8');
+                const data = JSON.parse(fileContents);
+                return {
+                    slug: lessonSlug,
+                    title: data.title,
+                    description: data.description,
+                };
+            })
+        );
+        return lessons;
+    } catch(error) {
+        console.error(`Error reading lessons for subject ${subjectSlug}:`, error);
+        return [];
+    }
+}
+
+
+export async function getLessonBySlug(slug: string): Promise<Omit<Lesson, 'subject'> | undefined> {
   const filePath = path.join(lessonsDirectory, `${slug}.json`);
   try {
     const fileContents = await fs.readFile(filePath, 'utf8');
@@ -182,4 +249,11 @@ export async function getLessonBySlug(slug: string): Promise<Lesson | undefined>
     console.error(`Could not load lesson data for slug: ${slug}`, e);
     return undefined;
   }
+}
+
+export async function generateStaticParams() {
+    const lessons = await getAllLessons();
+    return lessons.map((lesson) => ({
+      slug: lesson.slug,
+    }));
 }

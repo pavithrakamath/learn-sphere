@@ -1,3 +1,4 @@
+
 import { notFound } from 'next/navigation';
 import { getLessonBySlug, getIconForLesson, getAllLessons } from '@/lib/lessons';
 import { Header } from '@/components/Header';
@@ -17,7 +18,7 @@ export default async function LessonPage({ params }: LessonPageProps) {
     notFound();
   }
 
-  const Icon = getIconForLesson(lesson.slug);
+  const Icon = getIconForLesson(params.slug);
 
   return (
     <div className="flex min-h-screen w-full flex-col">
@@ -36,7 +37,7 @@ export default async function LessonPage({ params }: LessonPageProps) {
             </div>
           </div>
           
-          {lesson.slug === 'symmetry' && <SymmetryIntro />}
+          {params.slug === 'symmetry' && <SymmetryIntro />}
 
           <LessonView lesson={lesson} />
 
