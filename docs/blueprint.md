@@ -1,4 +1,4 @@
-# **App Name**: MathMingle
+# **App Name**: LearnSphere
 
 ## Core Features:
 

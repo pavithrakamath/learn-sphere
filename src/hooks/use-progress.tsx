@@ -9,7 +9,7 @@ import React, {
   useCallback,
 } from 'react';
 
-const STORAGE_KEY = 'math-mingle-progress';
+const STORAGE_KEY = 'learn-sphere-progress';
 
 interface Mistake {
   question: string;
