@@ -98,7 +98,8 @@
                 "movement, respiration, excretion, growth, reproduction, need for food, respond to stimuli",
                 "need for food, movement, growth, respiration, reproduction, excretion, respond to stimuli",
                 "growth, respond to stimuli, excretion, reproduction, respiration, need for food, movement",
-                "food, growth, movement, reproduction, respiration, excretion, response to stimuli"
+                "food, growth, movement, reproduction, respiration, excretion, response to stimuli",
+                "respiration", "food", "movement", "response to stimuli", "reproduction", "excretion", "growth"
             ],
             "errorDescription": "The student needs to recall all seven fundamental characteristics of life discussed in the chapter.",
             "hint": "Think back to the summary in the chapter. Living things share a set of common traits. The list includes how they get energy, how they change over time, how they react to their environment, how they continue their species, and more. Try to remember all seven."
