@@ -90,10 +90,14 @@
             "text": "List the 7 essential characteristics of living beings mentioned in the chapter. (Separate your answers with commas, e.g., Answer1, Answer2, ...)",
             "answer": [
                 "movement, need for food, growth, respiration, reproduction, excretion, respond to stimuli",
-                "movement, growth, need for food, respiration, reproduction, excretion, respond to stimuli",
-                "movement, need for food, growth, reproduction, respiration, excretion, respond to stimuli",
                 "movement, need for food, growth, respiration, excretion, reproduction, respond to stimuli",
-                "need for food, movement, growth, respiration, reproduction, excretion, respond to stimuli"
+                "movement, growth, need for food, respiration, reproduction, excretion, respond to stimuli",
+                "movement, growth, need for food, reproduction, respiration, excretion, respond to stimuli",
+                "movement, reproduction, need for food, growth, respiration, excretion, respond to stimuli",
+                "movement, respiration, excretion, growth, reproduction, need for food, respond to stimuli",
+                "need for food, movement, growth, respiration, reproduction, excretion, respond to stimuli",
+                "growth, respond to stimuli, excretion, reproduction, respiration, need for food, movement",
+                "food, growth, movement, reproduction, respiration, excretion, response to stimuli"
             ],
             "errorDescription": "The student needs to recall all seven fundamental characteristics of life discussed in the chapter.",
             "hint": "Think back to the summary in the chapter. Living things share a set of common traits. The list includes how they get energy, how they change over time, how they react to their environment, how they continue their species, and more. Try to remember all seven."
