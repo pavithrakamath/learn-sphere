@@ -2,7 +2,7 @@
 'use client';
 
 import type { Lesson, Question } from '@/lib/lessons';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { useProgress } from '@/hooks/use-progress';
@@ -24,7 +24,19 @@ interface LessonViewProps {
 
 type AnswerStatus = 'correct' | 'incorrect' | 'unanswered';
 
+// Function to shuffle an array
+function shuffleArray<T>(array: T[]): T[] {
+  const newArray = [...array];
+  for (let i = newArray.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [newArray[i], newArray[j]] = [newArray[j], newArray[i]];
+  }
+  return newArray;
+}
+
+
 export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
+  const [shuffledQuestions, setShuffledQuestions] = useState<Question[]>([]);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [userAnswer, setUserAnswer] = useState('');
   const [answerStatus, setAnswerStatus] = useState<AnswerStatus>('unanswered');
@@ -33,7 +45,22 @@ export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
 
   const { addMistake, updateScore, markAsCompleted } = useProgress();
 
-  if (!lesson.questions || lesson.questions.length === 0) {
+  useEffect(() => {
+    if (lesson.questions && lesson.questions.length > 0) {
+      setShuffledQuestions(shuffleArray(lesson.questions));
+    }
+  }, [lesson.questions]);
+
+  const resetLesson = () => {
+    setShuffledQuestions(shuffleArray(lesson.questions));
+    setCurrentQuestionIndex(0);
+    setUserAnswer('');
+    setAnswerStatus('unanswered');
+    setHasMadeMistake(false);
+    setShowExplanation(false);
+  }
+
+  if (!shuffledQuestions || shuffledQuestions.length === 0) {
     return (
         <Card>
             <CardHeader>
@@ -51,8 +78,8 @@ export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
     )
   }
 
-  const currentQuestion = lesson.questions[currentQuestionIndex];
-  const isLessonFinished = currentQuestionIndex >= lesson.questions.length;
+  const currentQuestion = shuffledQuestions[currentQuestionIndex];
+  const isLessonFinished = currentQuestionIndex >= shuffledQuestions.length;
 
   const handleCheckAnswer = () => {
     let isCorrect = false;
@@ -87,7 +114,7 @@ export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
 
   const handleNextQuestion = () => {
     const nextIndex = currentQuestionIndex + 1;
-    if(nextIndex >= lesson.questions.length) {
+    if(nextIndex >= shuffledQuestions.length) {
       markAsCompleted(lesson.slug);
     }
     setCurrentQuestionIndex(nextIndex);
@@ -116,12 +143,7 @@ export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
           <p>Great job! You've finished the {lesson.title} lesson.</p>
         </CardContent>
         <CardFooter className="flex-col gap-4">
-          <Button onClick={() => {
-              setCurrentQuestionIndex(0);
-              setAnswerStatus('unanswered');
-              setHasMadeMistake(false);
-              setShowExplanation(false);
-            }}>Try Again</Button>
+          <Button onClick={resetLesson}>Try Again</Button>
           <Button asChild variant="outline">
             <Link href={`/${subjectSlug}`}>Choose Another Lesson</Link>
           </Button>
