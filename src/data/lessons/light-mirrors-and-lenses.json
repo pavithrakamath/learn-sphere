@@ -4,13 +4,8 @@
     "description": "Explore the properties of spherical mirrors and lenses.",
     "questions": [
         {
-            "text": "A spherical mirror with a reflecting surface that curves inwards, like the inside of this spoon, is called a...",
+            "text": "A spherical mirror with a reflecting surface that curves inwards, like the inside of a spoon, is called a...",
             "type": "multiple-choice",
-            "image": {
-                "src": "https://picsum.photos/seed/spooninner/600/400",
-                "alt": "The inner, concave side of a shiny metal spoon.",
-                "data-ai-hint": "spoon reflection"
-            },
             "options": ["Convex mirror", "Plane mirror", "Concave mirror", "Lens"],
             "answer": "Concave mirror",
             "errorDescription": "The student needs to remember the basic definition of a concave mirror. 'Cave' can be a mnemonic for curving inwards.",

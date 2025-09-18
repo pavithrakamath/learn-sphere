@@ -6,11 +6,6 @@
         {
             "text": "Based on its characteristics (medium height, hard but thin woody stem, branches near the ground), how would you classify this plant?",
             "type": "multiple-choice",
-            "image": {
-                "src": "https://picsum.photos/seed/shrub-plant/600/400",
-                "alt": "A medium-sized shrub with woody stems.",
-                "data-ai-hint": "rose bush"
-            },
             "options": ["Herb", "Shrub", "Tree", "Creeper"],
             "answer": "Shrub",
             "errorDescription": "The student may be confusing the definitions of herbs, shrubs, and trees. A shrub is a medium-sized plant with a hard, woody stem that branches near the ground.",
@@ -19,11 +14,6 @@
         {
             "text": "This leaf shows veins running parallel to each other. What type of root system does this plant most likely have?",
             "type": "multiple-choice",
-             "image": {
-                "src": "https://picsum.photos/seed/bananaleaf/600/400",
-                "alt": "A close-up of a banana leaf showing parallel veins.",
-                "data-ai-hint": "banana leaf"
-            },
             "options": ["Taproot", "Fibrous root", "A single thick root", "No roots"],
             "answer": "Fibrous root",
             "errorDescription": "The student needs to remember the general relationship between leaf venation and root type. Parallel venation is typically associated with fibrous roots.",
@@ -32,24 +22,14 @@
         {
             "text": "This leaf shows a net-like pattern of veins. What is this pattern called, and what root system does it usually have?",
             "type": "multiple-choice",
-            "image": {
-                "src": "https://picsum.photos/seed/hibiscusleaf/600/400",
-                "alt": "A close-up of a hibiscus leaf showing reticulate venation.",
-                "data-ai-hint": "hibiscus leaf"
-            },
             "options": ["Parallel venation and fibrous roots", "Reticulate venation and taproot", "Parallel venation and taproot", "Reticulate venation and fibrous roots"],
             "answer": "Reticulate venation and taproot",
             "errorDescription": "The student is confusing the terms or the relationship between venation and root type.",
             "hint": "The 'net-like' pattern is called reticulate venation. Plants with these kinds of leaves (like hibiscus or neem) usually have one main, thick root with smaller roots branching off it. What is this type of root system called?"
         },
         {
-            "text": "Why does a camel in a hot desert have long legs and wide hooves, as seen in the picture?",
+            "text": "Why does a camel in a hot desert have long legs and wide hooves?",
             "type": "multiple-choice",
-            "image": {
-                "src": "https://picsum.photos/seed/cameldesert/600/400",
-                "alt": "A camel walking in a sandy desert.",
-                "data-ai-hint": "camel desert"
-            },
             "options": ["To run faster than other animals", "To help it swim during rare floods", "To keep its body away from the hot sand and to walk on sand without sinking", "To make it look taller"],
             "answer": "To keep its body away from the hot sand and to walk on sand without sinking",
             "errorDescription": "The student is not connecting the camel's physical features to the specific challenges of its desert habitat.",
@@ -114,5 +94,3 @@
         }
     ]
 }
-
-    
