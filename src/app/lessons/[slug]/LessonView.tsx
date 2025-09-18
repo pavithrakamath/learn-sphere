@@ -1,6 +1,7 @@
+
 'use client';
 
-import type { Lesson } from '@/lib/lessons';
+import type { Lesson, Question } from '@/lib/lessons';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
@@ -54,10 +55,19 @@ export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
   const isLessonFinished = currentQuestionIndex >= lesson.questions.length;
 
   const handleCheckAnswer = () => {
-    const isCorrect = Array.isArray(currentQuestion.answer)
-      ? currentQuestion.answer.map(a => a.toLowerCase()).includes(userAnswer.trim().toLowerCase())
-      : userAnswer.trim().toLowerCase() === currentQuestion.answer.toString().toLowerCase();
+    let isCorrect = false;
 
+    if (currentQuestion.type === 'match-the-following') {
+        const userAnswers = userAnswer ? JSON.parse(userAnswer) : {};
+        isCorrect = Object.keys(currentQuestion.answer).every(
+            stem => userAnswers[stem] === currentQuestion.answer[stem]
+        );
+    } else {
+        const correctAnswer = Array.isArray(currentQuestion.answer)
+            ? currentQuestion.answer.map(a => a.toString().toLowerCase())
+            : [currentQuestion.answer.toString().toLowerCase()];
+        isCorrect = correctAnswer.includes(userAnswer.trim().toLowerCase());
+    }
 
     setShowExplanation(true);
     if (isCorrect) {
@@ -67,8 +77,9 @@ export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
       }
     } else {
       setAnswerStatus('incorrect');
+      const questionText = currentQuestion.type === 'assertion-reasoning' ? `Assertion: ${currentQuestion.assertion}` : currentQuestion.text;
       if (!hasMadeMistake) {
-        addMistake(lesson.slug, currentQuestion.text, currentQuestion.errorDescription);
+        addMistake(lesson.slug, questionText || "Match the following", currentQuestion.errorDescription);
         setHasMadeMistake(true);
       }
     }
@@ -156,7 +167,16 @@ export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
     );
   }
 
-  const isAnswered = userAnswer.trim() !== '';
+  const checkIsAnswered = () => {
+    if (!userAnswer) return false;
+    if (currentQuestion.type === 'match-the-following') {
+        const userAnswers = JSON.parse(userAnswer);
+        return Object.keys(userAnswers).length === currentQuestion.stems.length;
+    }
+    return userAnswer.trim() !== '';
+  }
+
+  const isAnswered = checkIsAnswered();
 
   return (
     <Card>

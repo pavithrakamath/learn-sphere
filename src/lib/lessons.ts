@@ -75,6 +75,11 @@ export type Question =
       hint: string;
       interactiveHint?: never;
       data?: { name: string; value: number }[]; // For reference charts
+      image?: {
+        src: string;
+        alt: string;
+        'data-ai-hint'?: string;
+      }
     }
   | {
       type: 'chart';
@@ -101,6 +106,30 @@ export type Question =
       text: string;
       options: string[];
       answer: string | string[];
+      errorDescription: string;
+      hint: string;
+      interactiveHint?: never;
+      image?: {
+        src: string;
+        alt: string;
+        'data-ai-hint'?: string;
+      }
+    }
+  | {
+      type: 'match-the-following';
+      text: string;
+      stems: string[];
+      options: string[];
+      answer: Record<string, string>;
+      errorDescription: string;
+      hint: string;
+      interactiveHint?: never;
+    }
+  | {
+      type: 'assertion-reasoning';
+      assertion: string;
+      reason: string;
+      answer: 'A' | 'B' | 'C' | 'D';
       errorDescription: string;
       hint: string;
       interactiveHint?: never;

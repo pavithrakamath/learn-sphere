@@ -4,20 +4,25 @@
     "description": "Explore the properties of spherical mirrors and lenses.",
     "questions": [
         {
-            "text": "A spherical mirror with a reflecting surface that curves inwards is called a...",
+            "text": "A spherical mirror with a reflecting surface that curves inwards, like the inside of this spoon, is called a...",
             "type": "multiple-choice",
+            "image": {
+                "src": "https://picsum.photos/seed/spooninner/600/400",
+                "alt": "The inner, concave side of a shiny metal spoon.",
+                "data-ai-hint": "spoon reflection"
+            },
             "options": ["Convex mirror", "Plane mirror", "Concave mirror", "Lens"],
             "answer": "Concave mirror",
             "errorDescription": "The student needs to remember the basic definition of a concave mirror. 'Cave' can be a mnemonic for curving inwards.",
             "hint": "Think of the shape of a cave opening. It curves inwards. A mirror with this shape shares the same name."
         },
         {
-            "text": "The side-view mirrors on vehicles are typically which type of mirror?",
-            "type": "multiple-choice",
-            "options": ["Concave mirror", "Convex mirror", "Plane mirror", "A combination of mirrors"],
-            "answer": "Convex mirror",
-            "errorDescription": "The student does not recall the application of convex mirrors for vehicle side-view mirrors.",
-            "hint": "Vehicle side-view mirrors need to provide a wide field of view to see as much of the road behind as possible. Which type of mirror curves outwards to gather more light and give a wider view?"
+            "type": "assertion-reasoning",
+            "assertion": "The side-view mirrors on vehicles are typically convex mirrors.",
+            "reason": "Convex mirrors provide a wider field of view, allowing the driver to see more of the road behind them.",
+            "answer": "A",
+            "errorDescription": "The student does not recall the application and reasoning for using convex mirrors in vehicles.",
+            "hint": "Vehicle side-view mirrors need to show as much of the road as possible. Does a convex mirror (which bulges outwards) gather more light to give a wider view? And is this the reason they are used?"
         },
         {
             "text": "When you hold a concave mirror very close to your face, your image appears...",
@@ -36,12 +41,23 @@
             "hint": "This is a fundamental law of how light behaves. When a ray of light hits a smooth surface, it bounces off at the exact same angle it came in at, relative to the 'normal' line. So the two angles are always..."
         },
         {
-            "text": "Which type of mirror can be used to focus sunlight and burn a piece of paper?",
-            "type": "multiple-choice",
-            "options": ["Convex mirror", "Plane mirror", "Concave mirror", "Any mirror"],
-            "answer": "Concave mirror",
-            "errorDescription": "The student needs to understand which mirror type converges light.",
-            "hint": "To burn paper with sunlight, you need to concentrate the sun's rays onto a single small spot. One type of mirror brings parallel light rays together (converges them), while the other spreads them out (diverges them). Which one brings them together?"
+            "type": "match-the-following",
+            "text": "Match the type of mirror or lens to its primary characteristic.",
+            "stems": ["Concave Mirror", "Convex Mirror", "Convex Lens", "Concave Lens"],
+            "options": [
+                "Converges light rays, can form real or virtual images.",
+                "Diverges light rays, always forms a smaller, virtual image.",
+                "Converges light rays, used as a magnifying glass.",
+                "Diverges light rays, always forms a smaller, virtual image."
+            ],
+            "answer": {
+                "Concave Mirror": "Converges light rays, can form real or virtual images.",
+                "Convex Mirror": "Diverges light rays, always forms a smaller, virtual image.",
+                "Convex Lens": "Converges light rays, used as a magnifying glass.",
+                "Concave Lens": "Diverges light rays, always forms a smaller, virtual image."
+            },
+            "errorDescription": "The student is confusing the properties of mirrors and lenses, particularly which ones converge light and which ones diverge light.",
+            "hint": "Remember the shapes: 'Cave' shapes (concave) and bulging shapes (convex) both tend to converge light. Outward-bulging mirrors and inward-curving lenses diverge light. A magnifying glass is a convex lens."
         },
         {
             "text": "A lens that is thicker in the middle and thinner at the edges is called a...",

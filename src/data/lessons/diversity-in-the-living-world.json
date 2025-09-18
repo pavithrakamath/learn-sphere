@@ -4,44 +4,73 @@
     "description": "Discover the variety of life forms and their habitats.",
     "questions": [
         {
-            "text": "Based on its characteristics (medium height, hard but thin woody stem, branches near the ground), how would you classify a rose plant?",
+            "text": "Based on its characteristics (medium height, hard but thin woody stem, branches near the ground), how would you classify this plant?",
             "type": "multiple-choice",
+            "image": {
+                "src": "https://picsum.photos/seed/rosebush/600/400",
+                "alt": "A rose bush with pink flowers.",
+                "data-ai-hint": "rose bush"
+            },
             "options": ["Herb", "Shrub", "Tree", "Creeper"],
             "answer": "Shrub",
             "errorDescription": "The student may be confusing the definitions of herbs, shrubs, and trees. A shrub is a medium-sized plant with a hard, woody stem that branches near the ground.",
             "hint": "Let's review the plant types! Trees are very tall with thick, hard stems. Herbs are small with soft, green stems. Shrubs are in-between, with hard, woody stems that are not as thick as a tree's."
         },
         {
-            "text": "A plant has leaves with parallel venation (veins run parallel to each other). What type of root system does this plant most likely have?",
+            "text": "This leaf shows veins running parallel to each other. What type of root system does this plant most likely have?",
             "type": "multiple-choice",
+             "image": {
+                "src": "https://picsum.photos/seed/bananaleaf/600/400",
+                "alt": "A close-up of a banana leaf showing parallel veins.",
+                "data-ai-hint": "banana leaf"
+            },
             "options": ["Taproot", "Fibrous root", "A single thick root", "No roots"],
             "answer": "Fibrous root",
             "errorDescription": "The student needs to remember the general relationship between leaf venation and root type. Parallel venation is typically associated with fibrous roots.",
             "hint": "There's a neat connection between a plant's leaves and its roots. Plants with parallel veins in their leaves (like grass or banana) usually have a root system that is a bunch of thin, similar-sized roots. What is this root system called?"
         },
         {
-            "text": "A plant's leaves show a net-like pattern of veins on both sides of a main vein. What is this pattern called, and what root system does it usually have?",
+            "text": "This leaf shows a net-like pattern of veins. What is this pattern called, and what root system does it usually have?",
             "type": "multiple-choice",
+            "image": {
+                "src": "https://picsum.photos/seed/hibiscusleaf/600/400",
+                "alt": "A close-up of a hibiscus leaf showing reticulate venation.",
+                "data-ai-hint": "hibiscus leaf"
+            },
             "options": ["Parallel venation and fibrous roots", "Reticulate venation and taproot", "Parallel venation and taproot", "Reticulate venation and fibrous roots"],
             "answer": "Reticulate venation and taproot",
             "errorDescription": "The student is confusing the terms or the relationship between venation and root type.",
             "hint": "The 'net-like' pattern is called reticulate venation. Plants with these kinds of leaves (like hibiscus or neem) usually have one main, thick root with smaller roots branching off it. What is this type of root system called?"
         },
         {
-            "text": "A plant seed that can be easily split into two parts (cotyledons), like a chickpea (chana), is called a...",
+            "text": "Why does a camel in a hot desert have long legs and wide hooves, as seen in the picture?",
             "type": "multiple-choice",
-            "options": ["Monocotyledon (monocot)", "Dicotyledon (dicot)", "Seedless plant", "Fibrous plant"],
-            "answer": "Dicotyledon (dicot)",
-            "errorDescription": "The student needs to learn the definition of monocots and dicots based on the number of cotyledons.",
-            "hint": "The prefix 'di-' means two. Since the seed has two cotyledons, it is called a dicotyledon, or 'dicot' for short."
-        },
-        {
-            "text": "Why does a camel in a hot desert have long legs and wide hooves?",
-            "type": "multiple-choice",
+            "image": {
+                "src": "https://picsum.photos/seed/cameldesert/600/400",
+                "alt": "A camel walking in a sandy desert.",
+                "data-ai-hint": "camel desert"
+            },
             "options": ["To run faster than other animals", "To help it swim during rare floods", "To keep its body away from the hot sand and to walk on sand without sinking", "To make it look taller"],
             "answer": "To keep its body away from the hot sand and to walk on sand without sinking",
             "errorDescription": "The student is not connecting the camel's physical features to the specific challenges of its desert habitat.",
             "hint": "Think about the challenges of a sandy desert. The ground is very hot, and it's easy to sink into the soft sand. How would long legs and wide feet help with these specific problems?"
+        },
+        {
+            "type": "match-the-following",
+            "text": "Match the plant type with its correct description.",
+            "stems": ["Tree", "Shrub", "Herb"],
+            "options": [
+                "Typically small with soft and green stems.",
+                "Medium height, hard but thin woody stem, branches near the ground.",
+                "Very tall with thick, hard, woody stems and branches higher up."
+            ],
+            "answer": {
+                "Tree": "Very tall with thick, hard, woody stems and branches higher up.",
+                "Shrub": "Medium height, hard but thin woody stem, branches near the ground.",
+                "Herb": "Typically small with soft and green stems."
+            },
+            "errorDescription": "The student needs to review the definitions of herbs, shrubs, and trees based on their stem type and height.",
+            "hint": "Remember the key differences: Trees are the tallest with thick woody stems. Herbs are the smallest with soft green stems. Shrubs are in the middle with woody, but thinner, stems."
         },
         {
             "text": "The special features that enable a plant or animal to survive in its particular environment are called...",
@@ -60,12 +89,12 @@
             "hint": "This word describes the specific place that provides an organism with everything it needs to survive, like food, water, and shelter. For a fish, it's the ocean; for a monkey, it's the forest."
         },
         {
-            "text": "The conical shape and sloping branches of a Deodar tree are adaptations for which type of environment?",
-            "type": "multiple-choice",
-            "options": ["Hot deserts", "Oceans", "Snowy mountains", "Grasslands"],
-            "answer": "Snowy mountains",
+            "type": "assertion-reasoning",
+            "assertion": "The conical shape and sloping branches of a Deodar tree are adaptations for snowy mountains.",
+            "reason": "This shape helps the snow to slide off easily, preventing the branches from breaking under the weight.",
+            "answer": "A",
             "errorDescription": "The student is not connecting the tree's shape to its function in a specific climate.",
-            "hint": "Think about what happens in cold, mountainous regions. A lot of snow falls. How would a cone shape and sloping branches help a tree deal with the weight of heavy snow?"
+            "hint": "Think about what happens in cold, mountainous regions. A lot of snow falls. How would a cone shape and sloping branches help a tree deal with the weight of heavy snow? Does the reason correctly explain why the assertion is true?"
         },
         {
             "text": "Which of the following is an example of a terrestrial habitat?",

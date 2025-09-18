@@ -1,3 +1,4 @@
+
 'use client';
 
 import type { Question } from '@/lib/lessons';
@@ -5,6 +6,8 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
 import { Input } from '@/components/ui/input';
 import { LessonBarChart } from './LessonBarChart';
+import { MatchTheFollowing } from './MatchTheFollowing';
+import Image from 'next/image';
 
 interface QuestionRendererProps {
   question: Question;
@@ -19,6 +22,14 @@ export function QuestionRenderer({
   onAnswerChange,
   isCorrect,
 }: QuestionRendererProps) {
+
+  const handleMatchChange = (stem: string, option: string) => {
+    const currentAnswers = userAnswer ? JSON.parse(userAnswer) : {};
+    const newAnswers = { ...currentAnswers, [stem]: option };
+    onAnswerChange(JSON.stringify(newAnswers));
+  };
+
+
   const renderInput = () => {
     switch (question.type) {
       case 'multiple-choice':
@@ -39,6 +50,44 @@ export function QuestionRenderer({
             ))}
           </RadioGroup>
         );
+      case 'assertion-reasoning':
+        return (
+          <RadioGroup
+            value={userAnswer}
+            onValueChange={onAnswerChange}
+            className="mt-4 space-y-2"
+            disabled={isCorrect}
+          >
+            <div className="flex items-center space-x-2">
+                <RadioGroupItem value="A" id="A" />
+                <Label htmlFor="A" className='font-normal'>Both Assertion and Reason are correct, and Reason is the correct explanation for Assertion.</Label>
+            </div>
+             <div className="flex items-center space-x-2">
+                <RadioGroupItem value="B" id="B" />
+                <Label htmlFor="B" className='font-normal'>Both Assertion and Reason are correct, but Reason is not the correct explanation for Assertion.</Label>
+            </div>
+             <div className="flex items-center space-x-2">
+                <RadioGroupItem value="C" id="C" />
+                <Label htmlFor="C" className='font-normal'>Assertion is correct, but Reason is incorrect.</Label>
+            </div>
+             <div className="flex items-center space-x-2">
+                <RadioGroupItem value="D" id="D" />
+                <Label htmlFor="D" className='font-normal'>Both Assertion and Reason are incorrect.</Label>
+            </div>
+          </RadioGroup>
+        );
+      case 'match-the-following':
+         const userAnswers = userAnswer ? JSON.parse(userAnswer) : {};
+        return (
+            <MatchTheFollowing 
+                stems={question.stems}
+                options={question.options}
+                userAnswers={userAnswers}
+                onAnswerChange={handleMatchChange}
+                isCorrect={isCorrect}
+                correctAnswers={question.answer}
+            />
+        )
       case 'chart':
         // For chart questions, the "input" is the chart itself.
         // We show a disabled text input when the answer is correct for clarity.
@@ -93,10 +142,43 @@ export function QuestionRenderer({
     }
     return null;
   }
+  
+  const renderText = () => {
+    if (question.type === 'assertion-reasoning') {
+        return (
+            <>
+                <p className="font-code text-lg pt-2"><strong className='font-bold'>Assertion:</strong> {question.assertion}</p>
+                <p className="font-code text-lg pt-2"><strong className='font-bold'>Reason:</strong> {question.reason}</p>
+            </>
+        )
+    }
+     if (question.type !== 'chart') {
+         return <p className="font-code text-xl pt-2">{question.text}</p>
+     }
+     return null;
+  }
+  
+   const renderImage = () => {
+    if (question.image) {
+      return (
+        <div className="my-4 relative h-64">
+          <Image
+            src={question.image.src}
+            alt={question.image.alt}
+            fill
+            className="object-contain rounded-md"
+            data-ai-hint={question.image['data-ai-hint']}
+          />
+        </div>
+      );
+    }
+    return null;
+  };
 
   return (
     <>
-      <p className="font-code text-xl pt-2">{question.text}</p>
+      {renderText()}
+      {renderImage()}
       {renderChart()}
       {renderInput()}
     </>
