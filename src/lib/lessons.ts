@@ -18,6 +18,11 @@ import {
   PenTool,
   Puzzle,
   Ruler,
+  Leaf,
+  Magnet,
+  FlaskConical,
+  Beaker,
+  Dna,
 } from 'lucide-react';
 import fs from 'fs/promises';
 import path from 'path';
@@ -42,7 +47,7 @@ export type InteractiveHint =
     }
   | {
       type: 'symmetry-visualizer';
-      shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel';
+      shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel' | 'equilateral-triangle';
     }
   | {
       type: 'fraction-visualizer';
@@ -122,6 +127,11 @@ const icons: Record<string, LucideIcon> = {
   'the-other-side-of-zero': Binary,
   'basic-geometrical-ideas': PenTool,
   'understanding-elementary-shapes': Puzzle,
+  'diversity-in-the-living-world': Leaf,
+  'exploring-magnets': Magnet,
+  'materials-around-us': FlaskConical,
+  'methods-of-separation': Beaker,
+  'living-creatures': Dna,
 };
 
 export function getIconForLesson(slug: string): LucideIcon {
