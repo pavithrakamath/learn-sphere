@@ -234,16 +234,26 @@ export async function getLessonsBySubject(subjectSlug: string): Promise<Omit<Les
 }
 
 
-export async function getLessonBySlug(slug: string): Promise<Omit<Lesson, 'subject'> | undefined> {
+export async function getLessonBySlug(slug: string): Promise<Lesson | undefined> {
   const filePath = path.join(lessonsDirectory, `${slug}.json`);
   try {
     const fileContents = await fs.readFile(filePath, 'utf8');
     const data = JSON.parse(fileContents);
+
+    let subjectSlug = '';
+    for (const key in subjects) {
+        if (subjects[key as keyof typeof subjects].lessons.includes(slug)) {
+            subjectSlug = key;
+            break;
+        }
+    }
+
     return {
       slug,
       title: data.title,
       description: data.description,
       questions: data.questions as Question[],
+      subject: subjectSlug,
     };
   } catch (e) {
     console.error(`Could not load lesson data for slug: ${slug}`, e);

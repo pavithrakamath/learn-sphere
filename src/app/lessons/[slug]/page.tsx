@@ -39,7 +39,7 @@ export default async function LessonPage({ params }: LessonPageProps) {
           
           {params.slug === 'symmetry' && <SymmetryIntro />}
 
-          <LessonView lesson={lesson} />
+          <LessonView lesson={lesson} subjectSlug={lesson.subject} />
 
         </div>
       </main>

@@ -17,12 +17,13 @@ import { FractionVisualizer } from './FractionVisualizer';
 import { CollatzVisualizer } from './CollatzVisualizer';
 
 interface LessonViewProps {
-  lesson: Lesson;
+  lesson: Omit<Lesson, 'subject'>;
+  subjectSlug: string;
 }
 
 type AnswerStatus = 'correct' | 'incorrect' | 'unanswered';
 
-export function LessonView({ lesson }: LessonViewProps) {
+export function LessonView({ lesson, subjectSlug }: LessonViewProps) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [userAnswer, setUserAnswer] = useState('');
   const [answerStatus, setAnswerStatus] = useState<AnswerStatus>('unanswered');
@@ -42,7 +43,7 @@ export function LessonView({ lesson }: LessonViewProps) {
             </CardContent>
              <CardFooter>
                  <Button asChild variant="outline">
-                    <Link href="/">Back to Lessons</Link>
+                    <Link href={`/${subjectSlug}`}>Back to Lessons</Link>
                  </Button>
             </CardFooter>
         </Card>
@@ -111,7 +112,7 @@ export function LessonView({ lesson }: LessonViewProps) {
               setShowExplanation(false);
             }}>Try Again</Button>
           <Button asChild variant="outline">
-            <Link href="/">Choose Another Lesson</Link>
+            <Link href={`/${subjectSlug}`}>Choose Another Lesson</Link>
           </Button>
         </CardFooter>
       </Card>
