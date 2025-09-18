@@ -1,132 +1,92 @@
-
 {
     "title": "Materials Around Us",
-    "description": "Explore pressure, wind, storms and cyclones.",
+    "description": "Learn about the properties of different materials like hardness, lustre, and solubility.",
     "questions": [
         {
-            "text": "Why does a bag with broad straps feel more comfortable to carry than a bag with narrow straps, even if they have the same weight?",
+            "text": "Any substance that is used to create an object is called a...",
             "type": "multiple-choice",
-            "options": [
-                "The broad straps are lighter.",
-                "The broad straps increase the area over which the force acts, reducing the pressure.",
-                "The narrow straps are made of a harder material.",
-                "The broad straps change the weight of the bag."
-            ],
-            "answer": "The broad straps increase the area over which the force acts, reducing the pressure.",
-            "errorDescription": "The student needs to understand the relationship between force, area, and pressure. Pressure = Force / Area.",
-            "hint": "Think about the formula for pressure: Pressure = Force / Area. The force (the weight of the bag) is the same in both cases. If you increase the area (by using broader straps), what happens to the pressure?"
+            "options": ["Matter", "Material", "Solid", "Object"],
+            "answer": "Material",
+            "errorDescription": "The student needs to understand the basic definition of a material as something used to make things.",
+            "hint": "Think about what a chair is made of. It could be wood, plastic, or metal. The word we use for the 'stuff' that things are made from is..."
         },
         {
-            "text": "Why is the base of a dam made much broader than its top?",
+            "text": "Why is a tumbler for drinking water not made of cloth?",
             "type": "multiple-choice",
-            "options": [
-                "For aesthetic design.",
-                "To make it easier to walk on top.",
-                "To withstand the greater water pressure at the bottom.",
-                "To save construction materials."
-            ],
-            "answer": "To withstand the greater water pressure at the bottom.",
-            "errorDescription": "The student does not understand that water pressure increases with depth.",
-            "hint": "The pressure exerted by a liquid increases with its depth. The water at the bottom of the dam exerts a much larger force than the water at the top. The broad base provides the necessary strength to resist this immense pressure."
+            "options": ["Cloth is not strong enough.", "Cloth cannot hold water.", "Cloth is too expensive.", "Cloth is not a natural material."],
+            "answer": "Cloth cannot hold water.",
+            "errorDescription": "The student needs to connect the properties of a material to its use. A tumbler must be able to hold liquids.",
+            "hint": "What is the main purpose of a tumbler? It's to hold a liquid like water. Think about what would happen if you poured water into a container made of cloth. The material for a tumbler must have the property of being able to contain a liquid without it leaking."
         },
         {
-            "text": "When you suck on a straw to drink juice, which force pushes the liquid up the straw?",
-            "type": "multiple-choice",
-            "options": [
-                "The force of your suction pulling the liquid up.",
-                "Atmospheric pressure pushing down on the surface of the juice.",
-                "The weight of the juice itself.",
-                "Magnetic force from the Earth."
-            ],
-            "answer": "Atmospheric pressure pushing down on the surface of the juice.",
-            "errorDescription": "The student has a common misconception about how suction works. It's not a pulling force, but a result of a pressure difference.",
-            "hint": "When you suck on a straw, you lower the air pressure inside the straw. The air pressure outside the straw, which is pushing down on the surface of the juice, is now higher. This higher outside pressure pushes the juice up into the low-pressure area inside your straw."
+            "type": "assertion-reasoning",
+            "assertion": "Materials with shiny surfaces, like freshly cut iron, are said to have a lustrous appearance.",
+            "reason": "Lustre is a property typically associated with metals.",
+            "answer": "A",
+            "errorDescription": "The student needs to understand the term 'lustre' and which category of materials usually exhibits this property.",
+            "hint": "Let's examine the statements. 'Lustre' is the scientific word for a shiny appearance. Is it true that metals are usually shiny? And does this reason correctly explain the assertion?"
         },
         {
-            "text": "Air moves from a region of ___ pressure to a region of ___ pressure.",
+            "text": "Materials through which you can see clearly are called...",
             "type": "multiple-choice",
-            "options": [
-                "low, high",
-                "high, low",
-                "equal, equal",
-                "It does not move based on pressure."
-            ],
-            "answer": "high, low",
-            "errorDescription": "This is a fundamental principle of wind and air movement that the student needs to remember.",
-            "hint": "Think of a balloon you've just inflated but haven't tied. The air pressure inside is high. When you let go, the air rushes out into the lower-pressure room. The same principle applies to weather systems."
+            "options": ["Opaque", "Translucent", "Transparent", "Lustrous"],
+            "answer": "Transparent",
+            "errorDescription": "The student is confusing the terms transparent, translucent, and opaque.",
+            "hint": "Think of a clean glass window. You can see everything on the other side perfectly. What is the scientific term for a material like this?"
         },
         {
-            "text": "Why might a weak roof be blown off by high-speed winds during a storm?",
+            "text": "What happens when you mix sugar in water and stir it?",
             "type": "multiple-choice",
-            "options": [
-                "The wind physically lifts it like a piece of paper.",
-                "High-speed wind creates low pressure above the roof, and the higher pressure inside the house pushes it up.",
-                "Rain makes the roof heavier, causing it to collapse.",
-                "The wind creates high pressure above the roof, pushing it down."
-            ],
-            "answer": "High-speed wind creates low pressure above the roof, and the higher pressure inside the house pushes it up.",
-            "errorDescription": "The student needs to understand the principle that high-speed winds are accompanied by reduced air pressure (Bernoulli's principle).",
-            "hint": "This is a surprising effect of wind! A scientist named Bernoulli discovered that fast-moving air has lower pressure than still air. When wind blows quickly over your roof, the pressure above the roof drops. The normal, higher pressure air inside your house can then push the roof upwards."
+            "options": ["The sugar floats on top.", "The sugar sinks to the bottom.", "The sugar disappears (dissolves).", "The water changes color."],
+            "answer": "The sugar disappears (dissolves).",
+            "errorDescription": "The student needs to understand the concept of solubility.",
+            "hint": "Remember making lemonade or shikanji. When you add sugar and stir, you can't see the sugar crystals anymore, but you can taste that the water is sweet. We say the sugar has 'dissolved'. What does that mean it has done?"
         },
         {
-            "text": "What causes the loud sound of thunder during a thunderstorm?",
-            "type": "multiple-choice",
-            "options": [
-                "The sound of clouds crashing into each other.",
-                "The rapid heating and expansion of air caused by a lightning strike.",
-                "The sound of heavy rain hitting the ground.",
-                "Echoes from the mountains."
-            ],
-            "answer": "The rapid heating and expansion of air caused by a lightning strike.",
-            "errorDescription": "The student needs to understand the physical process that creates thunder.",
-            "hint": "A lightning bolt is incredibly hot! It instantly heats the air around it to extreme temperatures. This causes the air to expand explosively, creating a powerful shockwave that we hear as thunder."
+            "type": "match-the-following",
+            "text": "Match the material with its property.",
+            "stems": ["Glass Tumbler", "Wooden Door", "Butter Paper", "Iron Nail"],
+            "options": ["Opaque", "Transparent", "Translucent", "Hard"],
+            "answer": {
+                "Glass Tumbler": "Transparent",
+                "Wooden Door": "Opaque",
+                "Butter Paper": "Translucent",
+                "Iron Nail": "Hard"
+            },
+            "errorDescription": "The student needs to correctly associate common objects with their material properties (transparency and hardness).",
+            "hint": "Think about each object. Can you see through it clearly, partially, or not at all? Is it easy to scratch or compress? Match each object to the best description."
         },
         {
-            "text": "What is the calm, low-pressure center of a cyclone called?",
+            "text": "Materials which can be compressed or scratched easily are called...",
             "type": "multiple-choice",
-            "options": ["The storm surge", "The wall", "The eye", "The vortex"],
-            "answer": "The eye",
-            "errorDescription": "The student needs to know the basic terminology for the structure of a cyclone.",
-            "hint": "It's the most famous feature of a hurricane or cyclone. While fierce winds and heavy rain swirl around it, this central spot is strangely calm. What is it called?"
+            "options": ["Hard", "Soft", "Lustrous", "Soluble"],
+            "answer": "Soft",
+            "errorDescription": "The student needs to recall the definition of a soft material.",
+            "hint": "Think about the difference between a sponge and a rock. One is easy to squeeze, the other is not. What word do we use to describe materials that are easy to compress?"
         },
         {
-            "text": "Why are overhead water tanks placed at a height?",
+            "text": "Which of these materials is insoluble in water?",
             "type": "multiple-choice",
-            "options": [
-                "To keep the water cool.",
-                "To increase the water pressure in the taps below.",
-                "To make them easier to see.",
-                "To protect them from ground-level damage."
-            ],
-            "answer": "To increase the water pressure in the taps below.",
-            "errorDescription": "The student does not understand that liquid pressure increases with the height of the liquid column.",
-            "hint": "The pressure exerted by a liquid at a certain point depends on the height of the liquid column above it. By placing the tank high up, you increase the height of the water column, which in turn increases the pressure, giving you a strong flow from your taps."
+            "options": ["Salt", "Sugar", "Sand", "Lemon Juice"],
+            "answer": "Sand",
+            "errorDescription": "The student needs to identify a material that does not dissolve in water.",
+            "hint": "Insoluble means it will not disappear or mix completely when you stir it in water. If you mix sand and water at the beach, what happens to the sand after a while? Does it disappear, or does it settle at the bottom?"
         },
         {
-            "text": "A device installed on tall buildings to protect them from lightning is called a...",
+            "text": "Anything that occupies space and has mass is called...",
             "type": "multiple-choice",
-            "options": [
-                "Weather vane",
-                "Anemometer",
-                "Lightning conductor",
-                "Electromagnet"
-            ],
-            "answer": "Lightning conductor",
-            "errorDescription": "The student needs to identify the purpose of a lightning conductor.",
-            "hint": "This is a safety device. It's a metal rod that provides an easy, safe path for the electrical charge from a lightning strike to travel into the ground, preventing damage to the building. What is it called?"
+            "options": ["Material", "Matter", "Volume", "Lustre"],
+            "answer": "Matter",
+            "errorDescription": "The student needs to know the scientific definition of matter.",
+            "hint": "This is a fundamental concept in science. It's the general term for all the 'stuff' in the universe, from a tiny grain of sand to a giant star. It has to have two properties: it takes up space and it has mass."
         },
         {
-            "text": "What is the main reason cyclones form over warm ocean waters?",
+            "text": "Materials through which objects can be seen, but not clearly, are known as...",
             "type": "multiple-choice",
-            "options": [
-                "The water is calmer there.",
-                "The warm, moist air above the ocean rises, creating a low-pressure area that fuels the storm.",
-                "The salt in the water helps the storm spin.",
-                "There is less wind over the ocean."
-            ],
-            "answer": "The warm, moist air above the ocean rises, creating a low-pressure area that fuels the storm.",
-            "errorDescription": "The student needs to understand the energy source and formation process of a cyclone.",
-            "hint": "Cyclones are like giant heat engines. They draw their energy from warm, moist air. When this air rises and the water vapor condenses into rain, it releases a huge amount of heat, which makes the storm even more powerful."
+            "options": ["Transparent", "Opaque", "Translucent", "Soluble"],
+            "answer": "Translucent",
+            "errorDescription": "The student is confusing translucent with transparent or opaque.",
+            "hint": "Think about frosted glass on a bathroom window. You can see light and blurry shapes through it, but you can't see the details clearly. What is the term for this type of material?"
         }
     ]
 }
