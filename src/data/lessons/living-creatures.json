@@ -25,15 +25,7 @@
             "options": ["Sunlight, soil, and fertilizer", "Water, air, and darkness", "Water, air, and a suitable temperature", "Air, sunlight, and soil"],
             "answer": "Water, air, and a suitable temperature",
             "errorDescription": "The student needs to recall the essential conditions for germination. While sunlight is needed for a plant to grow, it is not always required for the initial germination of the seed.",
-            "hint": "Think about Activity 10.2 in the book. The seeds in Pot D germinated well with moist soil (water and air) and sunlight. The seeds in Pot C also germinated with moist soil but in the dark. This shows sunlight isn't always necessary at first. The seeds in Pot A (no water) and Pot B (too much water, no air) did not germinate. What are the key things the successful pots had in common?"
-        },
-        {
-            "text": "In which direction does the shoot of a plant generally grow?",
-            "type": "multiple-choice",
-            "options": ["Towards darkness", "Downwards, into the soil", "Towards sunlight", "Randomly"],
-            "answer": "Towards sunlight",
-            "errorDescription": "The student needs to remember the general growth patterns of a plant's shoot.",
-            "hint": "The shoot is the part of the plant that becomes the stem and leaves. What do leaves need to make food for the plant through photosynthesis? The shoot grows towards this essential source of energy."
+            "hint": "Think about the experiments in the book. The seeds germinated with moist soil (water and air) in both light and dark conditions. The seeds without water, or with too much water (blocking air), did not germinate. What are the key things the successful pots had in common?"
         },
         {
             "text": "The process of removing waste products from the body is called...",
@@ -44,28 +36,38 @@
             "hint": "Living things produce waste materials that would be harmful if they stayed inside. The body has systems to get rid of these wastes. What is this process called?"
         },
         {
-            "text": "Which stage comes after the larva stage in the life cycle of a mosquito?",
-            "type": "multiple-choice",
-            "options": ["Egg", "Adult", "Pupa", "Spawn"],
-            "answer": "Pupa",
-            "errorDescription": "The student is confused about the sequence of a mosquito's life cycle.",
-            "hint": "The life cycle of a mosquito has four distinct stages. It starts with an egg, then hatches into a larva that lives in water. After the larva stage, it transforms into another non-feeding stage before finally becoming a flying adult. What is this intermediate stage called?"
+            "type": "assertion-reasoning",
+            "assertion": "Water is essential for seed germination.",
+            "reason": "Water softens the seed coat and helps the tiny embryo inside to develop into a plant.",
+            "answer": "A",
+            "errorDescription": "The student needs to connect the need for water with its function in germination.",
+            "hint": "First, is the assertion true? Do seeds need water? Second, is the reason true? Does water soften the seed coat? Finally, does the reason correctly explain why the assertion is true? If all these are correct, the answer is A."
         },
         {
-            "text": "A tadpole is the larval stage of which animal?",
-            "type": "multiple-choice",
-            "options": ["Butterfly", "Mosquito", "Fish", "Frog"],
-            "answer": "Frog",
-            "errorDescription": "The student needs to associate the term 'tadpole' with the correct animal's life cycle.",
-            "hint": "This creature looks like a small fish, lives in water, and breathes through gills. As it grows, it develops legs and lungs and eventually loses its tail to live on land. This is the young form of a common amphibian."
+            "text": "The tiny pores on the surface of leaves that help plants in taking air in and out are called ______.",
+            "type": "text",
+            "answer": "stomata",
+            "errorDescription": "The student needs to recall the specific term for the pores on leaves used for gas exchange.",
+            "hint": "These microscopic openings, usually on the underside of leaves, are crucial for the process of respiration and photosynthesis in plants. What is the name for these pores?"
         },
         {
-            "text": "Why do farmers often use winnowing?",
-            "type": "multiple-choice",
-            "options": ["To separate grains from stalks", "To separate heavier grains from lighter husk", "To separate small stones from grains by hand", "To grind grains into flour"],
-            "answer": "To separate heavier grains from lighter husk",
-            "errorDescription": "The student is confusing different methods of separation.",
-            "hint": "Winnowing uses wind or blowing air. The wind carries away the light components, while the heavier components fall down. Which two parts of a harvested crop does this method separate?"
+            "type": "match-the-following",
+            "text": "Match the stage of a frog's life cycle with its description.",
+            "stems": ["Spawn", "Tadpole", "Froglet", "Adult Frog"],
+            "options": [
+                "Lives on land and in water, has strong legs.",
+                "Looks like a tiny frog but still has a tail.",
+                "A jelly-like cluster of eggs.",
+                "Lives in water, breathes through gills, and has a long tail."
+            ],
+            "answer": {
+                "Spawn": "A jelly-like cluster of eggs.",
+                "Tadpole": "Lives in water, breathes through gills, and has a long tail.",
+                "Froglet": "Looks like a tiny frog but still has a tail.",
+                "Adult Frog": "Lives on land and in water, has strong legs."
+            },
+            "errorDescription": "The student is confusing the different stages of a frog's life cycle.",
+            "hint": "Remember the sequence of a frog's life. It starts as eggs in the water (spawn), hatches into a fish-like creature (tadpole), grows legs (froglet), and finally becomes a frog that can live on land."
         },
         {
             "text": "When a living being is no longer able to show any characteristics of life, it is considered...",
@@ -76,12 +78,25 @@
             "hint": "A rock is non-living; it was never alive. But a tree or an animal was once alive and showed all the characteristics of life. What do we call it when those life processes stop permanently?"
         },
         {
-            "text": "What is the primary function of a mosquito pupa's frequent trips to the water surface?",
+            "text": "A tadpole is the larval stage of which animal?",
             "type": "multiple-choice",
-            "options": ["To find food", "To escape from predators", "To breathe air", "To warm up in the sun"],
-            "answer": "To breathe air",
-            "errorDescription": "The student needs to understand the respiratory needs of the aquatic stages of a mosquito.",
-            "hint": "Even though larvae and pupae live in water, they are air-breathing creatures. They have special tubes to take in air. Why must they keep coming up to the surface?"
+            "options": ["Butterfly", "Mosquito", "Fish", "Frog"],
+            "answer": "Frog",
+            "errorDescription": "The student needs to associate the term 'tadpole' with the correct animal's life cycle.",
+            "hint": "This creature looks like a small fish, lives in water, and breathes through gills. As it grows, it develops legs and lungs and eventually loses its tail to live on land. This is the young form of a common amphibian."
+        },
+        {
+            "type": "text",
+            "text": "List the 7 essential characteristics of living beings mentioned in the chapter. (Separate your answers with commas, e.g., Answer1, Answer2, ...)",
+            "answer": [
+                "movement, need for food, growth, respiration, reproduction, excretion, respond to stimuli",
+                "movement, growth, need for food, respiration, reproduction, excretion, respond to stimuli",
+                "movement, need for food, growth, reproduction, respiration, excretion, respond to stimuli",
+                "movement, need for food, growth, respiration, excretion, reproduction, respond to stimuli",
+                "need for food, movement, growth, respiration, reproduction, excretion, respond to stimuli"
+            ],
+            "errorDescription": "The student needs to recall all seven fundamental characteristics of life discussed in the chapter.",
+            "hint": "Think back to the summary in the chapter. Living things share a set of common traits. The list includes how they get energy, how they change over time, how they react to their environment, how they continue their species, and more. Try to remember all seven."
         }
     ]
 }
