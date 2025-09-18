@@ -26,6 +26,7 @@ import {
   Dna,
   Book,
   Atom,
+  Wind,
 } from 'lucide-react';
 import fs from 'fs/promises';
 import path from 'path';
@@ -135,7 +136,7 @@ const icons: Record<string, LucideIcon> = {
   // Science
   'diversity-in-the-living-world': Leaf,
   'exploring-magnets': Magnet,
-  'materials-around-us': FlaskConical,
+  'materials-around-us': Wind,
   'methods-of-separation': Beaker,
   'living-creatures': Dna,
 };
