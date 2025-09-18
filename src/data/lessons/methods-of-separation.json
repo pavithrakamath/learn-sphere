@@ -2,5 +2,97 @@
 {
     "title": "Methods of Separation in Everyday Life",
     "description": "Learn techniques to separate mixtures and substances.",
-    "questions": []
+    "questions": [
+        {
+            "text": "When Malli removes whole black peppers from his pulao, which method of separation is he using?",
+            "type": "multiple-choice",
+            "options": ["Threshing", "Handpicking", "Sieving", "Winnowing"],
+            "answer": "Handpicking",
+            "errorDescription": "The student is confusing different manual separation techniques. Handpicking is used for removing small quantities of visibly different impurities.",
+            "hint": "This method is used when unwanted items are few, and can be easily picked out by hand based on differences in size or color."
+        },
+        {
+            "text": "The process of beating stalks on a log to separate grains is called...",
+            "type": "multiple-choice",
+            "options": ["Winnowing", "Sieving", "Threshing", "Handpicking"],
+            "answer": "Threshing",
+            "errorDescription": "The student is mixing up the terms for separating grain from stalks and separating husk from grain.",
+            "hint": "This is the first step after harvesting to loosen the grains from the plant stalks. It's a forceful process."
+        },
+        {
+            "text": "Winnowing separates heavier and lighter components of a mixture by using...",
+            "type": "multiple-choice",
+            "options": ["Water", "Heat", "A sieve", "Wind or blowing air"],
+            "answer": "Wind or blowing air",
+            "errorDescription": "The student needs to understand the principle behind winnowing.",
+            "hint": "Think about what carries the lighter component (like husk) away while leaving the heavier component (like grain) to fall down. The clue is in the name 'winnowing'."
+        },
+        {
+            "type": "assertion-reasoning",
+            "assertion": "Sieving is used to separate bran from wheat flour.",
+            "reason": "Sieving works because the components of the mixture have different particle sizes.",
+            "answer": "A",
+            "errorDescription": "The student may not understand the principle of sieving or why it's used for flour.",
+            "hint": "Does a sieve have holes? What passes through and what stays on top? The fine flour particles pass through, while the larger bran particles do not. This shows that sieving separates items based on their size."
+        },
+        {
+            "text": "The process of converting water into its vapour to separate it from a dissolved solid (like salt) is called...",
+            "type": "multiple-choice",
+            "options": ["Filtration", "Decantation", "Evaporation", "Sedimentation"],
+            "answer": "Evaporation",
+            "errorDescription": "The student is confusing methods for separating dissolved solids versus insoluble solids.",
+            "hint": "When seawater is left in shallow pits under the sun, the water disappears, leaving the salt behind. What is the scientific term for water turning into gas?"
+        },
+        {
+            "type": "match-the-following",
+            "text": "Match the separation method with its correct description.",
+            "stems": ["Handpicking", "Threshing", "Winnowing", "Sieving"],
+            "options": [
+                "Separating heavier and lighter components using wind.",
+                "Separating components based on differences in particle size.",
+                "Separating components manually based on differences in size, colour, or shape.",
+                "Beating stalks to separate grains."
+            ],
+            "answer": {
+                "Handpicking": "Separating components manually based on differences in size, colour, or shape.",
+                "Threshing": "Beating stalks to separate grains.",
+                "Winnowing": "Separating heavier and lighter components using wind.",
+                "Sieving": "Separating components based on differences in particle size."
+            },
+            "errorDescription": "The student needs to review the definitions of the basic separation methods.",
+            "hint": "Carefully read each method and its description. Handpicking involves using hands. Threshing is about beating. Winnowing uses wind. Sieving uses a mesh with holes."
+        },
+        {
+            "text": "If you leave muddy water undisturbed, the heavier soil particles settle at the bottom. This process is called...",
+            "type": "multiple-choice",
+            "options": ["Decantation", "Filtration", "Sedimentation", "Evaporation"],
+            "answer": "Sedimentation",
+            "errorDescription": "The student is confusing the terms for settling and for pouring off the liquid.",
+            "hint": "The name for this process comes from the word 'sediment', which means particles that settle to the bottom of a liquid."
+        },
+        {
+            "text": "After tea leaves have settled at the bottom of the teapot, you gently pour the tea into a cup, leaving the leaves behind. This process of pouring off the liquid is called...",
+            "type": "multiple-choice",
+            "options": ["Sedimentation", "Decantation", "Filtration", "Churning"],
+            "answer": "Decantation",
+            "errorDescription": "The student needs to distinguish between sedimentation (settling) and decantation (pouring).",
+            "hint": "This is the step you do *after* the solid has settled (sedimentation). It's the careful act of pouring the clear liquid off the top."
+        },
+        {
+            "text": "To separate iron nails from sawdust, the children used which property of the nails?",
+            "type": "multiple-choice",
+            "options": ["Their size", "Their color", "Their magnetic property", "Their hardness"],
+            "answer": "Their magnetic property",
+            "errorDescription": "The student did not connect the use of a magnet to the property of magnetism.",
+            "hint": "Malli and Valli used a magnet to pick up the nails. This works because iron is attracted to a magnet. What is this property called?"
+        },
+        {
+            "text": "Which method is used to separate butter from curd?",
+            "type": "multiple-choice",
+            "options": ["Filtration", "Churning", "Sieving", "Decantation"],
+            "answer": "Churning",
+            "errorDescription": "The student needs to recall the specific process for making butter.",
+            "hint": "This process involves vigorous mixing or agitation, which causes the lighter butter to separate from the heavier buttermilk."
+        }
+    ]
 }
