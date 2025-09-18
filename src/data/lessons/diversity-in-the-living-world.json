@@ -7,8 +7,8 @@
             "text": "Based on its characteristics (medium height, hard but thin woody stem, branches near the ground), how would you classify this plant?",
             "type": "multiple-choice",
             "image": {
-                "src": "https://picsum.photos/seed/rosebush/600/400",
-                "alt": "A rose bush with pink flowers.",
+                "src": "https://picsum.photos/seed/shrub-plant/600/400",
+                "alt": "A medium-sized shrub with woody stems.",
                 "data-ai-hint": "rose bush"
             },
             "options": ["Herb", "Shrub", "Tree", "Creeper"],
@@ -114,3 +114,5 @@
         }
     ]
 }
+
+    
