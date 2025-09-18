@@ -27,6 +27,7 @@ import {
   Book,
   Atom,
   Wind,
+  Projector,
 } from 'lucide-react';
 import fs from 'fs/promises';
 import path from 'path';
@@ -139,6 +140,7 @@ const icons: Record<string, LucideIcon> = {
   'materials-around-us': Wind,
   'methods-of-separation': Beaker,
   'living-creatures': Dna,
+  'light-mirrors-and-lenses': Projector,
 };
 
 const subjects = {
@@ -157,7 +159,7 @@ const subjects = {
         icon: Atom,
         lessons: [
             'living-creatures', 'diversity-in-the-living-world', 'exploring-magnets', 'materials-around-us',
-            'methods-of-separation'
+            'methods-of-separation', 'light-mirrors-and-lenses'
         ]
     }
 }
@@ -218,13 +220,22 @@ export async function getLessonsBySubject(subjectSlug: string): Promise<Omit<Les
         const lessons = await Promise.all(
             subject.lessons.map(async (lessonSlug) => {
                 const filePath = path.join(lessonsDirectory, `${lessonSlug}.json`);
-                const fileContents = await fs.readFile(filePath, 'utf8');
-                const data = JSON.parse(fileContents);
-                return {
-                    slug: lessonSlug,
-                    title: data.title,
-                    description: data.description,
-                };
+                try {
+                    const fileContents = await fs.readFile(filePath, 'utf8');
+                    const data = JSON.parse(fileContents);
+                    return {
+                        slug: lessonSlug,
+                        title: data.title,
+                        description: data.description,
+                    };
+                } catch (readError) {
+                    console.error(`Error reading lesson file ${lessonSlug}.json:`, readError);
+                    return {
+                        slug: lessonSlug,
+                        title: 'Error Loading Lesson',
+                        description: 'Could not load lesson data.',
+                    }
+                }
             })
         );
         return lessons;

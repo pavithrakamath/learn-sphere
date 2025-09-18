@@ -1,0 +1,87 @@
+
+{
+    "title": "Light: Mirrors and Lenses",
+    "description": "Explore the properties of spherical mirrors and lenses.",
+    "questions": [
+        {
+            "text": "A spherical mirror with a reflecting surface that curves inwards is called a...",
+            "type": "multiple-choice",
+            "options": ["Convex mirror", "Plane mirror", "Concave mirror", "Lens"],
+            "answer": "Concave mirror",
+            "errorDescription": "The student needs to remember the basic definition of a concave mirror. 'Cave' can be a mnemonic for curving inwards.",
+            "hint": "Think of the shape of a cave opening. It curves inwards. A mirror with this shape shares the same name."
+        },
+        {
+            "text": "The side-view mirrors on vehicles are typically which type of mirror?",
+            "type": "multiple-choice",
+            "options": ["Concave mirror", "Convex mirror", "Plane mirror", "A combination of mirrors"],
+            "answer": "Convex mirror",
+            "errorDescription": "The student does not recall the application of convex mirrors for vehicle side-view mirrors.",
+            "hint": "Vehicle side-view mirrors need to provide a wide field of view to see as much of the road behind as possible. Which type of mirror curves outwards to gather more light and give a wider view?"
+        },
+        {
+            "text": "When you hold a concave mirror very close to your face, your image appears...",
+            "type": "multiple-choice",
+            "options": ["Erect and smaller", "Inverted and larger", "Erect and larger", "Inverted and smaller"],
+            "answer": "Erect and larger",
+            "errorDescription": "The student is confused about the image formed by a concave mirror when the object is close.",
+            "hint": "This is the principle used by dentists and in makeup mirrors. They use a concave mirror to get a magnified, upright view of teeth or a face. So, the image is..."
+        },
+        {
+            "text": "The law of reflection states that the angle of incidence is always ____ the angle of reflection.",
+            "type": "multiple-choice",
+            "options": ["greater than", "less than", "equal to", "unrelated to"],
+            "answer": "equal to",
+            "errorDescription": "The student needs to memorize the first law of reflection.",
+            "hint": "This is a fundamental law of how light behaves. When a ray of light hits a smooth surface, it bounces off at the exact same angle it came in at, relative to the 'normal' line. So the two angles are always..."
+        },
+        {
+            "text": "Which type of mirror can be used to focus sunlight and burn a piece of paper?",
+            "type": "multiple-choice",
+            "options": ["Convex mirror", "Plane mirror", "Concave mirror", "Any mirror"],
+            "answer": "Concave mirror",
+            "errorDescription": "The student needs to understand which mirror type converges light.",
+            "hint": "To burn paper with sunlight, you need to concentrate the sun's rays onto a single small spot. One type of mirror brings parallel light rays together (converges them), while the other spreads them out (diverges them). Which one brings them together?"
+        },
+        {
+            "text": "A lens that is thicker in the middle and thinner at the edges is called a...",
+            "type": "multiple-choice",
+            "options": ["Concave lens", "Convex lens", "Bifocal lens", "Plane lens"],
+            "answer": "Convex lens",
+            "errorDescription": "The student is confusing the shapes of convex and concave lenses.",
+            "hint": "This type of lens bulges outwards in the middle. It's the kind of lens used in a magnifying glass. What is it called?"
+        },
+        {
+            "text": "What kind of image does a concave lens always produce?",
+            "type": "multiple-choice",
+            "options": ["Erect and diminished", "Inverted and enlarged", "Erect and enlarged", "Inverted and diminished"],
+            "answer": "Erect and diminished",
+            "errorDescription": "The student needs to remember the image properties of a concave lens.",
+            "hint": "A concave lens always makes things look upright but smaller. This is different from a convex lens, which can form different types of images. What are the two words for 'upright' and 'smaller'?"
+        },
+        {
+            "text": "Which type of lens is also known as a 'converging' lens?",
+            "type": "multiple-choice",
+            "options": ["Concave lens", "Convex lens", "Both", "Neither"],
+            "answer": "Convex lens",
+            "errorDescription": "The student needs to associate the lens type with its effect on light rays.",
+            "hint": "A 'converging' lens brings parallel rays of light together to a single point. Think about using a magnifying glass to focus sunlight. Which type of lens is a magnifying glass?"
+        },
+        {
+            "text": "The angle between the incident ray and the normal is called the...",
+            "type": "multiple-choice",
+            "options": ["Angle of reflection", "Angle of incidence", "Reflected angle", "Normal angle"],
+            "answer": "Angle of incidence",
+            "errorDescription": "The student needs to learn the correct terminology for angles in reflection.",
+            "hint": "'Incidence' refers to the light ray that is arriving at or falling on the mirror. The angle associated with this incoming ray is called the..."
+        },
+        {
+            "text": "What happens to the image in a convex mirror as the object moves farther away?",
+            "type": "multiple-choice",
+            "options": ["It gets larger", "It gets smaller", "It becomes inverted", "It disappears"],
+            "answer": "It gets smaller",
+            "errorDescription": "The student needs to understand how image size changes with object distance for a convex mirror.",
+            "hint": "Think about the side-view mirror on a car (a convex mirror). Cars that are far away look very tiny in the mirror. As they get closer, their image gets bigger, but it's still smaller than the actual car. So, as an object moves away, what happens to its image size?"
+        }
+    ]
+}
