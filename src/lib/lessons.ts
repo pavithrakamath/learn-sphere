@@ -50,7 +50,7 @@ export type InteractiveHint =
     }
   | {
       type: 'symmetry-visualizer';
-      shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel' | 'equilateral-triangle';
+      shape: 'square' | 'letter-r' | 'rectangle' | 'pinwheel' | 'equilateral-triangle' | 'letter-j';
     }
   | {
       type: 'fraction-visualizer';
@@ -155,8 +155,8 @@ const subjects = {
         name: 'Science',
         icon: Atom,
         lessons: [
-            'diversity-in-the-living-world', 'exploring-magnets', 'materials-around-us',
-            'methods-of-separation', 'living-creatures'
+            'living-creatures', 'diversity-in-the-living-world', 'exploring-magnets', 'materials-around-us',
+            'methods-of-separation'
         ]
     }
 }

@@ -1,6 +1,87 @@
 
 {
-    "title": "Living Creatures: Exploring their Characteristics",
-    "description": "Understand the defining characteristics of living organisms.",
-    "questions": []
+    "title": "The Invisible Living World",
+    "description": "Understand the defining characteristics of living organisms, starting with the cell.",
+    "questions": [
+        {
+            "text": "Who was the first scientist to observe small, empty spaces in cork and name them 'cells'?",
+            "type": "multiple-choice",
+            "options": ["Antonie van Leeuwenhoek", "Robert Hooke", "Alessandro Volta", "Ananda Mohan Chakrabarty"],
+            "answer": "Robert Hooke",
+            "errorDescription": "The student needs to recall the key historical figure associated with the discovery of cells.",
+            "hint": "This English scientist published his detailed drawings of the microscopic world in a famous book called 'Micrographia' in 1665. He was looking at a thin slice of cork."
+        },
+        {
+            "text": "What are the three basic parts found in almost all cells?",
+            "type": "multiple-choice",
+            "options": ["Cell wall, nucleus, vacuole", "Cell membrane, cytoplasm, nucleus", "Chloroplast, cell wall, cell membrane", "Nucleus, plastids, cytoplasm"],
+            "answer": "Cell membrane, cytoplasm, nucleus",
+            "errorDescription": "The student needs to identify the fundamental components of a cell.",
+            "hint": "Think of a cell like a water balloon. It has an outer skin, it's filled with a jelly-like substance, and it has a 'control center' in the middle. What are the scientific names for these three parts?"
+        },
+        {
+            "text": "What is the main function of the cell wall in plant cells?",
+            "type": "multiple-choice",
+            "options": ["To help the plant move", "To produce energy", "To provide rigidity and strength", "To control all cell activities"],
+            "answer": "To provide rigidity and strength",
+            "errorDescription": "The student is confused about the function of the cell wall versus other organelles.",
+            "hint": "The cell wall is an extra, tough outer layer that animal cells don't have. It helps plants stand up straight and gives their cells a firm, often rectangular, shape. What does this layer provide?"
+        },
+        {
+            "text": "Which part of the cell regulates all its activities and is often called the 'control center'?",
+            "type": "multiple-choice",
+            "options": ["Cytoplasm", "Cell membrane", "Vacuole", "Nucleus"],
+            "answer": "Nucleus",
+            "errorDescription": "The student needs to know the function of the nucleus.",
+            "hint": "This is the 'brain' of the cell. It holds all the important information and gives instructions for everything the cell does, including growth."
+        },
+        {
+            "text": "Which of the following is an example of a unicellular (single-celled) organism?",
+            "type": "multiple-choice",
+            "options": ["Human", "Plant", "Amoeba", "Muscle cell"],
+            "answer": "Amoeba",
+            "errorDescription": "The student is confusing single cells with single-celled organisms.",
+            "hint": "A unicellular organism is a complete living being made of just one cell. A muscle cell is part of a larger organism (a human). Which of the options is a complete organism in itself?"
+        },
+        {
+            "text": "What is the main difference between a plant cell and an animal cell mentioned in the chapter?",
+            "type": "multiple-choice",
+            "options": ["Animal cells have a nucleus, but plant cells do not.", "Plant cells have a cell wall, but animal cells do not.", "Animal cells are always bigger than plant cells.", "Plant cells have cytoplasm, but animal cells do not."],
+            "answer": "Plant cells have a cell wall, but animal cells do not.",
+            "errorDescription": "The student needs to recall the key structural difference between plant and animal cells.",
+            "hint": "Both plant and animal cells share many parts, like a cell membrane, nucleus, and cytoplasm. However, plant cells have an extra, rigid outer layer for support. What is this layer called?"
+        },
+        {
+            "text": "Organisms that are so small they cannot be seen with the naked eye are called...",
+            "type": "multiple-choice",
+            "options": ["Insects", "Microorganisms", "Cells", "Tissues"],
+            "answer": "Microorganisms",
+            "errorDescription": "The student needs to know the general term for microscopic life.",
+            "hint": "The name for these tiny creatures gives a clue. 'Micro' means 'very small.' What is the full term for a very small living being?"
+        },
+        {
+            "text": "In the onion peel experiment, why is safranin stain added?",
+            "type": "multiple-choice",
+            "options": ["To feed the cells", "To clean the cells", "To make the cells visible under the microscope", "To glue the cells to the slide"],
+            "answer": "To make the cells visible under the microscope",
+            "errorDescription": "The student doesn't understand the purpose of staining in microscopy.",
+            "hint": "Cells are mostly transparent, which makes them very hard to see, even with a microscope. The stain adds color to different parts of the cell, creating contrast so we can see them clearly."
+        },
+        {
+            "text": "Which level of organization comes between 'Cell' and 'Organ'?",
+            "type": "multiple-choice",
+            "options": ["Organism", "Organ System", "Tissue", "Molecule"],
+            "answer": "Tissue",
+            "errorDescription": "The student needs to remember the levels of biological organization.",
+            "hint": "The levels of organization go from simple to complex. A group of similar cells working together forms the next level up. What is a group of similar cells called?"
+        },
+        {
+            "text": "What part of the microscope did Robert Hooke look through to see the cork cells?",
+            "type": "multiple-choice",
+            "options": ["A lens", "A mirror", "A slide", "A flask"],
+            "answer": "A lens",
+            "errorDescription": "The student needs to understand the basic principle of a microscope.",
+            "hint": "The key discovery that made microscopes possible was that a curved piece of glass could make small things look bigger. What is this curved piece of glass called?"
+        }
+    ]
 }

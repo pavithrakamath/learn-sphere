@@ -1,6 +1,87 @@
 
 {
-    "title": "Exploring Magnets",
-    "description": "Learn about the properties and behaviors of magnets.",
-    "questions": []
+    "title": "Exploring Magnets & Electricity",
+    "description": "Learn about the properties and behaviors of magnets and their connection to electricity.",
+    "questions": [
+        {
+            "text": "When an electric current flows through a wire, it produces a...",
+            "type": "multiple-choice",
+            "options": ["Sound", "Magnetic field", "Smell", "Light"],
+            "answer": "Magnetic field",
+            "errorDescription": "The student needs to understand the fundamental concept of the magnetic effect of electric current.",
+            "hint": "Think about what happened to the compass needle in the experiment when the circuit was switched on. A compass needle only moves when there is a magnet nearby. So, what must the wire with electricity be creating?"
+        },
+        {
+            "text": "What is a current-carrying coil of wire, often with an iron core, called?",
+            "type": "multiple-choice",
+            "options": ["A generator", "A battery", "An insulator", "An electromagnet"],
+            "answer": "An electromagnet",
+            "errorDescription": "The student needs to recall the definition of an electromagnet.",
+            "hint": "This is a special kind of magnet that can be turned on and off. It uses electricity flowing through a coil to create a magnetic force. What is this device called?"
+        },
+        {
+            "text": "How can you make an electromagnet stronger?",
+            "type": "multiple-choice",
+            "options": ["Decrease the electric current", "Use a shorter wire", "Increase the number of turns in the coil", "Remove the iron core"],
+            "answer": "Increase the number of turns in the coil",
+            "errorDescription": "The student is unclear on the factors that affect the strength of an electromagnet.",
+            "hint": "An electromagnet's power depends on how much electricity is flowing and how the wire is coiled. To make it stronger, you either need more electricity or more coils wrapped around the core. Which of the options matches this?"
+        },
+        {
+            "text": "The warming of a wire when electric current passes through it is known as the ___ effect of electric current.",
+            "type": "multiple-choice",
+            "options": ["Magnetic", "Heating", "Chemical", "Glowing"],
+            "answer": "Heating",
+            "errorDescription": "The student needs to know the term for heat generation by electric current.",
+            "hint": "When electricity flows, it can cause the wire to get warm or even hot. This principle is used in many household appliances like electric stoves and water heaters. What is this effect called?"
+        },
+        {
+            "text": "Which part of an incandescent lamp glows when heated by an electric current?",
+            "type": "multiple-choice",
+            "options": ["The glass bulb", "The filament", "The base", "The switch"],
+            "answer": "The filament",
+            "errorDescription": "The student needs to identify the heating element in a light bulb.",
+            "hint": "Inside an old-fashioned light bulb, there is a very thin wire. When electricity passes through it, it gets so hot that it glows brightly. What is this thin wire called?"
+        },
+        {
+            "text": "Why is a piece of iron often placed inside the coil of an electromagnet?",
+            "type": "multiple-choice",
+            "options": ["To keep the coil cool", "To make the electromagnet weaker", "To make the electromagnet much stronger", "To make it look better"],
+            "answer": "To make the electromagnet much stronger",
+            "errorDescription": "The student does not understand the role of the iron core in an electromagnet.",
+            "hint": "The iron core concentrates the magnetic field produced by the coil. This makes the overall magnetic force significantly more powerful. So, the iron core's purpose is to...?"
+        },
+        {
+            "text": "What happens to an electromagnet when the electric current is switched off?",
+            "type": "multiple-choice",
+            "options": ["It becomes a permanent magnet", "It reverses its poles", "It loses its magnetism", "It gets hotter"],
+            "answer": "It loses its magnetism",
+            "errorDescription": "The student needs to understand that electromagnets are temporary.",
+            "hint": "The magic of an electromagnet is that its magnetism is directly tied to the flow of electricity. If you cut off the power, what do you think happens to the magnetic force?"
+        },
+        {
+            "text": "Which of these devices does NOT primarily use the heating effect of electric current?",
+            "type": "multiple-choice",
+            "options": ["Electric iron", "Electric bell", "Electric stove", "Hair dryer"],
+            "answer": "Electric bell",
+            "errorDescription": "The student needs to distinguish between applications of the heating and magnetic effects of current. An electric bell uses an electromagnet.",
+            "hint": "Think about how each device works. The iron, stove, and hair dryer are all designed to produce heat. The electric bell, however, uses a different principle to make a sound. It uses an electromagnet to quickly move a clapper back and forth."
+        },
+        {
+            "text": "A freely suspended electromagnet with current flowing through it will align itself in which direction?",
+            "type": "multiple-choice",
+            "options": ["East-West", "North-South", "It will spin continuously", "It depends on the time of day"],
+            "answer": "North-South",
+            "errorDescription": "The student needs to connect the behavior of an electromagnet to a regular magnet, which aligns with Earth's magnetic field.",
+            "hint": "An electromagnet, when active, behaves just like a regular bar magnet. How does a regular magnet (like a compass needle) align itself when it's free to move? The same rule applies here."
+        },
+        {
+            "text": "The discovery that an electric current creates a magnetic field was made by...",
+            "type": "multiple-choice",
+            "options": ["Alessandro Volta", "Luigi Galvani", "Hans Christian Oersted", "Robert Hooke"],
+            "answer": "Hans Christian Oersted",
+            "errorDescription": "The student needs to recall the historical context of the discovery.",
+            "hint": "This Danish scientist made the discovery in 1820 during a lecture when he noticed a compass needle deflecting near a current-carrying wire. Who was he?"
+        }
+    ]
 }
