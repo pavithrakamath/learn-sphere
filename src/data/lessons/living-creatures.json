@@ -1,87 +1,87 @@
 
 {
-    "title": "The Invisible Living World",
-    "description": "Understand the defining characteristics of living organisms, starting with the cell.",
+    "title": "Living Creatures: Exploring their Characteristics",
+    "description": "Learn the characteristics that define living beings and the conditions for life.",
     "questions": [
         {
-            "text": "Who was the first scientist to observe small, empty spaces in cork and name them 'cells'?",
+            "text": "Which of these is NOT considered a fundamental characteristic of a living being?",
             "type": "multiple-choice",
-            "options": ["Antonie van Leeuwenhoek", "Robert Hooke", "Alessandro Volta", "Ananda Mohan Chakrabarty"],
-            "answer": "Robert Hooke",
-            "errorDescription": "The student needs to recall the key historical figure associated with the discovery of cells.",
-            "hint": "This English scientist published his detailed drawings of the microscopic world in a famous book called 'Micrographia' in 1665. He was looking at a thin slice of cork."
+            "options": ["Growth", "Movement", "Reproduction", "Being made of metal"],
+            "answer": "Being made of metal",
+            "errorDescription": "The student needs to identify the core characteristics that define life, such as growth, movement, respiration, excretion, reproduction, and response to stimuli.",
+            "hint": "Living beings share several common traits. They grow, they need food, they breathe, and they create young ones. Which of the options is something that non-living things like cars or chairs are made of, but living things are not?"
         },
         {
-            "text": "What are the three basic parts found in almost all cells?",
+            "text": "When a touch-me-not (chhui-mui) plant folds its leaves after you touch it, what is the 'touch' considered?",
             "type": "multiple-choice",
-            "options": ["Cell wall, nucleus, vacuole", "Cell membrane, cytoplasm, nucleus", "Chloroplast, cell wall, cell membrane", "Nucleus, plastids, cytoplasm"],
-            "answer": "Cell membrane, cytoplasm, nucleus",
-            "errorDescription": "The student needs to identify the fundamental components of a cell.",
-            "hint": "Think of a cell like a water balloon. It has an outer skin, it's filled with a jelly-like substance, and it has a 'control center' in the middle. What are the scientific names for these three parts?"
+            "options": ["A response", "A stimulus", "Growth", "Excretion"],
+            "answer": "A stimulus",
+            "errorDescription": "The student is confusing the stimulus (the cause) with the response (the effect).",
+            "hint": "In science, the event that causes a reaction is called a 'stimulus'. The reaction itself is called the 'response'. In this case, the plant folding its leaves is the response. So, what is the touch that caused it?"
         },
         {
-            "text": "What is the main function of the cell wall in plant cells?",
+            "text": "For most seeds to germinate, which three conditions are essential?",
             "type": "multiple-choice",
-            "options": ["To help the plant move", "To produce energy", "To provide rigidity and strength", "To control all cell activities"],
-            "answer": "To provide rigidity and strength",
-            "errorDescription": "The student is confused about the function of the cell wall versus other organelles.",
-            "hint": "The cell wall is an extra, tough outer layer that animal cells don't have. It helps plants stand up straight and gives their cells a firm, often rectangular, shape. What does this layer provide?"
+            "options": ["Sunlight, soil, and fertilizer", "Water, air, and darkness", "Water, air, and a suitable temperature", "Air, sunlight, and soil"],
+            "answer": "Water, air, and a suitable temperature",
+            "errorDescription": "The student needs to recall the essential conditions for germination. While sunlight is needed for a plant to grow, it is not always required for the initial germination of the seed.",
+            "hint": "Think about Activity 10.2 in the book. The seeds in Pot D germinated well with moist soil (water and air) and sunlight. The seeds in Pot C also germinated with moist soil but in the dark. This shows sunlight isn't always necessary at first. The seeds in Pot A (no water) and Pot B (too much water, no air) did not germinate. What are the key things the successful pots had in common?"
         },
         {
-            "text": "Which part of the cell regulates all its activities and is often called the 'control center'?",
+            "text": "In which direction does the shoot of a plant generally grow?",
             "type": "multiple-choice",
-            "options": ["Cytoplasm", "Cell membrane", "Vacuole", "Nucleus"],
-            "answer": "Nucleus",
-            "errorDescription": "The student needs to know the function of the nucleus.",
-            "hint": "This is the 'brain' of the cell. It holds all the important information and gives instructions for everything the cell does, including growth."
+            "options": ["Towards darkness", "Downwards, into the soil", "Towards sunlight", "Randomly"],
+            "answer": "Towards sunlight",
+            "errorDescription": "The student needs to remember the general growth patterns of a plant's shoot.",
+            "hint": "The shoot is the part of the plant that becomes the stem and leaves. What do leaves need to make food for the plant through photosynthesis? The shoot grows towards this essential source of energy."
         },
         {
-            "text": "Which of the following is an example of a unicellular (single-celled) organism?",
+            "text": "The process of removing waste products from the body is called...",
             "type": "multiple-choice",
-            "options": ["Human", "Plant", "Amoeba", "Muscle cell"],
-            "answer": "Amoeba",
-            "errorDescription": "The student is confusing single cells with single-celled organisms.",
-            "hint": "A unicellular organism is a complete living being made of just one cell. A muscle cell is part of a larger organism (a human). Which of the options is a complete organism in itself?"
+            "options": ["Respiration", "Reproduction", "Excretion", "Nutrition"],
+            "answer": "Excretion",
+            "errorDescription": "The student needs to recall the definition of excretion.",
+            "hint": "Living things produce waste materials that would be harmful if they stayed inside. The body has systems to get rid of these wastes. What is this process called?"
         },
         {
-            "text": "What is the main difference between a plant cell and an animal cell mentioned in the chapter?",
+            "text": "Which stage comes after the larva stage in the life cycle of a mosquito?",
             "type": "multiple-choice",
-            "options": ["Animal cells have a nucleus, but plant cells do not.", "Plant cells have a cell wall, but animal cells do not.", "Animal cells are always bigger than plant cells.", "Plant cells have cytoplasm, but animal cells do not."],
-            "answer": "Plant cells have a cell wall, but animal cells do not.",
-            "errorDescription": "The student needs to recall the key structural difference between plant and animal cells.",
-            "hint": "Both plant and animal cells share many parts, like a cell membrane, nucleus, and cytoplasm. However, plant cells have an extra, rigid outer layer for support. What is this layer called?"
+            "options": ["Egg", "Adult", "Pupa", "Spawn"],
+            "answer": "Pupa",
+            "errorDescription": "The student is confused about the sequence of a mosquito's life cycle.",
+            "hint": "The life cycle of a mosquito has four distinct stages. It starts with an egg, then hatches into a larva that lives in water. After the larva stage, it transforms into another non-feeding stage before finally becoming a flying adult. What is this intermediate stage called?"
         },
         {
-            "text": "Organisms that are so small they cannot be seen with the naked eye are called...",
+            "text": "A tadpole is the larval stage of which animal?",
             "type": "multiple-choice",
-            "options": ["Insects", "Microorganisms", "Cells", "Tissues"],
-            "answer": "Microorganisms",
-            "errorDescription": "The student needs to know the general term for microscopic life.",
-            "hint": "The name for these tiny creatures gives a clue. 'Micro' means 'very small.' What is the full term for a very small living being?"
+            "options": ["Butterfly", "Mosquito", "Fish", "Frog"],
+            "answer": "Frog",
+            "errorDescription": "The student needs to associate the term 'tadpole' with the correct animal's life cycle.",
+            "hint": "This creature looks like a small fish, lives in water, and breathes through gills. As it grows, it develops legs and lungs and eventually loses its tail to live on land. This is the young form of a common amphibian."
         },
         {
-            "text": "In the onion peel experiment, why is safranin stain added?",
+            "text": "Why do farmers often use winnowing?",
             "type": "multiple-choice",
-            "options": ["To feed the cells", "To clean the cells", "To make the cells visible under the microscope", "To glue the cells to the slide"],
-            "answer": "To make the cells visible under the microscope",
-            "errorDescription": "The student doesn't understand the purpose of staining in microscopy.",
-            "hint": "Cells are mostly transparent, which makes them very hard to see, even with a microscope. The stain adds color to different parts of the cell, creating contrast so we can see them clearly."
+            "options": ["To separate grains from stalks", "To separate heavier grains from lighter husk", "To separate small stones from grains by hand", "To grind grains into flour"],
+            "answer": "To separate heavier grains from lighter husk",
+            "errorDescription": "The student is confusing different methods of separation.",
+            "hint": "Winnowing uses wind or blowing air. The wind carries away the light components, while the heavier components fall down. Which two parts of a harvested crop does this method separate?"
         },
         {
-            "text": "Which level of organization comes between 'Cell' and 'Organ'?",
+            "text": "When a living being is no longer able to show any characteristics of life, it is considered...",
             "type": "multiple-choice",
-            "options": ["Organism", "Organ System", "Tissue", "Molecule"],
-            "answer": "Tissue",
-            "errorDescription": "The student needs to remember the levels of biological organization.",
-            "hint": "The levels of organization go from simple to complex. A group of similar cells working together forms the next level up. What is a group of similar cells called?"
+            "options": ["Sleeping", "Non-living", "Dead", "A plant"],
+            "answer": "Dead",
+            "errorDescription": "The student needs to distinguish between non-living and dead.",
+            "hint": "A rock is non-living; it was never alive. But a tree or an animal was once alive and showed all the characteristics of life. What do we call it when those life processes stop permanently?"
         },
         {
-            "text": "What part of the microscope did Robert Hooke look through to see the cork cells?",
+            "text": "What is the primary function of a mosquito pupa's frequent trips to the water surface?",
             "type": "multiple-choice",
-            "options": ["A lens", "A mirror", "A slide", "A flask"],
-            "answer": "A lens",
-            "errorDescription": "The student needs to understand the basic principle of a microscope.",
-            "hint": "The key discovery that made microscopes possible was that a curved piece of glass could make small things look bigger. What is this curved piece of glass called?"
+            "options": ["To find food", "To escape from predators", "To breathe air", "To warm up in the sun"],
+            "answer": "To breathe air",
+            "errorDescription": "The student needs to understand the respiratory needs of the aquatic stages of a mosquito.",
+            "hint": "Even though larvae and pupae live in water, they are air-breathing creatures. They have special tubes to take in air. Why must they keep coming up to the surface?"
         }
     ]
 }

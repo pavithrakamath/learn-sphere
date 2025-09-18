@@ -141,6 +141,7 @@ const icons: Record<string, LucideIcon> = {
   'methods-of-separation': Beaker,
   'living-creatures': Dna,
   'light-mirrors-and-lenses': Projector,
+  'the-invisible-living-world': Dna,
 };
 
 const subjects = {
@@ -159,7 +160,7 @@ const subjects = {
         icon: Atom,
         lessons: [
             'living-creatures', 'diversity-in-the-living-world', 'exploring-magnets', 'materials-around-us',
-            'methods-of-separation', 'light-mirrors-and-lenses'
+            'methods-of-separation', 'light-mirrors-and-lenses', 'the-invisible-living-world'
         ]
     }
 }
