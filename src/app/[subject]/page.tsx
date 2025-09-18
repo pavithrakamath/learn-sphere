@@ -27,11 +27,6 @@ export default async function SubjectPage({ params }: SubjectPageProps) {
       <main className="flex-1 px-4 py-8 md:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl">
           <div className="mb-8 flex items-center gap-4">
-            <Button asChild variant="outline" size="icon" className="h-12 w-12 flex-shrink-0">
-                <Link href="/">
-                    <ArrowLeft />
-                </Link>
-            </Button>
             <div className="rounded-lg bg-primary/10 p-3">
               <Icon className="h-10 w-10 text-primary" />
             </div>
