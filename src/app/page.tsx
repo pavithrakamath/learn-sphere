@@ -12,7 +12,7 @@ export default async function Home() {
         <div className="mx-auto max-w-5xl">
           <section className="text-center">
             <h1 className="font-headline text-4xl font-bold tracking-tight text-primary-foreground md:text-5xl">
-              Welcome to MathMingle!
+              Welcome to LearnSphere!
             </h1>
             <p className="mt-4 text-lg text-muted-foreground md:text-xl">
               Your fun journey into learning starts here.
@@ -31,7 +31,7 @@ export default async function Home() {
         </div>
       </main>
       <footer className="py-6 text-center text-sm text-muted-foreground">
-        <p>&copy; {new Date().getFullYear()} MathMingle. A CSR Initiative.</p>
+        <p>&copy; {new Date().getFullYear()} LearnSphere. A CSR Initiative.</p>
       </footer>
     </div>
   );

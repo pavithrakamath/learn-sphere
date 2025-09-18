@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next';
 import './globals.css';
 import { cn } from '@/lib/utils';
@@ -5,9 +6,9 @@ import { Toaster } from '@/components/ui/toaster';
 import { ProgressProvider } from '@/hooks/use-progress';
 
 export const metadata: Metadata = {
-  title: 'MathMingle',
+  title: 'LearnSphere',
   description:
-    'An interactive Grade 6 Math Learning Website for students in India.',
+    'An interactive learning platform for students in India.',
 };
 
 export default function RootLayout({
