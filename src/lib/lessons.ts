@@ -166,7 +166,7 @@ const icons: Record<string, LucideIcon> = {
   // Science
   'diversity-in-the-living-world': Leaf,
   'exploring-magnets': Magnet,
-  'materials-around-us': Wind,
+  'materials-around-us': Beaker,
   'methods-of-separation': Beaker,
   'living-creatures': Dna,
   'light-mirrors-and-lenses': Projector,
@@ -179,7 +179,7 @@ const subjects = {
         icon: Book,
         lessons: [
             'equations', 'fractions', 'decimals', 'percentages', 'ratios', 'unit-conversions',
-            'patterns-in-mathematics', 'lines-and-angles', 'playing-with-numbers', 'data-handling',
+            'patterns-in-mathematics', 'playing-with-numbers', 'data-handling',
             'prime-and-composite-numbers', 'perimeter-and-area', 'playing-with-constructions',
             'symmetry', 'the-other-side-of-zero', 'basic-geometrical-ideas', 'understanding-elementary-shapes'
         ]
