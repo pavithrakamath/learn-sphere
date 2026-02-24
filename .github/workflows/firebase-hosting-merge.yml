@@ -1,0 +1,26 @@
+# This workflow deploys your site to Firebase Hosting on a push to the main branch.
+# To use this workflow, you will need to:
+# 1. Create a Firebase project and add a web app to it.
+# 2. In your GitHub repository, go to Settings > Secrets and variables > Actions.
+# 3. Create a new repository secret named FIREBASE_SERVICE_ACCOUNT.
+# 4. For the secret's value, go to your Firebase project's settings > Service accounts,
+#    generate a new private key, and paste the content of the downloaded JSON file.
+# 5. Replace 'your-project-id' in this file with your actual Firebase project ID.
+
+name: Deploy to Firebase Hosting on merge
+'on':
+  push:
+    branches:
+      - main
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci && npm run build
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: '${{ secrets.GITHUB_TOKEN }}'
+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}'
+          channelId: live
+          projectId: your-project-id
